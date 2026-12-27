@@ -2,7 +2,7 @@
 
 [Foundations](../foundations/README.md) · [Home](../README.md) · [Interview practice](../interview_prep/README.md)
 
-These 120 exercises build on F10. Start with `python grader.py I01 01`. Open each module guide for the lesson, then write code under the TODOs. Use the self-check to predict what the grader will see.
+These 122 exercises build on F10. Start with `python grader.py I01 01`. Open each module guide for the lesson, then write code under the TODOs. Use the self-check to predict what the grader will see.
 
 ## [I01 · Modules and packages](I01_modules_and_packages/README.md) · 10 exercises
 
@@ -28,7 +28,7 @@ Build a bounded stream of matching events.
 
 Test a batch report with nested results and failure cases.
 
-## [I07 · Regular expressions](I07_regular_expressions/README.md) · 15 exercises
+## [I07 · Regular expressions](I07_regular_expressions/README.md) · 17 exercises
 
 Parse synthetic application records and summarize the events that match the specified format.
 
