@@ -1,9 +1,9 @@
 # Python Exercises
 
-Learn Python with **442 self-grading exercises** using Python 3.12 or newer and the standard library. No packages or accounts are required to run them.
+Learn Python with **444 self-grading exercises** using Python 3.12 or newer and the standard library. No packages or accounts are required to run them.
 
 - **New to Python** · Start with [Phase 1 · Python foundations](foundations/README.md). Its 180 exercises take you from running a file to validating CSV records and writing JSON reports.
-- **After Foundations** · Follow the [Intermediate Python guide](intermediate/README.md) for 120 exercises in modules, classes, types, functions, generators, testing and regular expressions. Start with `python grader.py I01 01`.
+- **After Foundations** · Follow the [Intermediate Python guide](intermediate/README.md) for 122 exercises in modules, classes, types, functions, generators, testing and regular expressions. Start with `python grader.py I01 01`.
 - **Returning learners** · The [original 142 exercises](#course-order) retain their numeric commands. Use `python grader.py --core` to resume that dashboard.
 
 The course sequence was inspired by Amigoscode. You can start with no previous programming experience.

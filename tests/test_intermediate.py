@@ -10,7 +10,7 @@ import phase_two
 class IntermediateTests(unittest.TestCase):
     def test_lessons_and_checks(self):
         self.assertEqual(len(grader.INTERMEDIATE), 7)
-        self.assertEqual(sum(grader.INTERMEDIATE_SIZES), 120)
+        self.assertEqual(sum(grader.INTERMEDIATE_SIZES), 122)
         for i, folder in enumerate(grader.INTERMEDIATE, 1):
             guide = (folder / "README.md").read_text(encoding="utf8")
             size = grader.level_size(f"I{i:02}")

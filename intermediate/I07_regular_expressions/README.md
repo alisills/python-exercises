@@ -204,3 +204,25 @@ Use the exact names below. Keep interactive calls under a main guard.
 2. Ignore other lines. Return counts keyed by level, omitting absent levels.
 
 **Self-check** · summary(["INFO a","WARN b","INFO b","WARN  a"]) should return {"INFO":2,"WARN":1}.
+
+## 16 · Extract IP addresses
+
+[exercise_16_extract_ip_addresses.py](exercise_16_extract_ip_addresses.py) · [Study whole-string matching](https://docs.python.org/3.12/library/re.html#re.fullmatch) · `python grader.py I07 16`
+
+A dot in a regular expression normally matches almost any character. Here you need literal dots. Check the shape of a token first, then check the numbers. For example, `192.0.2.300` has the right shape but the final part is too large.
+
+1. Define `extract_ips(text)`. Split on whitespace and use `re` to match each whole token against four groups of ASCII digits separated by literal dots. Skip tokens with attached punctuation or labels.
+2. Accept parts from 0 through 255 with no leading zeros except the single digit 0. Return a list of valid address strings in input order, preserving duplicates. Return an empty list if none qualify.
+
+**Self-check** · `extract_ips("src 192.0.2.4 256.1.1.1 dst 198.51.100.7")` should return `["192.0.2.4", "198.51.100.7"]`.
+
+## 17 · Detect repeated failed logins
+
+[exercise_17_detect_repeated_failed_logins.py](exercise_17_detect_repeated_failed_logins.py) · [Study capture groups](https://docs.python.org/3.12/howto/regex.html#grouping) · `python grader.py I07 17`
+
+In this fictional log, a capture group picks out the account name. Count the full batch before applying the threshold. A third failure still matters when the threshold is two.
+
+1. Define `failed_logins(lines, threshold)` for a list of strings and a positive integer. Use `re` to match whole lines containing uppercase `FAIL`, one ordinary space and one or more lowercase ASCII letters. Count failures per user across the batch. Ignore malformed records and successes such as `OK sam`. Successes do not reset counts.
+2. Return a dictionary mapping each user with at least the threshold number of failures to their full count. Return an empty dictionary if nobody qualifies. Keep the input list unchanged and start fresh on each call.
+
+**Self-check** · `failed_logins(["FAIL sam", "OK sam", "FAIL jo", "FAIL sam"], 2)` should return `{"sam": 2}`.

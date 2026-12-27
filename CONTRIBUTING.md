@@ -17,7 +17,7 @@ python -m unittest discover -s tests -v
 python grader.py --all
 ```
 
-The [workflow](.github/workflows/course.yml) runs these commands on Linux with Python 3.12, 3.13 and 3.14. An untouched copy has 180 Foundations exercises, 120 Intermediate exercises and 142 original exercises, all unstarted. This is a valid starting state. To debug one exercise locally, supply both identifiers, for example `python grader.py F01 01`. A single unstarted exercise returns a nonzero exit status.
+The [workflow](.github/workflows/course.yml) runs these commands on Linux with Python 3.12, 3.13 and 3.14. An untouched copy has 180 Foundations exercises, 122 Intermediate exercises and 142 original exercises, all unstarted. This is a valid starting state. To debug one exercise locally, supply both identifiers, for example `python grader.py F01 01`. A single unstarted exercise returns a nonzero exit status.
 
 For [Phase 1](foundations/README.md), keep the starter, module guide and matching JSON cases under `tests/foundations/` synchronized. [The foundations checker](tests/foundation.py) supplies input lines, function arguments and disposable files.
 
