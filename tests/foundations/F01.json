@@ -1,0 +1,12 @@
+{
+  "01": {"skill":"Print","cases":[{"args":[],"output":"Hello Python"}]},
+  "02": {"skill":"Print","cases":[{"args":[],"output":"Start\nFinish"}]},
+  "03": {"skill":"Comment","cases":[{"args":[],"output":"Ready"}]},
+  "04": {"skill":"Print","cases":[{"args":[],"output":"Check"}]},
+  "05": {"skill":"Print","cases":[{"args":[],"output":"I'm ready"}]},
+  "06": {"skill":"Print","cases":[{"args":[],"output":"North\nSouth"}]},
+  "07": {"skill":"Sep","cases":[{"args":[],"output":"red/blue"}]},
+  "08": {"skill":"End","cases":[{"args":[],"output":"Loading done"}]},
+  "09": {"skill":"Input","cases":[{"args":["Two  words"],"output":"Two  words"},{"args":["004"],"output":"004"},{"args":[""],"output":""}]},
+  "10": {"skill":"Input","cases":[{"args":["Jo"],"output":"Visitor\nJo\n---"},{"args":["Jo Lee"],"output":"Visitor\nJo Lee\n---"},{"args":["004"],"output":"Visitor\n004\n---"}]}
+}

@@ -1,0 +1,48 @@
+# Local progress and IDE settings
+.practice/
+.idea/
+*.iml
+.vscode/
+
+# Python environments and generated files
+.venv/
+venv/
+env/
+.python-version
+__pycache__/
+*.py[cod]
+
+# Testing and analysis
+.tox/
+.nox/
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Local credentials and practice output
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+/report.json
+
+# Temporary files and editor backups
+*.tmp
+*.bak
+*.swp
+*~
+
+# Desktop metadata
+.DS_Store
+Thumbs.db

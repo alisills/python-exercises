@@ -1,0 +1,22 @@
+{
+  "01": {"cases":[{"args":["hi!"],"expected":3},{"args":[""],"expected":0},{"args":["a b"],"expected":3}]},
+  "02": {"skill":"Subscript","cases":[{"args":["April"],"expected":"A"},{"args":["x"],"expected":"x"},{"args":["007"],"expected":"0"}]},
+  "03": {"skill":"Subscript","cases":[{"args":["door"],"expected":"r"},{"args":["2"],"expected":"2"},{"args":["road!"],"expected":"!"}]},
+  "04": {"skill":"Slice","cases":[{"args":["Boston"],"expected":"Bos"},{"args":["Hi"],"expected":"Hi"},{"args":[""],"expected":""}]},
+  "05": {"skill":"Slice","cases":[{"args":["ID491"],"expected":"491"},{"args":["x"],"expected":""},{"args":["0123"],"expected":"23"}]},
+  "06": {"skill":"Slice","cases":[{"args":["[cat]"],"expected":"cat"},{"args":["()"],"expected":""},{"args":["  hi  "],"expected":" hi "}]},
+  "07": {"skill":"Slice","cases":[{"args":["a1b2c3"],"expected":"abc"},{"args":["ab"],"expected":"a"},{"args":["12345"],"expected":"135"}]},
+  "08": {"skill":"Slice","cases":[{"args":["cat"],"expected":"tac"},{"args":[""],"expected":""},{"args":["A B"],"expected":"B A"}]},
+  "09": {"cases":[{"args":["  Jo  "],"expected":"Jo"},{"args":["   "],"expected":""},{"args":[" a  b "],"expected":"a  b"}]},
+  "10": {"cases":[{"args":["ALi"],"expected":"ali"},{"args":["ID_7"],"expected":"id_7"},{"args":[" X "],"expected":" x "}]},
+  "11": {"cases":[{"args":["  ab-c "],"expected":"AB-C"},{"args":["q"],"expected":"Q"},{"args":["a b"],"expected":"A B"}]},
+  "12": {"cases":[{"args":["a b"],"expected":"a_b"},{"args":["OK"],"expected":"OK"},{"args":["a  b"],"expected":"a__b"}]},
+  "13": {"cases":[{"args":["Hi!!"],"expected":2},{"args":["none"],"expected":0},{"args":["!a!"],"expected":2}]},
+  "14": {"cases":[{"args":["time:12"],"expected":4},{"args":[":here"],"expected":0},{"args":["none"],"expected":-1}]},
+  "15": {"cases":[{"args":["ERROR 5"],"expected":true},{"args":["no ERROR"],"expected":false},{"args":["error"],"expected":false}]},
+  "16": {"cases":[{"args":["a.TXT"],"expected":true},{"args":["b.txt.bak"],"expected":false},{"args":["a.txt"],"expected":true}]},
+  "17": {"cases":[{"args":[" Ada","Lovelace "],"expected":"Ada Lovelace"},{"args":["M","N"],"expected":"M N"},{"args":["Jo Ann","Lee"],"expected":"Jo Ann Lee"}]},
+  "18": {"skill":"FormattedValue","cases":[{"args":["Bo","7"],"expected":"Bo-007"},{"args":["A","1234"],"expected":"A-1234"},{"args":["Sam","0"],"expected":"Sam-000"}]},
+  "19": {"skill":"FormattedValue","cases":[{"args":["4"],"expected":"$4.00"},{"args":["2.5"],"expected":"$2.50"},{"args":["1.236"],"expected":"$1.24"}]},
+  "20": {"cases":[{"args":[" web "," Hi  Jo "],"expected":"[WEB] Hi  Jo"},{"args":["Db","ok"],"expected":"[DB] ok"},{"args":[" A ","B!"],"expected":"[A] B!"}]}
+}

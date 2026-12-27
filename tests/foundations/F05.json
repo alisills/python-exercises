@@ -1,0 +1,17 @@
+{
+  "01": {"skill":"Compare","cases":[{"args":["3","3"],"expected":true},{"args":["3","5"],"expected":false},{"args":["-2","-2"],"expected":true}]},
+  "02": {"skill":"Compare","cases":[{"args":["A","a"],"expected":true},{"args":["x","x"],"expected":false},{"args":["x","x "],"expected":true}]},
+  "03": {"skill":"Compare","cases":[{"args":["17"],"expected":false},{"args":["18"],"expected":true},{"args":["21"],"expected":true}]},
+  "04": {"skill":"Compare","cases":[{"args":["-1"],"expected":false},{"args":["0"],"expected":true},{"args":["100"],"expected":true},{"args":["101"],"expected":false}]},
+  "05": {"skill":"And","cases":[{"args":["yes","yes"],"expected":true},{"args":["yes","no"],"expected":false},{"args":["no","yes"],"expected":false}]},
+  "06": {"skill":"Or","cases":[{"args":["",""],"expected":false},{"args":["x",""],"expected":true},{"args":["","9"],"expected":true}]},
+  "07": {"skill":"Not","cases":[{"args":["blocked"],"expected":false},{"args":["pending"],"expected":true},{"args":["open"],"expected":true}]},
+  "08": {"skill":"In","cases":[{"args":["Alert: log"],"expected":true},{"args":["OK"],"expected":false},{"args":["preALERT"],"expected":true}]},
+  "09": {"skill":"If","cases":[{"args":["1"],"expected":"available"},{"args":["0"],"expected":"empty"},{"args":["9"],"expected":"available"}]},
+  "10": {"skill":"If","cases":[{"args":["59"],"expected":"retry"},{"args":["60"],"expected":"pass"},{"args":["91"],"expected":"pass"}]},
+  "11": {"skill":"If","cases":[{"args":["-2"],"expected":"negative"},{"args":["0"],"expected":"zero"},{"args":["3"],"expected":"positive"}]},
+  "12": {"skill":"If","cases":[{"args":["2"],"expected":3},{"args":["3"],"expected":6},{"args":["5"],"expected":6},{"args":["6"],"expected":10}]},
+  "13": {"skill":"If","cases":[{"args":["-1"],"expected":"invalid"},{"args":["101"],"expected":"invalid"},{"args":["60"],"expected":"pass"},{"args":["59"],"expected":"retry"},{"args":["90"],"expected":"high"}]},
+  "14": {"skill":"If","cases":[{"args":["  Jo "],"expected":"Jo"},{"args":[""],"expected":"Guest"},{"args":["   "],"expected":"Guest"}]},
+  "15": {"skill":"If","cases":[{"args":["Critical","1"],"expected":"urgent"},{"args":["low","10"],"expected":"urgent"},{"args":["low","3"],"expected":"review"},{"args":["low","2"],"expected":"record"}]}
+}

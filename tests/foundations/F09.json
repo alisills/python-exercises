@@ -1,0 +1,22 @@
+{
+  "01": {"fn":"fix_name","cases":[{"args":[3],"expected":4},{"args":[0],"expected":1},{"args":[-2],"expected":-1}]},
+  "02": {"fn":"numeric_sum","cases":[{"args":["2","3"],"expected":5},{"args":["-4","1"],"expected":-3},{"args":["02","5"],"expected":7}]},
+  "03": {"fn":"last_valid","cases":[{"args":[[3,8]],"expected":8},{"args":[[0]],"expected":0},{"args":[[4,5,6]],"expected":6}]},
+  "04": {"fn":"include_end","cases":[{"args":[0],"expected":[0]},{"args":[1],"expected":[0,1]},{"args":[3],"expected":[0,1,2,3]}]},
+  "05": {"fn":"nonempty","cases":[{"args":["x"],"expected":true},{"args":[" "],"expected":false},{"args":[""],"expected":false}]},
+  "06": {"skill":"Try","fn":"safe_ratio","cases":[{"args":[5,2],"expected":2.5,"numeric":true},{"args":[9,0],"expected":null},{"args":[0,2],"expected":0,"numeric":true}]},
+  "07": {"skill":"Try","fn":"parse_count","cases":[{"args":[" 7 "],"expected":7},{"args":["abc"],"expected":null},{"args":["0"],"expected":0}]},
+  "08": {"skill":"Try","fn":"read_position","cases":[{"args":[["a","b"],-1],"expected":"b"},{"args":[[],0],"expected":null},{"args":[["a"],2],"expected":null}]},
+  "09": {"skill":"Try","fn":"get_field","cases":[{"args":[{"a":"x"},"a"],"expected":"x"},{"args":[{},"a"],"expected":"missing"},{"args":[{"a":""},"a"],"expected":""}]},
+  "10": {"skill":"Raise","fn":"positive_limit","cases":[{"args":[2],"expected":2},{"args":[0],"error":"ValueError"},{"args":[-1],"error":"ValueError"}]},
+  "11": {"skill":"Raise","fn":"require_text","cases":[{"args":["abc"],"expected":"abc"},{"args":[""],"expected":""},{"args":[5],"error":"TypeError"}]},
+  "12": {"fn":"validate_name","cases":[{"args":[" Jo "],"expected":"Jo"},{"args":[null],"error":"TypeError"},{"args":["  "],"error":"ValueError"}]},
+  "13": {"fn":"parse_port","cases":[{"args":["1"],"expected":1},{"args":["65535"],"expected":65535},{"args":["0"],"error":"ValueError"},{"args":["65536"],"error":"ValueError"},{"args":["abc"],"error":"ValueError"}]},
+  "14": {"skill":"Try","fn":"field_status","cases":[{"args":[{}],"expected":"missing"},{"args":[{"count":"x"}],"expected":"invalid"},{"args":[{"count":"0"}],"expected":"ok"}]},
+  "15": {"skill":"Try","fn":"convert_or_default","cases":[{"args":["4",3],"expected":8},{"args":["bad",3],"expected":3},{"args":["0",5],"expected":0}]},
+  "16": {"skill":"Raise","fn":"strict_amount","cases":[{"args":["9"],"expected":9},{"args":[""],"error":"ValueError","cause":"ValueError"},{"args":["NaN"],"error":"ValueError","cause":"ValueError"}]},
+  "17": {"skill":"Try","fn":"parse_rows","cases":[{"args":[["1","x","0"]],"expected":[1,0]},{"args":[[]],"expected":[]},{"args":[["","-4"]],"expected":[-4]}]},
+  "18": {"fn":"first_invalid","cases":[{"args":[["3","x","7"]],"expected":2},{"args":[[]],"expected":null},{"args":[["bad"]],"expected":1}]},
+  "19": {"fn":"range_policy","cases":[{"args":[2,5,2],"expected":true},{"args":[1,1,2],"expected":false},{"args":[5,2,3],"error":"ValueError"}]},
+  "20": {"fn":"audit","cases":[{"args":[["4","bad","-2","0"]],"expected":{"values":[4,0],"rejected":[2,3]}},{"args":[[]],"expected":{"values":[],"rejected":[]}},{"args":[["","3"]],"expected":{"values":[3],"rejected":[1]}}]}
+}

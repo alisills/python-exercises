@@ -1,0 +1,17 @@
+{
+  "01": {"cases":[{"args":[],"values":{"first_name":"Alex"},"output":"Alex"}]},
+  "02": {"cases":[{"args":[],"values":{"seats":12},"output":"12"}]},
+  "03": {"cases":[{"args":[],"values":{"price":2.75},"output":"2.75"}]},
+  "04": {"cases":[{"args":[],"values":{"available":true,"sold_out":false},"output":"True False"}]},
+  "05": {"cases":[{"args":[],"values":{"badge":"007","number":7},"output":"007 7"}]},
+  "06": {"cases":[{"args":[],"values":{"middle_name":null,"nickname":""},"output":"None"}]},
+  "07": {"cases":[{"args":[],"values":{"status":"sent"},"output":"draft\nsent"}]},
+  "08": {"cases":[{"args":[],"values":{"previous":"East","direction":"West"},"output":"East West"}]},
+  "09": {"cases":[{"args":[],"values":{"saved":"A","left":"B","right":"A"},"output":"B A"}]},
+  "10": {"cases":[{"args":[],"values":{"quantity":8,"kind":"int"},"output":"int"}]},
+  "11": {"cases":[{"args":["009"],"values":{"code":"009"},"output":"009","float":[]},{"args":["two words"],"values":{"code":"two words"},"output":"two words","float":[]},{"args":[""],"values":{"code":""},"output":"","float":[]}]},
+  "12": {"cases":[{"args":["008"],"values":{"count":8},"output":"8","float":[]},{"args":["-4"],"values":{"count":-4},"output":"-4","float":[]},{"args":["0"],"values":{"count":0},"output":"0","float":[]}]},
+  "13": {"cases":[{"args":["5"],"values":{"weight":5},"output":"5.0","float":["weight"]},{"args":["2.75"],"values":{"weight":2.75},"output":"2.75","float":["weight"]},{"args":["-0.5"],"values":{"weight":-0.5},"output":"-0.5","float":["weight"]}]},
+  "14": {"cases":[{"args":["007"],"values":{"label":"Room 7","room":7},"output":"Room 7","float":[]},{"args":["0"],"values":{"label":"Room 0","room":0},"output":"Room 0","float":[]},{"args":["22"],"values":{"label":"Room 22","room":22},"output":"Room 22","float":[]}]},
+  "15": {"cases":[{"args":["Ada","21","003"],"values":{"name":"Ada","age":21,"badge":"003"},"output":"Ada 21 003"},{"args":["Bo Li","09","000"],"values":{"name":"Bo Li","age":9,"badge":"000"},"output":"Bo Li 9 000"},{"args":["Z","0","02"],"values":{"name":"Z","age":0,"badge":"02"},"output":"Z 0 02"}]}
+}

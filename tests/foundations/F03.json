@@ -1,0 +1,17 @@
+{
+  "01": {"skill":"Add","cases":[{"args":["3","7"],"expected":10},{"args":["0","8"],"expected":8},{"args":["11","2"],"expected":13}]},
+  "02": {"skill":"Sub","cases":[{"args":["10","4"],"expected":6},{"args":["2","5"],"expected":-3},{"args":["7","7"],"expected":0}]},
+  "03": {"skill":"Mult","cases":[{"args":["4","3"],"expected":12},{"args":["9","0"],"expected":0},{"args":["5","8"],"expected":40}]},
+  "04": {"skill":"Div","cases":[{"args":["9","2"],"expected":4.5},{"args":["2","3"],"expected":0.6666666666666666},{"args":["12","3"],"expected":4}]},
+  "05": {"skill":"FloorDiv","cases":[{"args":["17","5"],"expected":3},{"args":["3","6"],"expected":0},{"args":["12","4"],"expected":3}]},
+  "06": {"skill":"Mod","cases":[{"args":["17","5"],"expected":2},{"args":["3","6"],"expected":3},{"args":["12","4"],"expected":0}]},
+  "07": {"skill":"Pow","cases":[{"args":["4"],"expected":16},{"args":["0"],"expected":0},{"args":["9"],"expected":81}]},
+  "08": {"cases":[{"args":["2","3"],"expected":10},{"args":["8","1"],"expected":18},{"args":["0","4"],"expected":8}]},
+  "09": {"cases":[{"args":["12","4"],"expected":2.5},{"args":["5","2"],"expected":1.5},{"args":["2","1"],"expected":0}]},
+  "10": {"skill":"Mod","cases":[{"args":["23","3"],"expected":2},{"args":["12","48"],"expected":12},{"args":["0","24"],"expected":0}]},
+  "11": {"cases":[{"args":["2","7"],"expected":5},{"args":["-4","2"],"expected":6},{"args":["8","8"],"expected":0}]},
+  "12": {"skill":"AugAssign","cases":[{"args":["40","-8"],"expected":32},{"args":["2","5"],"expected":7},{"args":["9","-9"],"expected":0}]},
+  "13": {"cases":[{"args":["1","2","6"],"expected":3},{"args":["-6","0","3"],"expected":-1},{"args":["3","4","5"],"expected":4}]},
+  "14": {"cases":[{"args":["80","25"],"expected":60},{"args":["10","0"],"expected":10},{"args":["30","15"],"expected":25.5}]},
+  "15": {"cases":[{"args":["2","1","40"],"expected":9},{"args":["1","0","10"],"expected":-4},{"args":["0","3","17"],"expected":0}]}
+}

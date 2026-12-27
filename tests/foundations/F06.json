@@ -1,0 +1,22 @@
+{
+  "01": {"skill":"While","cases":[{"args":["3"],"expected":"+++"},{"args":["1"],"expected":"+"},{"args":["0"],"expected":""}]},
+  "02": {"skill":"While","cases":[{"args":["3"],"expected":"321"},{"args":["0"],"expected":""},{"args":["5"],"expected":"54321"}]},
+  "03": {"skill":"While","cases":[{"args":["1"],"expected":0},{"args":["8"],"expected":3},{"args":["9"],"expected":4}]},
+  "04": {"skill":"For","cases":[{"args":["ab"],"expected":"a.b."},{"args":[""],"expected":""},{"args":["Z"],"expected":"Z."}]},
+  "05": {"skill":"For","cases":[{"args":["4"],"expected":"0123"},{"args":["1"],"expected":"0"},{"args":["0"],"expected":""}]},
+  "06": {"skill":"For","cases":[{"args":["3"],"expected":6},{"args":["0"],"expected":0},{"args":["5"],"expected":15}]},
+  "07": {"skill":"For","cases":[{"args":["6"],"expected":12},{"args":["1"],"expected":0},{"args":["7"],"expected":12}]},
+  "08": {"skill":"For","cases":[{"args":["0"],"expected":1},{"args":["4"],"expected":24},{"args":["6"],"expected":720}]},
+  "09": {"skill":"For","cases":[{"args":["Ada"],"expected":2},{"args":["rhythm"],"expected":0},{"args":["EOu"],"expected":3}]},
+  "10": {"skill":"For","cases":[{"args":["a01b"],"expected":"01"},{"args":["none"],"expected":""},{"args":["1-2"],"expected":"12"}]},
+  "11": {"skill":"Break","cases":[{"args":["ok#x"],"expected":"ok"},{"args":["#"],"expected":""},{"args":["abc"],"expected":"abc"}]},
+  "12": {"skill":"Continue","cases":[{"args":["a b"],"expected":"ab"},{"args":["  "],"expected":""},{"args":["a_b"],"expected":"a_b"}]},
+  "13": {"skill":"Break","cases":[{"args":["x3x9"],"expected":"3"},{"args":["no"],"expected":null},{"args":["0"],"expected":"0"}]},
+  "14": {"skill":"For","cases":[{"args":["aXX"],"expected":3},{"args":["X"],"expected":0},{"args":["aXbX"],"expected":4}]},
+  "15": {"skill":"For","cases":[{"args":["123"],"expected":6},{"args":["007"],"expected":7},{"args":["999"],"expected":27}]},
+  "16": {"skill":"For","cases":[{"args":["YYNYYY"],"expected":3},{"args":["NN"],"expected":0},{"args":["YYNY"],"expected":2}]},
+  "17": {"skill":"Nested","cases":[{"args":["2","3"],"expected":6},{"args":["0","4"],"expected":0},{"args":["3","1"],"expected":3}]},
+  "18": {"skill":"Nested","cases":[{"args":["2","3"],"expected":3},{"args":["3","3"],"expected":5},{"args":["0","2"],"expected":0}]},
+  "19": {"skill":"For","cases":[{"args":["3","4"],"expected":"3 6 9 12"},{"args":["5","1"],"expected":"5"},{"args":["0","2"],"expected":"0 0"}]},
+  "20": {"skill":"Break","cases":[{"args":["FFSFFF#FF"],"expected":2},{"args":["F#FF"],"expected":0},{"args":["FFFF"],"expected":1},{"args":["SFS"],"expected":0}]}
+}

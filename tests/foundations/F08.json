@@ -1,0 +1,22 @@
+{
+  "01": {"fn":"welcome","cases":[{"args":[],"expected":"Welcome aboard"}]},
+  "02": {"fn":"echo","cases":[{"args":["hi"],"expected":"hi"},{"args":[0],"expected":0},{"args":["07"],"expected":"07"}]},
+  "03": {"fn":"double_amount","cases":[{"args":[5],"expected":10},{"args":[-2],"expected":-4},{"args":[0],"expected":0}]},
+  "04": {"fn":"difference","cases":[{"args":[3,8],"expected":5},{"args":[9,2],"expected":-7},{"args":[4,4],"expected":0}]},
+  "05": {"fn":"price_total","cases":[{"args":[2.5,2],"expected":5,"numeric":true},{"args":[],"expected":6,"kwargs":{"count":3,"price":2},"numeric":true},{"args":[3,0],"expected":0,"numeric":true}]},
+  "06": {"fn":"greeting","cases":[{"args":["Ada"],"expected":"Hello Ada"},{"args":["Ada","Dr"],"expected":"Hello Dr Ada"},{"args":["Bo"],"expected":"Hello Bo","kwargs":{"title":""}}]},
+  "07": {"fn":"repeat_label","cases":[{"args":["ha"],"expected":"haha"},{"args":["go",3],"expected":"gogogo"},{"args":["x",0],"expected":""}]},
+  "08": {"fn":"is_positive","cases":[{"args":[5],"expected":true},{"args":[0],"expected":false},{"args":[-1],"expected":false}]},
+  "09": {"fn":"first_word","cases":[{"args":["  hi Jo"],"expected":"hi"},{"args":[""],"expected":null},{"args":["   "],"expected":null}]},
+  "10": {"fn":"adjust","cases":[{"args":[2,3],"expected":5},{"args":[9,-2],"expected":7},{"args":[2,0],"expected":2}]},
+  "11": {"fn":"normalize","cases":[{"args":[" A Li "],"expected":"a li"},{"args":["Bo"],"expected":"bo"},{"args":["  "],"expected":""}]},
+  "12": {"fn":"same_name","cases":[{"args":[" A ","a"],"expected":true},{"args":["Jo","Bo"],"expected":false},{"args":["A B","A  B"],"expected":false}]},
+  "13": {"fn":"total_cost","cases":[{"args":[[2,4]],"expected":6},{"args":[[]],"expected":0},{"args":[[3,3,1]],"expected":7}]},
+  "14": {"fn":"add_copy","cases":[{"args":[["a"],"b"],"expected":["a","b"]},{"args":[[],"x"],"expected":["x"]},{"args":[["a"],"a"],"expected":["a","a"]}]},
+  "15": {"fn":"collect","cases":[{"args":["a"],"expected":["a"]},{"args":["b",["x"]],"expected":["x","b"]},{"args":["c"],"expected":["c"]}]},
+  "16": {"fn":"describe","cases":[{"args":[[3,2]],"expected":{"count":2,"total":5}},{"args":[[]],"expected":{"count":0,"total":0}},{"args":[[-1,0]],"expected":{"count":2,"total":-1}}]},
+  "17": {"fn":"find_position","cases":[{"args":[["A","A"],"A"],"expected":0},{"args":[[],"X"],"expected":null},{"args":[["B","A"],"A"],"expected":1}]},
+  "18": {"fn":"clamp","cases":[{"args":[-2,0,5],"expected":0},{"args":[9,0,5],"expected":5},{"args":[3,0,5],"expected":3},{"args":[5,0,5],"expected":5}]},
+  "19": {"fn":"count_open","cases":[{"args":[[{"status":"Open"},{"status":"done"}]],"expected":1},{"args":[[]],"expected":0},{"args":[[{"status":" OPEN "},{"status":"open"}]],"expected":2}]},
+  "20": {"fn":"receipt","cases":[{"args":[[4,6],3],"expected":{"subtotal":10,"due":7}},{"args":[[]],"expected":{"subtotal":0,"due":0}},{"args":[[2]],"expected":{"subtotal":2,"due":0},"kwargs":{"discount":5}}]}
+}
