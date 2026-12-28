@@ -1,0 +1,336 @@
+{
+  "exercise_01_window": {
+    "name": "window",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              0,
+              "Jo",
+              "fail"
+            ],
+            [
+              3,
+              "Jo",
+              "ok"
+            ],
+            [
+              8,
+              "Jo",
+              "fail"
+            ],
+            [
+              9,
+              "Bo",
+              "fail"
+            ],
+            [
+              10,
+              "Jo",
+              "fail"
+            ]
+          ],
+          9,
+          6
+        ],
+        "result": [
+          [
+            3,
+            "Jo",
+            "ok"
+          ],
+          [
+            8,
+            "Jo",
+            "fail"
+          ],
+          [
+            9,
+            "Bo",
+            "fail"
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              "Jo",
+              "fail"
+            ],
+            [
+              3,
+              "Jo",
+              "ok"
+            ],
+            [
+              8,
+              "Jo",
+              "fail"
+            ],
+            [
+              9,
+              "Bo",
+              "fail"
+            ],
+            [
+              10,
+              "Jo",
+              "fail"
+            ]
+          ],
+          3,
+          0
+        ],
+        "result": [
+          [
+            3,
+            "Jo",
+            "ok"
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise_02_failures": {
+    "name": "failures",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              0,
+              "Jo",
+              "fail"
+            ],
+            [
+              3,
+              "Jo",
+              "ok"
+            ],
+            [
+              8,
+              "Jo",
+              "fail"
+            ],
+            [
+              9,
+              "Bo",
+              "fail"
+            ],
+            [
+              10,
+              "Jo",
+              "fail"
+            ]
+          ]
+        ],
+        "result": {
+          "Jo": 3,
+          "Bo": 1
+        }
+      },
+      {
+        "args": [
+          [
+            [
+              3,
+              "Jo",
+              "ok"
+            ]
+          ]
+        ],
+        "result": {}
+      }
+    ]
+  },
+  "exercise_03_streaks": {
+    "name": "streaks",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              0,
+              "Jo",
+              "fail"
+            ],
+            [
+              3,
+              "Jo",
+              "ok"
+            ],
+            [
+              8,
+              "Jo",
+              "fail"
+            ],
+            [
+              9,
+              "Bo",
+              "fail"
+            ],
+            [
+              10,
+              "Jo",
+              "fail"
+            ]
+          ]
+        ],
+        "result": {
+          "Jo": 2,
+          "Bo": 1
+        }
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              "Jo",
+              "fail"
+            ],
+            [
+              1,
+              "Bo",
+              "fail"
+            ],
+            [
+              2,
+              "Jo",
+              "ok"
+            ]
+          ]
+        ],
+        "result": {
+          "Bo": 1
+        }
+      }
+    ]
+  },
+  "exercise_04_flagged": {
+    "name": "flagged",
+    "cases": [
+      {
+        "args": [
+          {
+            "A": 2,
+            "Z": 3,
+            "B": 1
+          },
+          2
+        ],
+        "result": [
+          "A",
+          "Z"
+        ]
+      },
+      {
+        "args": [
+          {},
+          1
+        ],
+        "result": []
+      }
+    ]
+  },
+  "exercise_05_audit": {
+    "name": "audit",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              0,
+              "Jo",
+              "fail"
+            ],
+            [
+              3,
+              "Jo",
+              "ok"
+            ],
+            [
+              8,
+              "Jo",
+              "fail"
+            ],
+            [
+              9,
+              "Bo",
+              "fail"
+            ],
+            [
+              10,
+              "Jo",
+              "fail"
+            ]
+          ],
+          10,
+          10,
+          2
+        ],
+        "result": {
+          "failures": {
+            "Jo": 3,
+            "Bo": 1
+          },
+          "streaks": {
+            "Jo": 2,
+            "Bo": 1
+          },
+          "flagged": [
+            "Jo"
+          ]
+        }
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              "Jo",
+              "fail"
+            ],
+            [
+              3,
+              "Jo",
+              "ok"
+            ],
+            [
+              8,
+              "Jo",
+              "fail"
+            ],
+            [
+              9,
+              "Bo",
+              "fail"
+            ],
+            [
+              10,
+              "Jo",
+              "fail"
+            ]
+          ],
+          9,
+          1,
+          2
+        ],
+        "result": {
+          "failures": {
+            "Jo": 1,
+            "Bo": 1
+          },
+          "streaks": {
+            "Jo": 1,
+            "Bo": 1
+          },
+          "flagged": []
+        }
+      }
+    ]
+  }
+}

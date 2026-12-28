@@ -1,0 +1,92 @@
+{
+  "parse_line": {
+    "args": [
+      " web : Warn : delay: 3 "
+    ],
+    "result": [
+      "web",
+      "WARN",
+      "delay: 3"
+    ]
+  },
+  "read_log": {
+    "text": " É \n\nend\n",
+    "args": [],
+    "result": [
+      " É ",
+      "",
+      "end"
+    ]
+  },
+  "level_counts": {
+    "args": [
+      [
+        [
+          "web",
+          "WARN",
+          "delay: 3"
+        ],
+        [
+          "db",
+          "INFO",
+          "up"
+        ],
+        [
+          "web",
+          "ERROR",
+          "down"
+        ]
+      ]
+    ],
+    "result": {
+      "INFO": 1,
+      "WARN": 1,
+      "ERROR": 1
+    }
+  },
+  "error_sources": {
+    "args": [
+      [
+        [
+          "web",
+          "ERROR",
+          "down"
+        ],
+        [
+          "web",
+          "ERROR",
+          "down"
+        ],
+        [
+          "db",
+          "INFO",
+          "up"
+        ],
+        [
+          "a",
+          "ERROR",
+          "x"
+        ]
+      ]
+    ],
+    "result": [
+      "a",
+      "web"
+    ]
+  },
+  "analyze": {
+    "text": " web : Warn : delay: 3 \ndb:INFO:up\nbad\nweb:ERROR:down",
+    "args": [],
+    "result": {
+      "counts": {
+        "INFO": 1,
+        "WARN": 1,
+        "ERROR": 1
+      },
+      "error_sources": [
+        "web"
+      ],
+      "rejected": 1
+    }
+  }
+}

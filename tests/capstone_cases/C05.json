@@ -1,0 +1,175 @@
+{
+  "exercise_01_parse_line": {
+    "name": "parse_line",
+    "cases": [
+      {
+        "args": [
+          " web : Warn : delay: 3 "
+        ],
+        "result": [
+          "web",
+          "WARN",
+          "delay: 3"
+        ]
+      },
+      {
+        "args": [
+          "a:warn: "
+        ],
+        "result": null
+      },
+      {
+        "args": [
+          "a:trace:x"
+        ],
+        "result": null
+      },
+      {
+        "args": [
+          "bad"
+        ],
+        "result": null
+      },
+      {
+        "args": [
+          " :info:x"
+        ],
+        "result": null
+      }
+    ]
+  },
+  "exercise_02_read_log": {
+    "name": "read_log",
+    "cases": [
+      {
+        "args": [],
+        "result": [
+          " É ",
+          "",
+          "end"
+        ],
+        "text": " É \n\nend\n"
+      },
+      {
+        "args": [],
+        "result": [],
+        "text": ""
+      }
+    ]
+  },
+  "exercise_03_level_counts": {
+    "name": "level_counts",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "web",
+              "WARN",
+              "delay: 3"
+            ],
+            [
+              "db",
+              "INFO",
+              "up"
+            ],
+            [
+              "web",
+              "ERROR",
+              "down"
+            ]
+          ]
+        ],
+        "result": {
+          "INFO": 1,
+          "WARN": 1,
+          "ERROR": 1
+        }
+      },
+      {
+        "args": [
+          []
+        ],
+        "result": {
+          "INFO": 0,
+          "WARN": 0,
+          "ERROR": 0
+        }
+      }
+    ]
+  },
+  "exercise_04_error_sources": {
+    "name": "error_sources",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "web",
+              "ERROR",
+              "down"
+            ],
+            [
+              "web",
+              "ERROR",
+              "down"
+            ],
+            [
+              "db",
+              "INFO",
+              "up"
+            ],
+            [
+              "a",
+              "ERROR",
+              "x"
+            ]
+          ]
+        ],
+        "result": [
+          "a",
+          "web"
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "result": []
+      }
+    ]
+  },
+  "exercise_05_analyze": {
+    "name": "analyze",
+    "cases": [
+      {
+        "args": [],
+        "result": {
+          "counts": {
+            "INFO": 1,
+            "WARN": 1,
+            "ERROR": 1
+          },
+          "error_sources": [
+            "web"
+          ],
+          "rejected": 1
+        },
+        "text": " web : Warn : delay: 3 \ndb:INFO:up\nbad\nweb:ERROR:down"
+      },
+      {
+        "args": [],
+        "result": {
+          "counts": {
+            "INFO": 0,
+            "WARN": 0,
+            "ERROR": 0
+          },
+          "error_sources": [],
+          "rejected": 2
+        },
+        "text": "\na:info:\n"
+      }
+    ]
+  }
+}

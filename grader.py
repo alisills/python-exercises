@@ -13,6 +13,8 @@ FOUNDATIONS = sorted(page.parent for page in (ROOT / "foundations").glob("F[0-9]
 FOUNDATION_SIZES = (10, 15, 15, 20, 15, 20, 25, 20, 20, 20)
 INTERMEDIATE = sorted(page.parent for page in (ROOT / "intermediate").glob("I[0-9][0-9]_*/README.md"))
 INTERMEDIATE_SIZES = (10, 25, 15, 15, 15, 25, 17)
+CAPSTONES = sorted(page.parent for page in (ROOT / "capstones").glob("C[0-9][0-9]_*/README.md"))
+MILESTONES_PER_PROJECT = 5
 COURSES = sorted((page.parent for group in ("review", "interview_prep")
                   for page in (ROOT / group).glob("[0-9][0-9]_*/README.md")), key=lambda p: p.name)
 LEVEL_SIZES = (20, 14, 11, 11, 19, 24, 11, 11, 11, 10)
@@ -27,6 +29,8 @@ def level_id(folder):
 
 
 def level_size(code):
+    if code.startswith("C"):
+        return MILESTONES_PER_PROJECT
     if code.startswith("F"):
         return FOUNDATION_SIZES[int(code[1:])-1]
     if code.startswith("I"):
@@ -55,10 +59,16 @@ def latest_attempt(folders):
     return None
 
 
+def all_levels():
+    return FOUNDATIONS + INTERMEDIATE + COURSES + CAPSTONES
+
+
 def resume_levels():
-    path = latest_attempt(FOUNDATIONS + INTERMEDIATE + COURSES)
+    path = latest_attempt(all_levels())
     if path is None:
         return FOUNDATIONS
+    if path.parent in CAPSTONES:
+        return [path.parent]
     track = COURSES if path.parent in COURSES else FOUNDATIONS + INTERMEDIATE
     return track[track.index(path.parent):]
 
@@ -93,7 +103,8 @@ def show_hint(folders, number, tier):
         print(f"Hint unavailable: {error}", file=sys.stderr)
         return 1
     _, index, title = path.stem.split("_", 2)
-    print(f"{level_id(path.parent)} - Exercise {index} - {title.replace('_', ' ').capitalize()}")
+    unit = "Milestone" if path.parent in CAPSTONES else "Exercise"
+    print(f"{level_id(path.parent)} - {unit} {index} - {title.replace('_', ' ').capitalize()}")
     print(f"[HINT {tier}/3] {HINT_LEVELS[tier - 1]}\n")
     print(hints[tier - 1])
     return 0
@@ -144,9 +155,24 @@ def grade_level(folder, focus=None):
     return results
 
 
+def level_title(folder):
+    if folder == PREP:
+        return "LeetCode Prep"
+    return folder.name.split("_", 1)[1].replace("_", " ").title().replace("Siem", "SIEM")
+
+
 def show_level(folder, results):
     passed = results.count("passed")
     size = len(results)
+    if folder in CAPSTONES:
+        print(f"CAPSTONE {level_id(folder)} - {level_title(folder)}")
+        labels = {"passed": "PASS", "failed": "FAIL", "open": "OPEN"}
+        for number, state in enumerate(results, 1):
+            try:
+                name = exercise_path(folder, number).stem.split("_", 2)[2]
+            except ValueError:
+                name = "check_starter_filename"
+            print(f"[{labels[state]}] Milestone {number} - {name.replace('_', ' ').capitalize()}")
     bar = "".join({"passed": "#", "failed": "!", "open": "."}[s] for s in results)
     print(f"{folder.name} [{bar}] {passed}/{size} ({passed/size:.0%})")
     print(f"Needs work {results.count('failed')} | Unstarted {results.count('open')}")
@@ -170,7 +196,7 @@ def load_history():
 
 def celebrate(folder, results, focus, history):
     level = level_id(folder)
-    title = "LeetCode Prep" if folder == PREP else folder.name.split("_", 1)[1].replace("_", " ").title()
+    title = level_title(folder)
     previous = history.get(level, [])
     if not isinstance(previous, list):
         previous = []
@@ -180,7 +206,9 @@ def celebrate(folder, results, focus, history):
         new = [focus] if focus in passed else []
     if new:
         numbers = ", ".join(f"{i:02}" for i in new)
-        label = "Exercise" if len(new) == 1 else "Exercises"
+        label = "Milestone" if folder in CAPSTONES else "Exercise"
+        if len(new) > 1:
+            label += "s"
         print(f"Congratulations! {label} {numbers} complete! All checks passed.")
         if folder == PREP:
             for index in new:
@@ -193,8 +221,9 @@ def celebrate(folder, results, focus, history):
                 if link:
                     print(f"Try next on LeetCode: {challenge} - {link}")
     if len(passed) == len(results) and (focus or previous != passed):
-        print(f"Congratulations! You completed Level {level} - {title} "
-              f"with all {len(results)} exercises passed!")
+        kind, units = ("Capstone", "milestones") if folder in CAPSTONES else ("Level", "exercises")
+        print(f"Congratulations! You completed {kind} {level} - {title} "
+              f"with all {len(results)} {units} passed!")
     if focus is not None and len(passed) < len(results):
         # Don't silently consume notices for other exercises graded in the background.
         history[level] = [i for i in passed if i == focus or i in previous]
@@ -212,8 +241,8 @@ def save_history(history):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("course", nargs="?", help="F01-F10, I01-I07 for foundations or 01-10 for the original courses")
-    parser.add_argument("exercise", nargs="?", type=int)
+    parser.add_argument("course", nargs="?", help="F01-F10, I01-I07, 01-10 or C01-C15")
+    parser.add_argument("exercise", nargs="?", type=int, help="exercise or milestone number")
     parser.add_argument("--all", action="store_true", help="verify every level for CI")
     parser.add_argument("--core", action="store_true", help="resume the original ten courses")
     parser.add_argument("--hint", type=int, choices=(1, 2, 3),
@@ -222,27 +251,28 @@ def main():
     if sum([args.all, args.core, args.course is not None]) > 1:
         parser.error("Select one level, --core or --all")
     if args.course:
-        prefix = args.course[:1].upper() if args.course[:1].upper() in ("F", "I") else ""
+        prefix = args.course[:1].upper() if args.course[:1].upper() in ("F", "I", "C") else ""
         args.course = prefix + args.course[len(prefix):].zfill(2)
-        if args.course not in {level_id(p) for p in FOUNDATIONS + INTERMEDIATE + COURSES}:
-            parser.error("Choose F01-F10, I01-I07 or 01-10")
+        if args.course not in {level_id(p) for p in all_levels()}:
+            parser.error("Choose F01-F10, I01-I07, 01-10 or C01-C15")
     if args.exercise is not None and not 1 <= args.exercise <= level_size(args.course):
-        parser.error(f"Level {args.course} has exercises 1 to {level_size(args.course)}")
+        units = "milestones" if args.course.startswith("C") else "exercises"
+        parser.error(f"Level {args.course} has {units} 1 to {level_size(args.course)}")
     if args.hint is not None:
         if args.all or args.core:
             parser.error("Use --hint alone or with a level and optional exercise")
-        folders = FOUNDATIONS + INTERMEDIATE + COURSES
+        folders = all_levels()
         if args.course:
             folders = [folder for folder in folders if level_id(folder) == args.course]
         return show_hint(folders, args.exercise, args.hint)
     failed = False
     history = {} if args.all else load_history()
     if args.all:
-        levels = FOUNDATIONS + INTERMEDIATE + COURSES
+        levels = all_levels()
     elif args.core:
         levels = COURSES
     elif args.course:
-        levels = FOUNDATIONS + INTERMEDIATE + COURSES
+        levels = all_levels()
     else:
         levels = resume_levels()
     for folder in levels:

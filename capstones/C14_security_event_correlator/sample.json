@@ -1,0 +1,198 @@
+{
+  "chronological": {
+    "args": [
+      [
+        [
+          2,
+          "A",
+          "denied"
+        ],
+        [
+          0,
+          "A",
+          "denied"
+        ],
+        [
+          1,
+          "B",
+          "denied"
+        ]
+      ]
+    ],
+    "result": [
+      [
+        0,
+        "A",
+        "denied"
+      ],
+      [
+        1,
+        "B",
+        "denied"
+      ],
+      [
+        2,
+        "A",
+        "denied"
+      ]
+    ]
+  },
+  "group_events": {
+    "args": [
+      [
+        [
+          0,
+          "A",
+          "denied"
+        ],
+        [
+          1,
+          "B",
+          "denied"
+        ],
+        [
+          2,
+          "A",
+          "denied"
+        ]
+      ]
+    ],
+    "result": {
+      "A": [
+        [
+          0,
+          "A",
+          "denied"
+        ],
+        [
+          2,
+          "A",
+          "denied"
+        ]
+      ],
+      "B": [
+        [
+          1,
+          "B",
+          "denied"
+        ]
+      ]
+    }
+  },
+  "link": {
+    "args": [
+      [
+        [
+          0,
+          "A",
+          "denied"
+        ],
+        [
+          1,
+          "B",
+          "denied"
+        ],
+        [
+          2,
+          "A",
+          "denied"
+        ],
+        [
+          3,
+          "A",
+          "accepted"
+        ],
+        [
+          5,
+          "B",
+          "accepted"
+        ],
+        [
+          7,
+          "A",
+          "accepted"
+        ]
+      ]
+    ],
+    "result": [
+      [
+        "A",
+        2,
+        3
+      ],
+      [
+        "B",
+        1,
+        5
+      ]
+    ]
+  },
+  "recent": {
+    "args": [
+      [
+        [
+          "A",
+          2,
+          3
+        ],
+        [
+          "B",
+          1,
+          5
+        ]
+      ],
+      1
+    ],
+    "result": [
+      [
+        "A",
+        2,
+        3
+      ]
+    ]
+  },
+  "correlate": {
+    "args": [
+      [
+        [
+          7,
+          "A",
+          "accepted"
+        ],
+        [
+          5,
+          "B",
+          "accepted"
+        ],
+        [
+          3,
+          "A",
+          "accepted"
+        ],
+        [
+          2,
+          "A",
+          "denied"
+        ],
+        [
+          1,
+          "B",
+          "denied"
+        ],
+        [
+          0,
+          "A",
+          "denied"
+        ]
+      ],
+      1
+    ],
+    "result": [
+      [
+        "A",
+        2,
+        3
+      ]
+    ]
+  }
+}

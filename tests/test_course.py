@@ -150,7 +150,7 @@ class CourseTests(unittest.TestCase):
 
     def test_local_markdown_links(self):
         pages = list(grader.ROOT.glob("*.md"))
-        for group in ("intermediate", "review", "interview_prep", "foundations"):
+        for group in ("intermediate", "review", "interview_prep", "foundations", "capstones"):
             pages.extend((grader.ROOT / group).rglob("README.md"))
         for page in pages:
             relative = page.relative_to(grader.ROOT)

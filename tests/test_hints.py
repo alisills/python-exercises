@@ -15,7 +15,7 @@ class HintCoverage(unittest.TestCase):
     def test_all_exercises(self):
         total = 0
         files = set()
-        for folder in grader.FOUNDATIONS + grader.INTERMEDIATE + grader.COURSES:
+        for folder in grader.all_levels():
             code = grader.level_id(folder)
             files.add(grader.HINTS / folder.parent.name / f"{code}.json")
             entries = grader.load_hints(folder)
@@ -29,7 +29,7 @@ class HintCoverage(unittest.TestCase):
                     self.assertEqual(len({t.strip() for t in tiers}), 3)
                     total += len(tiers)
         self.assertEqual(files, set(grader.HINTS.rglob("*.json")))
-        self.assertEqual(total, 1332)
+        self.assertEqual(total, 1332 + 225)
 
 
 class HintCLI(unittest.TestCase):

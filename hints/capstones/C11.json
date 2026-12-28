@@ -1,0 +1,27 @@
+{
+  "exercise_01_window": [
+    "A time filter has two boundaries.",
+    "Consider both stale and future records.",
+    "Test events exactly on each boundary and a zero-length window with simultaneous events."
+  ],
+  "exercise_02_failures": [
+    "Historical counts survive later success.",
+    "Identify which events should increase a count.",
+    "Trace a failure, a success and another failure for one account. Compare with a success-only account."
+  ],
+  "exercise_03_streaks": [
+    "Each account has independent state.",
+    "Compare the roles of a success in a tally and in a streak.",
+    "Interleave accounts and clear one. Verify zero streaks are absent from the result."
+  ],
+  "exercise_04_flagged": [
+    "A threshold includes its boundary.",
+    "Use the supplied counts without reconstructing any events.",
+    "Try counts just below, at and above the limit. Sort names alphabetically regardless of their counts."
+  ],
+  "exercise_05_audit": [
+    "The window defines which history is available.",
+    "Filter events before interpreting successes or failures.",
+    "Trace a failure just outside the window and a later success. Derive flags from current streaks and compare historical counts."
+  ]
+}

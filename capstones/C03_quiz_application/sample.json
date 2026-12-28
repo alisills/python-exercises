@@ -1,0 +1,89 @@
+{
+  "matches": {
+    "args": [
+      " Blue",
+      "BLUE "
+    ],
+    "result": true
+  },
+  "grade_answers": {
+    "args": [
+      [
+        [
+          "Sky?",
+          "Blue"
+        ],
+        [
+          "2+2",
+          "4"
+        ],
+        [
+          "Day?",
+          "Mon"
+        ]
+      ],
+      [
+        " blue ",
+        "5"
+      ]
+    ],
+    "result": [
+      true,
+      false,
+      false
+    ]
+  },
+  "missed": {
+    "args": [
+      [
+        false,
+        false,
+        true,
+        false
+      ]
+    ],
+    "result": [
+      1,
+      2,
+      4
+    ]
+  },
+  "score": {
+    "args": [
+      [
+        true,
+        false,
+        true
+      ]
+    ],
+    "result": 66
+  },
+  "play": {
+    "args": [
+      [
+        [
+          "Sky?",
+          "Blue"
+        ],
+        [
+          "2+2",
+          "4"
+        ],
+        [
+          "Day?",
+          "Mon"
+        ]
+      ],
+      [
+        " blue ",
+        "4"
+      ]
+    ],
+    "result": {
+      "percent": 66,
+      "retry": [
+        "Day?"
+      ]
+    }
+  }
+}

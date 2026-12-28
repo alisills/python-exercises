@@ -1,0 +1,124 @@
+{
+  "priority": {
+    "args": [
+      [
+        "K",
+        "low",
+        true,
+        3
+      ]
+    ],
+    "result": 4
+  },
+  "score_all": {
+    "args": [
+      [
+        [
+          "K",
+          "low",
+          true,
+          3
+        ],
+        [
+          "A",
+          "high",
+          false,
+          0
+        ],
+        [
+          "X",
+          "medium",
+          true,
+          8
+        ]
+      ]
+    ],
+    "result": [
+      [
+        "K",
+        4
+      ],
+      [
+        "A",
+        3
+      ],
+      [
+        "X",
+        5
+      ]
+    ]
+  },
+  "queue": {
+    "args": [
+      [
+        [
+          "K",
+          4
+        ],
+        [
+          "A",
+          3
+        ],
+        [
+          "X",
+          5
+        ]
+      ]
+    ],
+    "result": [
+      "X",
+      "K",
+      "A"
+    ]
+  },
+  "allocate": {
+    "args": [
+      [
+        "a",
+        "b"
+      ],
+      0
+    ],
+    "result": {
+      "review": [],
+      "backlog": [
+        "a",
+        "b"
+      ]
+    }
+  },
+  "triage": {
+    "args": [
+      [
+        [
+          "K",
+          "low",
+          true,
+          3
+        ],
+        [
+          "A",
+          "high",
+          false,
+          0
+        ],
+        [
+          "X",
+          "medium",
+          true,
+          8
+        ]
+      ],
+      2
+    ],
+    "result": {
+      "review": [
+        "X",
+        "K"
+      ],
+      "backlog": [
+        "A"
+      ]
+    }
+  }
+}

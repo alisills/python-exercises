@@ -1,0 +1,27 @@
+{
+  "exercise_01_records": [
+    "An iterator can expose one measurement at a time.",
+    "Separate blank lines from valid zero readings.",
+    "Check how much input the first yield consumes. Preserve a zero reading and ignore a whitespace-only line."
+  ],
+  "exercise_02_totals": [
+    "A stream cannot necessarily be replayed.",
+    "Keep a running total for each plot.",
+    "Interleave plots and revisit the first. Check that a zero-only plot is still visible."
+  ],
+  "exercise_03_leaders": [
+    "A leaderboard needs deterministic ties.",
+    "Order the whole set before applying the cutoff.",
+    "Compare equal totals near the cutoff. Check zero slots and a limit larger than the group count."
+  ],
+  "exercise_04_report": [
+    "The headline total covers more than the visible ranking.",
+    "Keep the full set of subtotals until the total is known.",
+    "Try showing only the top plot. Check the remaining plots still contribute to the headline."
+  ],
+  "exercise_05_publish": [
+    "The saved report and returned report describe one run.",
+    "Plan around a source that can be read only once.",
+    "Trace mixed blank and valid lines. Reopen the report as JSON, compare both results and check replacement with an empty run."
+  ]
+}
