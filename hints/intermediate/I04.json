@@ -1,0 +1,77 @@
+{
+  "exercise_01_function_values": [
+    "A function can be stored under another name without being called.",
+    "Selecting an operation and applying it are separate events.",
+    "Map each choice to a callable. Reject unknown choices. Try applying the selected operation to two different strings."
+  ],
+  "exercise_02_keyword_only_options": [
+    "A keyword-only parameter makes the purpose of an option visible at a call site.",
+    "A bare star separates positional arguments from named options.",
+    "Place the option beyond the positional boundary. Always clean the name. Test how the function reacts to a second positional value."
+  ],
+  "exercise_03_variable_arguments": [
+    "A variable-length positional parameter collects arguments as a tuple.",
+    "The extremes of a collection determine its span.",
+    "Handle short inputs before looking for extremes. Compare the highest and lowest numbers. Include negative values."
+  ],
+  "exercise_04_keyword_arguments": [
+    "Extra keyword arguments can describe an event with a varying set of fields.",
+    "Keyword collection preserves names even for falsy values.",
+    "Distinguish the source argument from the extra mapping. Combine them without filtering. Check an event with no extras."
+  ],
+  "exercise_05_predicates": [
+    "A predicate makes a decision for one value. A filtering function controls the iteration.",
+    "Evaluate the rule on each original item once.",
+    "Visit items in order. Retain the item when accepted. Compare the number of predicate calls with input length."
+  ],
+  "exercise_06_key_functions": [
+    "A sorting key describes one aspect of each item. Equal keys retain input order.",
+    "Python's stable sorting preserves ties automatically.",
+    "Use a sorting operation that returns a fresh list. Let the supplied key control comparisons. Try two different strings of equal length."
+  ],
+  "exercise_07_progress_callbacks": [
+    "A callback lets the caller choose what to do when work finishes.",
+    "An attempted item may fail before it earns a notification.",
+    "Track positions from one. Complete each conversion before reporting it. Test an error on the second item."
+  ],
+  "exercise_08_closures": [
+    "A returned function can remember the arguments from its creation.",
+    "Each factory call creates a separate environment.",
+    "Keep the limits in the enclosing scope. Return a test for one value. Alternate calls between two different intervals."
+  ],
+  "exercise_09_stateful_closures": [
+    "Successive calls to one closure can share private state. Separate closures should start fresh.",
+    "Rebinding a captured counter requires access to its enclosing scope.",
+    "Keep the next number outside the inner call. Save the value due now before advancing. Interleave two sequences."
+  ],
+  "exercise_10_partial_application": [
+    "Partial application binds some arguments before a later call.",
+    "Think of multiplication as a two-input operation.",
+    "Bind the factor ahead of time. Leave one argument open. Check the returned callable with two different numbers."
+  ],
+  "exercise_11_composition": [
+    "The output of one operation can become the input to the next.",
+    "The starting value also handles a pipeline with no steps.",
+    "Begin each invocation with its own input. Feed each result to the next operation. Try trimming text before measuring it."
+  ],
+  "exercise_12_decorator_basics": [
+    "A decorator receives a function and returns a replacement callable.",
+    "Metadata and arguments both need forwarding.",
+    "Use the standard wrapper metadata helper. Pass positional and named arguments through. Trim the returned text and inspect the wrapper's name."
+  ],
+  "exercise_13_recording_calls": [
+    "A decorator factory accepts configuration before receiving a function.",
+    "Configuration, decoration and invocation happen at different times.",
+    "Capture the log first and the function second. Record its name when called. Test an invocation that raises."
+  ],
+  "exercise_14_dispatch_table": [
+    "A dictionary of functions lets callers add operations without editing the dispatcher.",
+    "Lookup should happen before invocation.",
+    "Select one callable by key. Pass it the value once. Ensure an absent name leaves every other operation untouched."
+  ],
+  "exercise_15_project_review_pipeline": [
+    "Separate filtering, conversion and reporting so each policy can change independently.",
+    "Only accepted items enter the reporting path.",
+    "Decide before converting. Deliver each transformed value before counting it. Check a rejected item that would fail conversion."
+  ]
+}

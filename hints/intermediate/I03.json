@@ -1,0 +1,77 @@
+{
+  "exercise_01_parameter_annotations": [
+    "A parameter annotation describes a caller's input.",
+    "Consider the type of the measurement separately from the measured text.",
+    "Annotate the incoming text and outgoing count. Measure without trimming. Try two spaces."
+  ],
+  "exercise_02_boolean_results": [
+    "A predicate needs a Boolean result even for boundary values.",
+    "A numeric comparison already has a truth type.",
+    "Describe the age and decision separately. Include equality in the adult case. Check the type of the result at the cutoff."
+  ],
+  "exercise_03_list_annotations": [
+    "A collection type describes the container and its elements.",
+    "Preserve the list shape while transforming each element.",
+    "Annotate both sides down to the element type. Build a fresh collection. Try a negative entry and an empty list."
+  ],
+  "exercise_04_fixed_tuples": [
+    "A fixed tuple can store a different type at each position.",
+    "The order of the tuple types must match the returned fields.",
+    "Annotate the two arguments independently. Describe both result positions. Check that the count stays numeric."
+  ],
+  "exercise_05_nested_dictionaries": [
+    "A dictionary annotation pairs a key type with a value type.",
+    "Only the value shape changes between the input and output maps.",
+    "Trace one key from a list of strings to an integer size. Repeat for every key. Check a group with no entries."
+  ],
+  "exercise_06_optional_search": [
+    "An absent value is different from the integer zero.",
+    "The return annotation must cover a match and a miss.",
+    "Track positions from zero. Return the first hit. Verify a missing name differs from the first entry."
+  ],
+  "exercise_07_union_inputs": [
+    "A union allows several input types while retaining one output type.",
+    "Converting every identifier to a number would destroy padding.",
+    "Allow either declared input type. Use a common text representation for display. Compare a number with a padded string."
+  ],
+  "exercise_08_type_aliases": [
+    "Aliases give repeated type shapes readable names.",
+    "Both sides of the operation share the same pair structure.",
+    "Name the two-integer shape once. Reuse the name for parameter and result. Check the order with unequal coordinates."
+  ],
+  "exercise_09_typed_dictionaries": [
+    "A TypedDict describes known field names. Required and optional keys describe presence.",
+    "An optional key can be absent entirely.",
+    "Identify the two always-present fields. Mark the extra key as omittable. Format a record lacking that key."
+  ],
+  "exercise_10_iterable_inputs": [
+    "An Iterable may be consumed only once. A caller can supply a generator.",
+    "Iteration is the only access pattern guaranteed here.",
+    "Describe the element type inside the iterable. Accumulate in one pass. Test with a generator that cannot restart."
+  ],
+  "exercise_11_callable_annotations": [
+    "A Callable annotation describes a function's accepted arguments and result.",
+    "Separate the callback's argument list from its return type.",
+    "Describe one text argument and a text result. Invoke the supplied operation once. Check that its returned text reaches the caller."
+  ],
+  "exercise_12_generic_functions": [
+    "A generic result can preserve the type supplied by the caller.",
+    "Use the same type variable for an element and the result.",
+    "Declare the link between the list and its last item. Select without conversion. Check the exception for no elements."
+  ],
+  "exercise_13_generic_classes": [
+    "An instance can store a value whose type is chosen by its caller.",
+    "The type parameter belongs to the whole holder.",
+    "Use one parameter across the class attribute and getter. Save the supplied object. Verify retrieval preserves identity."
+  ],
+  "exercise_14_reader_protocol": [
+    "A protocol describes the behavior a caller uses without prescribing an implementation.",
+    "The contract requires a reading capability rather than a particular file class.",
+    "Describe the reader method. Read through the supplied object. Count logical lines and check a trailing newline."
+  ],
+  "exercise_15_project_typed_event_feed": [
+    "Annotations help callers but incoming dictionaries still need validation.",
+    "A typed dictionary does not reject malformed records at runtime.",
+    "Check presence and type for both required fields. Count only validated sources. Test a missing message and a numeric source."
+  ]
+}

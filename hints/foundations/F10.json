@@ -1,0 +1,102 @@
+{
+  "exercise_01_file_name": [
+    "A Path represents a file location. Its name includes the extension.",
+    "The final component is a path attribute.",
+    "Use the supplied path directly. Select the filename including its suffix. Try a nested path that does not exist."
+  ],
+  "exercise_02_read_text": [
+    "UTF-8 preserves accented characters. Reading a whole file preserves its final newline.",
+    "A cleanup method would change the file contents.",
+    "Read using the requested encoding. Keep the text exactly as read. Compare an accented word with and without a final newline."
+  ],
+  "exercise_03_lines": [
+    "Splitting text into lines removes line endings while preserving internal blank lines.",
+    "Compare splitlines with splitting on a literal newline.",
+    "Read the text once. Separate logical lines. Test a blank middle line and a trailing newline together."
+  ],
+  "exercise_04_first_line": [
+    "A blank first line differs from a file containing no lines.",
+    "Check whether a line exists before checking its contents.",
+    "Compare an empty file with one containing only a newline. Remove the line ending without stripping other spaces."
+  ],
+  "exercise_05_count_records": [
+    "A physical line may contain only whitespace. A record must contain at least one visible character.",
+    "Test each line after trimming its edges.",
+    "Count only lines with remaining characters. Try tabs, empty lines and padded text in one file."
+  ],
+  "exercise_06_read_optional": [
+    "A missing file raises FileNotFoundError. An empty file exists and contains empty text.",
+    "A fallback should apply only when the path is absent.",
+    "Try a normal text read. Catch only the missing-file case. Confirm that an existing empty file returns text."
+  ],
+  "exercise_07_save_note": [
+    "Writing text can replace a file or create one. Choose the exact line ending requested.",
+    "Choose replacement mode rather than appending.",
+    "Prepare one terminated line. Write it to the destination. Repeat the call and check that no old copy remains."
+  ],
+  "exercise_08_append_note": [
+    "Append mode keeps earlier text. A new file may need to be created.",
+    "Choose a mode that writes at the end.",
+    "Open the destination for appending. Add the terminated note once. Try the same operation on a missing file."
+  ],
+  "exercise_09_save_lines": [
+    "A list of records needs a defined on-disk format. No rows means no line endings.",
+    "Think of the newline as belonging to each record.",
+    "Prepare one terminated line per item. Replace previous contents even for zero rows. Compare no rows with one empty row."
+  ],
+  "exercise_10_word_totals": [
+    "Counting the same word across multiple lines requires a single shared collection of counts.",
+    "Normalize case without stripping punctuation.",
+    "Scan whitespace-separated tokens throughout the file. Update the same map on every line. Try a repeated word with a comma."
+  ],
+  "exercise_11_load_profile": [
+    "A JSON object decodes to a dictionary. JSON numbers and strings retain different types.",
+    "Decode the document before looking for a field.",
+    "Read the object. Query its name with a missing-key fallback. Check that a present empty name is preserved."
+  ],
+  "exercise_12_active_names": [
+    "An array of JSON objects becomes a list of dictionaries. A JSON Boolean becomes a Python Boolean.",
+    "Decide eligibility per record before collecting names.",
+    "Decode the list. Treat missing flags as inactive. Append qualifying names in file order and check a repeated name."
+  ],
+  "exercise_13_load_settings": [
+    "Invalid JSON syntax differs from a valid JSON value with the wrong shape.",
+    "A parser can succeed on a list or number.",
+    "Decode first. Validate the outer container separately. Compare broken syntax, a valid array and an empty object."
+  ],
+  "exercise_14_write_summary": [
+    "Reading a source and writing a report require separate paths. The grader compares parsed JSON, so spacing and key order are flexible.",
+    "Serialization turns a Python mapping into valid JSON.",
+    "Decode the source array. Compute size and sum. Write both to the report path and reopen it as JSON."
+  ],
+  "exercise_15_csv_names": [
+    "CSV allows commas inside quoted fields. Use the standard csv module to respect quoting and a header.",
+    "A dictionary reader associates cells with header names.",
+    "Open for CSV reading. Select the name field per data row. Test a quoted name containing a comma."
+  ],
+  "exercise_16_csv_total": [
+    "CSV fields arrive as strings. Convert a number before using it in a calculation.",
+    "Keep the running total numeric from the start.",
+    "Let the reader consume the header. Convert each units field before adding. Check a header-only file."
+  ],
+  "exercise_17_group_sales": [
+    "A running total per group can span nonadjacent rows.",
+    "Use the team field to select which total to update.",
+    "Read by column name. Convert the units. Try two rows for one team separated by another team."
+  ],
+  "exercise_18_read_events": [
+    "In newline-delimited JSON, each nonblank line is a separate document.",
+    "The file is a sequence of documents rather than one array.",
+    "Skip whitespace-only lines. Decode each remaining line separately. Check its outer type before keeping it."
+  ],
+  "exercise_19_source_counts": [
+    "Filtering before counting avoids creating entries that have no matching events.",
+    "Status and source have different case rules.",
+    "Normalize only the status. Increment a source after a match. Test a source with successes only and two differently cased source names."
+  ],
+  "exercise_20_project_event_report": [
+    "Read events, validate rows, group failures and save a report. Build smaller helpers if useful.",
+    "Accepted rows and failed events are overlapping groups.",
+    "Trim each CSV field. Classify every row exactly once as valid or rejected. Group only valid failures before writing the JSON report."
+  ]
+}

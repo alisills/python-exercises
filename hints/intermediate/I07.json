@@ -1,0 +1,87 @@
+{
+  "exercise_01_find_a_label": [
+    "A search can find text inside a longer word.",
+    "Check whether re.search found a match.",
+    "Keep the case unchanged. Search without word boundaries. Convert the outcome to a Boolean."
+  ],
+  "exercise_02_exact_code": [
+    "A fixed format must occupy the entire string.",
+    "Use full matching with separate letter and digit ranges.",
+    "Set each repetition length explicitly. Restrict both groups to ASCII. Try a valid code with one extra character."
+  ],
+  "exercise_03_first_number": [
+    "A match object holds both text and location.",
+    "Use a repeated digit class to capture a whole run.",
+    "Search once. Handle absence before extracting text. Check that leading zeros remain visible."
+  ],
+  "exercise_04_collect_numbers": [
+    "Each uninterrupted run should form one match.",
+    "Use a multiple-match operation without extra capture groups.",
+    "Restrict digits to ASCII. Repeat the digit class within each match. Check a decimal point separates two runs."
+  ],
+  "exercise_05_whole_words": [
+    "Whole words require boundaries on both sides.",
+    "Combine case-insensitive matching with word boundaries.",
+    "Count matches across the message. Try punctuation beside the target and then an underscore. Compare the two outcomes."
+  ],
+  "exercise_06_split_fields": [
+    "Several delimiter characters can form one separator.",
+    "Use a repeated class combining commas and whitespace.",
+    "Split on delimiter runs. Inspect the two ends for empty strings. Try a line containing only separators."
+  ],
+  "exercise_07_normalize_spaces": [
+    "One substitution can compress a run of different whitespace characters.",
+    "Match one or more whitespace characters together.",
+    "Replace each run with one space. Clean the edges. Check tabs and an all-space line."
+  ],
+  "exercise_08_literal_dots": [
+    "A dot normally has a special meaning in a pattern.",
+    "Make the separator literal and require a full match.",
+    "Require digits on both sides. Check a letter in place of the dot. Try a missing fractional part."
+  ],
+  "exercise_09_optional_prefix": [
+    "An optional group can contain a whole prefix.",
+    "Keep the prefix outside the digit capture.",
+    "Group the prefix as one optional unit. Validate the whole string. Extract only the digits after a successful match."
+  ],
+  "exercise_10_capture_names": [
+    "Capture order can differ from output order.",
+    "Capture the two names on opposite sides of a literal comma.",
+    "Require nonempty letter groups. Handle a failed match. Join the second capture before the first with one space."
+  ],
+  "exercise_11_extract_brackets": [
+    "A greedy wildcard may span neighboring bracket pairs.",
+    "Exclude both bracket characters from the captured content.",
+    "Treat the outer brackets literally. Require some inner text. Collect captures and check adjacent and empty pairs."
+  ],
+  "exercise_12_redact_numbers": [
+    "A minimum repetition count separates short and long numbers.",
+    "Let one match consume the full qualifying run.",
+    "Match at least four consecutive ASCII digits. Substitute once per run. Check a five-digit run beside a three-digit one."
+  ],
+  "exercise_13_repeated_words": [
+    "A backreference matches text seen earlier in the same match.",
+    "Capture the first whole word and refer to it after whitespace.",
+    "Require word boundaries around both occurrences. Keep case significant. Extract the first word only if a pair matches."
+  ],
+  "exercise_14_parse_a_record": [
+    "The two fields use different pattern rules.",
+    "Group the allowed level alternatives before matching the space.",
+    "Validate the entire record. Capture the level and lowercase name separately. Check doubled spaces and an unknown level."
+  ],
+  "exercise_15_summarize_records": [
+    "Counting should happen only after validation.",
+    "Reuse the previous lesson's record shape for each line.",
+    "Start with no counts. Skip nonmatches. Increment only the captured level and verify absent levels stay absent."
+  ],
+  "exercise_16_extract_ip_addresses": [
+    "An address has both a textual shape and numeric limits.",
+    "Check whole whitespace-separated tokens before converting individual parts.",
+    "Check four decimal parts with literal dots. Inspect padding before numeric conversion. Validate each range and retain the original token in order."
+  ],
+  "exercise_17_detect_repeated_failed_logins": [
+    "A login batch has one independent count per account.",
+    "Capture the username only from complete failure records.",
+    "Validate spacing and case first. Tally across intervening successes. Apply the threshold to the final totals and check an exact tie."
+  ]
+}

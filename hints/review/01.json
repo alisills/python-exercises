@@ -1,0 +1,102 @@
+{
+  "exercise_01_creating_variables": [
+    "Quotes make even digits into text.",
+    "Decide which name holds text, which holds a count and which answers a yes-or-no question.",
+    "Read each assignment from right to left. Alex needs quotes, the age needs digits and the student flag needs a capitalized Boolean."
+  ],
+  "exercise_02_basic_types": [
+    "A value's type affects what Python can do with it.",
+    "Which value would lose information if its leading zeros disappeared?",
+    "Keep the product code intact as text. Check that quantity is a whole number and price has a decimal point."
+  ],
+  "exercise_03_printing_values": [
+    "Storing a value produces no console output.",
+    "Use the names you assigned as inputs to print.",
+    "Display the name first. Start a separate print call for the age and check that no labels appear."
+  ],
+  "exercise_04_format_a_greeting": [
+    "An f-string can evaluate a name inside text.",
+    "Separate the punctuation that stays fixed from the name that can change.",
+    "Mark the string with the f prefix. Put only the variable inside braces and check the space after the comma."
+  ],
+  "exercise_05_split_tickets": [
+    "Whole shares and leftovers describe different parts of division.",
+    "Look up floor division and remainder in Python's arithmetic operators.",
+    "Use people as the divisor both times. Multiply the share back by the number of people and add the leftover to check the ticket count."
+  ],
+  "exercise_06_calculate_receipt": [
+    "Digits in quotes still behave like text.",
+    "Choose a conversion that keeps cents for the price and one that counts whole items for quantity.",
+    "Keep the original text variables. Inspect both converted values before multiplying them together."
+  ],
+  "exercise_07_compare_scores": [
+    "A comparison evaluates to a Boolean.",
+    "Does a tie count as strictly higher?",
+    "Compare the two names twice. Check that equality uses two equals signs and that neither result is quoted."
+  ],
+  "exercise_08_check_access": [
+    "Two conditions can be required together or accepted separately.",
+    "Imagine presenting a badge without a ticket at each entrance.",
+    "Choose the operator that needs both facts for main_access. For backup_access consider whether one true fact suffices."
+  ],
+  "exercise_09_choose_result": [
+    "A branch chooses which assignment runs.",
+    "Decide which side of the cutoff includes a score exactly at the pass mark.",
+    "Trace the supplied score through the condition. Check that both branches assign the same name."
+  ],
+  "exercise_10_classify_scores": [
+    "Python takes the first matching branch in a chain.",
+    "A distinction score also meets the lower pass threshold.",
+    "Check the higher threshold first. Give the remaining scores a pass check and a fallback, then print once after the chain."
+  ],
+  "exercise_11_count_down": [
+    "A while loop checks its condition before every trip through the body.",
+    "Which value should be visible before the first decrease?",
+    "Trace remaining at the print call and after the decrease. Zero should end the loop before another line appears."
+  ],
+  "exercise_12_sum_multiples": [
+    "An accumulator remembers the sum across iterations.",
+    "A range can advance in steps of three and excludes its stop value.",
+    "List the five multiples from 3 to 15. Check the loop reaches the last one and only prints after all additions."
+  ],
+  "exercise_13_daily_visits": [
+    "A list position differs from the value stored there.",
+    "Index zero starts at the left. Negative indices count from the right.",
+    "Read both ends of visits without removing anything. Check that the middle zero stays in place."
+  ],
+  "exercise_14_track_visits": [
+    "A list can change after you create it.",
+    "Appending changes visits in place. What does append itself return?",
+    "Keep the list bound to visits. After adding the new day, calculate both the total and peak from the updated list."
+  ],
+  "exercise_15_coordinate_tuple": [
+    "Unpacking gives each tuple position its own name.",
+    "Match the left-to-right order of coordinates to the names x and y.",
+    "Create point first. Unpack its two entries together and print the individual values without tuple punctuation."
+  ],
+  "exercise_16_define_a_function": [
+    "Defining a function saves instructions for later.",
+    "The welcome message belongs in the indented body.",
+    "Check that welcome needs no arguments. Leave the body before calling it so it runs once."
+  ],
+  "exercise_17_greet_by_name": [
+    "A parameter receives a fresh value on each call.",
+    "Which part of the greeting should change for a different visitor?",
+    "Use name inside the printed greeting. Supply Alex at the call site and check the single separating space."
+  ],
+  "exercise_18_check_even_numbers": [
+    "Evenness depends on the remainder after division by two.",
+    "A comparison can supply a Boolean directly to the caller.",
+    "Trace one odd and one even number. Store the result of the requested call outside the function and check that it is a Boolean."
+  ],
+  "exercise_19_age_next_year": [
+    "An assertion tests a prediction about a returned value.",
+    "Predict the next age independently before writing each check.",
+    "Make next_year usable with different ages. Compare two calls with their expected answers and expect silence when both pass."
+  ],
+  "exercise_20_basic_calculator": [
+    "The operator argument selects the arithmetic to perform.",
+    "Trace subtraction first because the order of the operands matters.",
+    "Match each symbol to one calculation. Return the number to the caller and use a separate assertion for each operation."
+  ]
+}

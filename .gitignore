@@ -1,4 +1,5 @@
 # Local progress and IDE settings
+/.local/
 .practice/
 .idea/
 *.iml

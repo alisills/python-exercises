@@ -10,6 +10,16 @@ Found an unclear prompt, a broken link or a grading mismatch? Open an issue with
 4. Run both commands below from the repository root after reviewing the code you will execute.
 5. Open a pull request describing the learner-facing change and the checks you ran. Include only material you have permission to share. Leave out IDE settings, real logs and credentials.
 
+## Writing optional hints
+
+Read the starter and its grading checks together. Edit the UTF-8 file at `hints/<track>/<level>.json`, such as [Review 01](hints/review/01.json). Use the complete starter filename without `.py` as the key. Keep three distinct, nonempty strings in order.
+
+1. **Concept** recalls one idea the learner can apply.
+2. **Direction** points to a decision, operation or useful question.
+3. **Breakdown** walks through smaller reasoning steps or an edge case without giving a complete solution.
+
+Each tier appears alone. Check that it makes sense independently and respects the exercise's input, output and mutation rules. Preview each tier with `python grader.py 01 01 --hint 1`, changing the identifiers and tier as needed. Keep hints separate from starter files.
+
 ## Local checks
 
 ```sh

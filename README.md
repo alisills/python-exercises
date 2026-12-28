@@ -62,6 +62,20 @@ Your TODO 1 output: Start
 Your TODO 2 output: Finish
 ```
 
+## Optional hints
+
+Every exercise has three offline hints. Start with **1 · Concept** to recall the idea, try **2 · Direction** for an approach, or use **3 · Breakdown** to trace smaller steps. Each request shows only the chosen hint. It never runs your submission or updates progress.
+
+```sh
+python grader.py --hint 1
+python grader.py I07 --hint 2
+python grader.py F01 02 --hint 3
+```
+
+The first command uses your most recently modified attempt across all tracks. The second searches only I07. Files with syntax errors count as attempts. Comment-only starters are skipped. With no attempts, the grader chooses the first exercise in the selected level or F01 01 across tracks.
+
+Use both identifiers as in the third command to choose an exercise directly, even before you start it. Leave out `--all` and `--core` when asking for a hint.
+
 ## How scoring works
 
 Passing an exercise earns a completion message. Passing every exercise in a level earns a separate congratulations before the dashboard advances. The dashboard remembers previous notices in the local, Git-ignored file `.practice/completion.json`. Selecting a specific exercise shows its success again when it passes. Your saved Python files determine your score.

@@ -1,0 +1,57 @@
+{
+  "exercise_01_rotate_playlist": [
+    "A rotation preserves the relative order of all but the moved item.",
+    "Slices can describe the last item and the preceding stretch even on an empty list.",
+    "Join the two pieces in their new order. Check that repeated titles survive and the original playlist stays intact."
+  ],
+  "exercise_02_coordinate_pairs": [
+    "The position of each coordinate carries meaning.",
+    "A comma groups values into a tuple.",
+    "Check that horizontal comes first and that the returned pair has tuple type even when the values match."
+  ],
+  "exercise_03_undo_edits": [
+    "Undo follows last in, first out.",
+    "Look for a list operation that both removes and returns an item.",
+    "Trace two undos on the same list. Let the empty case signal IndexError."
+  ],
+  "exercise_04_queue_requests": [
+    "A queue serves the oldest request first.",
+    "Which end of a deque holds the first arrival?",
+    "Remove from that end and pass the removed request back. Check the next request and the error on an empty queue."
+  ],
+  "exercise_05_unique_visitors": [
+    "Sets collapse repeated visits by the same user.",
+    "Union answers either day and intersection answers both days.",
+    "Turn each day's visits into distinct users. Check the order of the two result sets using one visitor seen on only one day."
+  ],
+  "exercise_06_user_roles": [
+    "A missing key can be a normal lookup result.",
+    "Compare direct indexing with the dictionary get method.",
+    "Try a known and an unknown name. Check that the missing lookup leaves the mapping unchanged."
+  ],
+  "exercise_07_word_counts": [
+    "Equivalent spellings should share a counter.",
+    "Normalize each whitespace-separated token before using it as a key.",
+    "Compare a capitalized word with the same word ending in a comma. Remove trailing punctuation and increment the shared count."
+  ],
+  "exercise_08_group_events_by_source": [
+    "A single key can own a list of many messages.",
+    "Create a fresh list only on the first encounter with a source.",
+    "Trace sources A, B, A. The second A message belongs after the first and must leave B's list untouched."
+  ],
+  "exercise_09_rank_users": [
+    "A sort key can have a primary and a secondary part.",
+    "Reversing the whole order would also reverse alphabetical ties.",
+    "Try two equal counts and one larger count. Change the direction of the numeric part alone and return the ordered names."
+  ],
+  "exercise_10_recent_messages": [
+    "The three-message limit applies independently to each source.",
+    "Decide which end of a source's history holds its oldest message.",
+    "Interleave two sources and add a fourth message to one. Check that only its oldest message disappears and retained messages stay in arrival order."
+  ],
+  "exercise_11_activity_report": [
+    "Counting and ranking use different views of the same events.",
+    "Count occurrences by name before worrying about the order of rows.",
+    "Keep repeated messages in the tally. Order the resulting pairs by larger totals first and alphabetically within a tie, retaining both fields."
+  ]
+}

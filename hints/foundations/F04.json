@@ -1,0 +1,102 @@
+{
+  "exercise_01_character_count": [
+    "Spaces count as characters too.",
+    "Measure the whole input with len.",
+    "Keep whitespace intact. Compare a blank line with a line containing one space."
+  ],
+  "exercise_02_first_character": [
+    "Positions in a string start at zero.",
+    "Use a single index to pick a character.",
+    "Find the leftmost position. Test with a single letter and a longer word."
+  ],
+  "exercise_03_last_character": [
+    "Negative positions count from the right.",
+    "The last position is one step back from the end.",
+    "Use a position that works at every length. Try a line ending in a space."
+  ],
+  "exercise_04_short_code": [
+    "A slice can stop beyond the end safely.",
+    "The stop position is excluded.",
+    "Start at the left edge. Stop just before the fourth character. Try two letters."
+  ],
+  "exercise_05_drop_prefix": [
+    "Dropping a prefix means keeping the rest.",
+    "An omitted slice end includes the whole tail.",
+    "Count past two characters. Keep everything from there onward. A one-letter input should leave empty text."
+  ],
+  "exercise_06_middle_text": [
+    "Slice boundaries can count from opposite ends.",
+    "Skip one character on each side.",
+    "Start just after the first character. Stop before the last. Try a two-letter word."
+  ],
+  "exercise_07_alternate_letters": [
+    "A slice step controls the gaps between positions.",
+    "Count how far apart the requested indices are.",
+    "Keep the first letter. Advance by the same stride across the string. Check both odd and even lengths."
+  ],
+  "exercise_08_reverse_code": [
+    "A negative slice step moves backward.",
+    "Let the direction determine both default boundaries.",
+    "Walk from right to left one position at a time. Verify that spaces move with the other characters."
+  ],
+  "exercise_09_clean_edges": [
+    "Outer whitespace surrounds the useful part of a string.",
+    "Look for a method that strips both ends.",
+    "Clean each edge in one operation. Confirm that two interior spaces stay together."
+  ],
+  "exercise_10_lowercase_name": [
+    "String methods produce new text.",
+    "Look for the lowercase conversion method.",
+    "Apply the transformation and keep its return value. Check mixed letters and digits."
+  ],
+  "exercise_11_upper_badge": [
+    "Cleaning and changing case are separate operations.",
+    "A method can act on the previous method's result.",
+    "Trim the badge. Capitalize every remaining letter. Check that internal spaces survive."
+  ],
+  "exercise_12_replace_spaces": [
+    "Repeated separators carry information here.",
+    "String replacement acts on every matching space.",
+    "Choose one ordinary space as the old text. Replace it with one underscore. Try two adjacent spaces."
+  ],
+  "exercise_13_count_marks": [
+    "Counting occurrences differs from finding a position.",
+    "Look for a string method that counts a substring.",
+    "Use one mark as the search text. Check consecutive marks and a line with none."
+  ],
+  "exercise_14_find_colon": [
+    "A search can report a position or a missing marker.",
+    "Compare how find and index handle missing text.",
+    "Search from the beginning. Check a leading colon, two colons and no colon."
+  ],
+  "exercise_15_starts_with_error": [
+    "A prefix must begin at the first character.",
+    "Use a prefix test that produces a Boolean.",
+    "Preserve the original case. Compare a leading error label with the same label after a space."
+  ],
+  "exercise_16_text_extension": [
+    "An extension belongs at the end of a filename.",
+    "Normalize case before testing the suffix.",
+    "Include the dot in the suffix. Test an uppercase extension and a filename with another extension after it."
+  ],
+  "exercise_17_join_names": [
+    "Whitespace on either input can create an extra gap.",
+    "Trim the names separately before joining.",
+    "Clean each name. Supply the gap yourself. Try spaces on both sides of both names."
+  ],
+  "exercise_18_format_badge": [
+    "A numeric format can specify a minimum field width.",
+    "Look up zero filling in an f-string format specification.",
+    "Keep the ID numeric. Format its field to three places. Add the hyphen outside the field and test a four-digit ID."
+  ],
+  "exercise_19_format_money": [
+    "Displayed precision belongs to the formatted string.",
+    "Fixed-point formatting preserves trailing zeros.",
+    "Put the currency symbol outside the numeric field. Set two fractional places. Try a whole dollar amount."
+  ],
+  "exercise_20_project_log_label": [
+    "A log label combines literal punctuation with two fields.",
+    "Each field has its own cleaning rule.",
+    "Trim both inputs. Uppercase only the source. Surround it with brackets and check the gap before the message."
+  ]
+}

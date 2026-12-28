@@ -1,0 +1,127 @@
+{
+  "exercise_01_word_list": [
+    "split with no separator groups words and ignores extra whitespace.",
+    "Repeated spaces should not create empty entries.",
+    "Use whitespace splitting on the whole line. Compare multiple gaps with an all-space line."
+  ],
+  "exercise_02_first_and_last": [
+    "List indices work like string indices. Each item here is a whole word.",
+    "Pick both endpoints even if they coincide.",
+    "Split before indexing. Collect the left and right selections separately. Test a single word."
+  ],
+  "exercise_03_first_three": [
+    "List slices preserve order. Short lists can be sliced safely.",
+    "Use a slice with an exclusive stop.",
+    "Split into words. Stop before the fourth word. Test a line containing only two."
+  ],
+  "exercise_04_append_guest": [
+    "append adds one item to the end of an existing list.",
+    "Appending changes the existing list and returns no list.",
+    "Build the guest list first. Append once. Inspect the list itself after the change."
+  ],
+  "exercise_05_insert_guest": [
+    "insert places one item before the current item at a position.",
+    "The front has position zero.",
+    "Split the existing names. Insert before the first position. Check the result with no previous guests."
+  ],
+  "exercise_06_remove_last": [
+    "pop removes and returns an item. An empty list has no final item.",
+    "Guard the removal with a nonempty check.",
+    "Remove at most one item. Keep the remaining list, even when it becomes empty."
+  ],
+  "exercise_07_remove_one": [
+    "remove uses an item value and removes its first occurrence. Guard against a missing value.",
+    "Check membership before removal.",
+    "Handle a missing target without changing the list. Try a target appearing twice and check the later copy."
+  ],
+  "exercise_08_join_lists": [
+    "List extension adds the individual elements of a second collection.",
+    "Appending a list as one item would create a nested list.",
+    "Split each line independently. Extend the first collection. Verify every element is a word."
+  ],
+  "exercise_09_sort_names": [
+    "Sorting strings uses alphabetic order for simple lowercase English letters.",
+    "A sorted copy lets you use the returned list directly.",
+    "Sort the words as a group. Test a name that appears twice and check both copies remain."
+  ],
+  "exercise_10_number_list": [
+    "Tokens from split are text until you convert each one.",
+    "Perform conversion inside the traversal.",
+    "Read tokens in order. Convert each one separately. Try negative numbers and an empty line."
+  ],
+  "exercise_11_peak_count": [
+    "Numeric ordering differs from alphabetic ordering. Decide what an empty input means before taking a maximum.",
+    "Compare numbers after converting all tokens.",
+    "Handle an empty collection separately. Compare a one-digit number with a larger two-digit number."
+  ],
+  "exercise_12_keep_positive": [
+    "Filtering selects a subset of entries without changing their order.",
+    "Test each converted integer against a strict lower bound.",
+    "Start with no accepted values. Keep each positive value in arrival order. Try zero and repeated positives."
+  ],
+  "exercise_13_row_matrix": [
+    "A nested list preserves row boundaries. Each row is itself a list.",
+    "The outer list represents rows, not words.",
+    "Split each line independently. Collect both lists without merging. Check that a blank row still has a place."
+  ],
+  "exercise_14_flatten_rows": [
+    "Nested loops can process an entire row before visiting the next one.",
+    "Put the conversion inside the word loop.",
+    "Visit rows in input order. For each word add its uppercase form to one shared list. Try a blank first row."
+  ],
+  "exercise_15_point_pair": [
+    "Tuples store an ordered group that cannot be reassigned item by item.",
+    "The comma separates items in a tuple.",
+    "Convert both coordinates first. Group them in their original order. Check the container type."
+  ],
+  "exercise_16_split_point": [
+    "Unpacking assigns consecutive values to separate names.",
+    "Two coordinates need two receiving names.",
+    "Separate the pair. Ensure each component is numeric before combining. Try opposite signs."
+  ],
+  "exercise_17_unique_names": [
+    "A set stores unique values without a defined order.",
+    "A set removes repetitions automatically.",
+    "Split into full names before conversion. Check that different capitalizations remain distinct."
+  ],
+  "exercise_18_both_days": [
+    "Intersection keeps only values shared by both sets.",
+    "Only names present on both sides qualify.",
+    "Build one set per day. Find their common members. Test days with no overlap."
+  ],
+  "exercise_19_new_names": [
+    "Set difference is directional. The order of the two sets matters.",
+    "Start with the day whose new arrivals you want.",
+    "Collect each day's names separately. Remove returning names from consideration. Check a name seen only on day one."
+  ],
+  "exercise_20_create_record": [
+    "A dictionary uses meaningful keys to identify fields.",
+    "Separate fixed field names from their changing values.",
+    "Keep the name as text. Convert the age before placing both under the required keys. Check each field type."
+  ],
+  "exercise_21_lookup_role": [
+    "Dictionary lookup can supply a fallback for a key that is absent.",
+    "The get method accepts a value for unknown keys.",
+    "Build the two known entries first. Query by the supplied name. Try an unfamiliar spelling."
+  ],
+  "exercise_22_word_counts": [
+    "A dictionary can keep a separate counter for each distinct word.",
+    "An unseen word has a starting count of zero.",
+    "Visit words in order. Retrieve the previous count for that word. Increase only that entry. Test separated repeats."
+  ],
+  "exercise_23_group_initials": [
+    "Each dictionary value can itself be a list. Give different keys independent lists.",
+    "Create a bucket only on the first visit to an initial.",
+    "Use the first character as the key. Append the whole word. Check two words sharing an initial with another word between them."
+  ],
+  "exercise_24_count_positions": [
+    "enumerate provides an index and a value together.",
+    "The position belongs to the original list.",
+    "Enumerate before filtering. Collect indices of equal words. Check a match at zero and a later repeat."
+  ],
+  "exercise_25_project_visit_report": [
+    "Combine case normalization, a set and a dictionary of counts.",
+    "Normalize before measuring uniqueness.",
+    "Keep every visit for the total. Group lowercase names for counts. Check that counts sum to the total and keys match the distinct names."
+  ]
+}

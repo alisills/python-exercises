@@ -1,0 +1,122 @@
+{
+  "exercise_01_repeat_visitors": [
+    "The second arrival determines output order.",
+    "Distinguish a first visit from a return already reported.",
+    "Trace two people returning in reverse order. Record a name only as it crosses from one visit to two and ignore later visits."
+  ],
+  "exercise_02_missing_label_tiles": [
+    "A letter in stock can satisfy just one request.",
+    "Track remaining quantities separately from the missing letters.",
+    "Walk through the requested label in order. Spend available copies and preserve each shortage at the moment it occurs."
+  ],
+  "exercise_03_repair_a_playlist": [
+    "The original playlist has an active prefix and an unused tail.",
+    "A write position can lag behind a scan whenever a skip appears.",
+    "Move retained titles forward in order. Fill remaining positions only after the scan and compare the tail length with the requested return value."
+  ],
+  "exercise_04_meter_changes": [
+    "A span is the difference between two cumulative readings.",
+    "Prepare totals at boundaries, including the one before day zero.",
+    "Use the two requested boundaries directly. Check that identical boundaries cancel and that a stop at the list length is valid."
+  ],
+  "exercise_05_quiet_shifts": [
+    "Neighboring windows share most readings.",
+    "Track the value leaving and the value entering as the start advances.",
+    "Check that a complete first window fits. Compare each full sum with the inclusive limit and record its starting position."
+  ],
+  "exercise_06_check_nested_deliveries": [
+    "The latest unclosed package must close first.",
+    "A stack can remember IDs as well as nesting depth.",
+    "Check each close against the top before removing anything. Distinguish an immediate mismatch from openings left over at the end."
+  ],
+  "exercise_07_previous_higher_readings": [
+    "A newer reading can make earlier candidates permanently irrelevant.",
+    "Keep a decreasing stack of positions so distance and value are both available.",
+    "Discard candidates no higher than the current reading. Inspect the surviving top before adding this position and trace two equal readings."
+  ],
+  "exercise_08_ticket_price_bands": [
+    "Affordable prices occupy a prefix of the sorted list.",
+    "Find the boundary immediately after all ties with the limit.",
+    "Use a binary search for the first price above the limit. Compare that position with the count for limits below and above every price."
+  ],
+  "exercise_09_breaks_in_studio_bookings": [
+    "A nested booking cannot shorten an occupied stretch.",
+    "Scan a copy in start order while remembering the farthest occupied end.",
+    "Extend coverage across overlaps and touching times. Record a break only when the next start lies strictly beyond coverage."
+  ],
+  "exercise_10_courier_assignments": [
+    "A small capable courier leaves larger capacities available.",
+    "Compare sorted copies from the lightest package and smallest capacity.",
+    "Discard a courier too small for even the lightest remaining package. On a match retire both participants and preserve duplicate weights left over."
+  ],
+  "exercise_11_split_a_relay_chain": [
+    "A fast pointer can reveal parity while a slower one locates the middle.",
+    "Remember the node immediately before the slow pointer.",
+    "Trace chains of four and five nodes with a two-to-one pace. Check how the fast pointer stops to decide whether to skip a center node."
+  ],
+  "exercise_12_printer_availability": [
+    "Each printer has a time when it next becomes free.",
+    "A min-heap can hold one availability time per printer.",
+    "Begin with all printers free together. Record the earliest free time before adding the job duration and returning that printer to the pool."
+  ],
+  "exercise_13_floor_budgets": [
+    "Depth determines which budget receives a node's value.",
+    "Carry depth with each node or process one queue layer at a time.",
+    "Count the root at depth zero. Trace a missing child beside a real child and check that missing nodes add no levels."
+  ],
+  "exercise_14_shelf_neighbors": [
+    "An exact match is neither strict neighbor.",
+    "Consider separate searches for lower and higher candidates in the ordered tree.",
+    "When a value qualifies, look for a closer one on the side toward the target. At equality inspect smaller and larger subtrees separately."
+  ],
+  "exercise_15_garden_fencing": [
+    "Perimeter counts exposed sides of connected cells.",
+    "Distinguish a visited planted neighbor from an empty neighbor.",
+    "Start only on a planted cell. Visit each connected cell once and inspect all four sides, including those beyond the grid."
+  ],
+  "exercise_16_relay_reach": [
+    "A hop limit bounds breadth-first exploration.",
+    "Represent both directions of every link and mark discoveries early.",
+    "Start at distance zero. Include stations at the limit without expanding them and sort the distinct IDs at the end."
+  ],
+  "exercise_17_build_waves": [
+    "A round contains tasks ready at its beginning.",
+    "Keep newly released tasks separate from the current round.",
+    "Process the sorted ready group together. Reduce pending requirements for the next group and compare completed tasks with the total if work stalls."
+  ],
+  "exercise_18_catalog_updates": [
+    "A trie path can represent a prefix without representing a complete word.",
+    "Keep separate counts for visits through a node and endings there.",
+    "Trace adding the same word twice and a longer extension. Read the appropriate counter for each query and use zero for missing paths."
+  ],
+  "exercise_19_workshop_bundles": [
+    "Workshop positions distinguish choices with identical prices.",
+    "Choosing only later indices prevents reuse and permutations.",
+    "Explore candidate positions in ascending order. Stop a branch on an exact budget and check that zero accepts the initial empty selection."
+  ],
+  "exercise_20_delivery_energy": [
+    "The best cost at a pad includes its landing charge.",
+    "Which earlier pads can reach this one in a single legal jump?",
+    "Seed the starting cost. Compare only valid predecessors one or three places back and guard against Python's negative indexing."
+  ],
+  "exercise_21_harvest_route": [
+    "A reachable cell with zero reward differs from an unreachable cell.",
+    "The only possible arrivals come from above and from the left.",
+    "Check the starting cell separately. Ignore blocked or unreachable predecessors and add the current reward only when a route exists."
+  ],
+  "exercise_22_changed_switches": [
+    "A changed switch has different bits in the two masks.",
+    "Which bitwise operation marks precisely the disagreements?",
+    "Read the difference mask from the low bit upward. Advance the position even across unchanged bits and check identical inputs."
+  ],
+  "exercise_23_shared_print_blocks": [
+    "A shared length must tile both strings exactly.",
+    "Common divisors narrow the search but matching content decides it.",
+    "Try a prefix for each candidate length. Reconstruct both strings from that same block and count every length that succeeds."
+  ],
+  "exercise_24_reachable_clinics": [
+    "Weighted travel time can favor a route with more roads.",
+    "Use a minimum-time priority queue and remember the best arrival per clinic.",
+    "Follow only outgoing roads. Skip outdated offers, include exact-budget arrivals and order the final pairs by clinic ID."
+  ]
+}

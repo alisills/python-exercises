@@ -1,0 +1,52 @@
+{
+  "exercise_01_first_run": [
+    "Quoted text is a string. The console shows its contents.",
+    "Look for the built-in that sends a message to the console.",
+    "Place the whole greeting inside one pair of quotes. Check the capital letters and the single space between words."
+  ],
+  "exercise_02_two_lines": [
+    "Python runs statements from top to bottom.",
+    "Each ordinary print call finishes its own line.",
+    "Start with the first message. Add the second below it. Compare the order and check for extra blank lines."
+  ],
+  "exercise_03_comments": [
+    "Comments explain code without producing output.",
+    "A hash mark makes the rest of that line a comment.",
+    "Put your explanation on a separate line. Check that only the readiness message reaches the console."
+  ],
+  "exercise_04_case_sensitive_names": [
+    "Python names distinguish uppercase from lowercase.",
+    "Check the function name separately from the quoted message.",
+    "Look left of the opening parenthesis for capitals. Then check the first letter inside the quotes."
+  ],
+  "exercise_05_matching_quotes": [
+    "A quote can be punctuation or a string delimiter.",
+    "Choose outer quotes different from the apostrophe in the message.",
+    "Locate the apostrophe first. Enclose the entire phrase with matching double quotes and check for extra punctuation."
+  ],
+  "exercise_06_indentation": [
+    "Leading spaces tell Python which statements belong together.",
+    "These directions are independent top-level statements.",
+    "Line up the beginnings of both calls with the left edge. Keep the second direction below the first."
+  ],
+  "exercise_07_separating_fields": [
+    "A separator sits between values in one print call.",
+    "The sep option replaces the usual space.",
+    "Supply the colors as two pieces of text. Choose the slash as their separator. Check that neither end has a slash."
+  ],
+  "exercise_08_line_endings": [
+    "A line break is the default ending of a print call.",
+    "Change the ending of the first call only.",
+    "Let the first call supply the gap. Check that the second message starts without an extra space and ends the line."
+  ],
+  "exercise_09_read_a_line": [
+    "Reading a line and displaying it are separate actions.",
+    "A prompt passed to input would also appear on screen.",
+    "Read silently. Keep the returned text intact. Try a line with spaces at both ends."
+  ],
+  "exercise_10_console_badge": [
+    "A program can display a fixed heading before it reads a value.",
+    "The visitor name varies with each run.",
+    "Display the heading once. Pause for the name without showing a question. Echo the name on its own line."
+  ]
+}

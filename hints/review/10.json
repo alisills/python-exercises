@@ -1,0 +1,52 @@
+{
+  "exercise_01_login_assertions": [
+    "An assertion checks a prediction about target.",
+    "Each required message probes a different behavior.",
+    "Inside check compare the uppercase failure with a positive result. Exercise the accepted message and empty input independently."
+  ],
+  "exercise_02_calculator_unit_tests": [
+    "unittest discovers test methods by name.",
+    "Call the supplied target with the operator between the numbers.",
+    "Predict both answers independently. Keep the smaller operand first to expose reversed subtraction."
+  ],
+  "exercise_03_pass_mark_boundaries": [
+    "Boundary tests locate the exact point where a result changes.",
+    "The score at the cutoff distinguishes inclusive from strict comparisons.",
+    "Record the predicted Boolean just below the mark, at it and just above it. Check each call against its prediction."
+  ],
+  "exercise_04_retry_exception_tests": [
+    "An expected exception can be a successful test.",
+    "Use assertRaises around only the call expected to fail.",
+    "Check zero and a negative limit independently. For the first valid limit verify the returned value."
+  ],
+  "exercise_05_login_subtests": [
+    "Subtests identify which case failed inside a shared test.",
+    "Pair each message with an independently chosen expectation.",
+    "Label each subTest with its message. Make the assertion inside that context and include the nonmatching control."
+  ],
+  "exercise_06_basket_fixtures": [
+    "A fixture gives each test a known starting state.",
+    "unittest calls setUp before each test method.",
+    "Create the basket through target in setUp. Inspect an untouched basket in one test and the exact contents after adding in another."
+  ],
+  "exercise_07_temporary_log_files": [
+    "A missing file differs from an existing file with no data.",
+    "Use a temporary directory and a Path inside it.",
+    "Check the missing path before creating it. Then test empty content and a UTF-8 line with the accent intact."
+  ],
+  "exercise_08_notification_test_double": [
+    "A recording callback makes side effects observable.",
+    "Keep all calls so that duplicate notifications are visible.",
+    "Supply a recorder to target. Compare the complete recorded sequence for a failure and use a fresh record for the quiet case."
+  ],
+  "exercise_09_controlled_clock": [
+    "An injected clock makes time boundaries repeatable.",
+    "Pass a zero-argument callable so target can ask for the time.",
+    "Keep the event second fixed. Try clocks one second apart at the cutoff and check both Boolean results."
+  ],
+  "exercise_10_log_report_integration": [
+    "An integration test checks the report a caller can actually read.",
+    "Use separate temporary paths and compare decoded JSON objects.",
+    "Write both log lines and verify the entire report. Empty the log, rerun with the same paths and reread the report to catch stale counts."
+  ]
+}

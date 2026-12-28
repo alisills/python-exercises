@@ -1,0 +1,102 @@
+{
+  "exercise_01_welcome": [
+    "A function definition names a reusable operation. Calling it runs the indented body.",
+    "The caller needs a value even when no arguments are supplied.",
+    "Check the empty parameter list. Return the same greeting from inside the function. Call twice to verify consistency."
+  ],
+  "exercise_02_echo": [
+    "A parameter receives the argument supplied by the caller.",
+    "An argument already has a type when it arrives.",
+    "Pass the original value back directly. Compare an integer with a string containing the same digits."
+  ],
+  "exercise_03_double_amount": [
+    "A return value lets another piece of code use the result later.",
+    "Scaling should preserve the sign.",
+    "Use the parameter as the starting amount. Scale it by the requested factor. Test a negative input and zero."
+  ],
+  "exercise_04_difference": [
+    "Positional arguments are bound from left to right.",
+    "The end reading is the destination.",
+    "Work backward from the destination to the starting point. Swap them and check that the sign flips."
+  ],
+  "exercise_05_price_total": [
+    "Keyword arguments bind by name. Their order at the call site can vary.",
+    "Parameter names are part of the interface.",
+    "Match the requested spelling and order. Combine unit cost with quantity. Try reversing the named arguments."
+  ],
+  "exercise_06_greeting": [
+    "A default is used when the caller omits an argument.",
+    "Only a present title needs an extra gap.",
+    "Build the greeting in pieces. Include the title and its space together. Compare calls with and without a title."
+  ],
+  "exercise_07_repeat_label": [
+    "A caller can override a default count, including with zero.",
+    "Zero is a deliberate count rather than an omitted count.",
+    "Put the fallback in the signature. Repeat the text without gaps. Test zero and an omitted argument separately."
+  ],
+  "exercise_08_is_positive": [
+    "A predicate answers a yes or no question with a Boolean.",
+    "A comparison already produces a Boolean.",
+    "Use a strict boundary. Compare negative, zero and positive calls and inspect the returned type."
+  ],
+  "exercise_09_first_word": [
+    "An early return lets a function finish before reaching the normal case.",
+    "Split before trying to select a word.",
+    "Check whether any tokens remain. Finish early for blank text. Otherwise choose the leftmost token."
+  ],
+  "exercise_10_adjust": [
+    "A function call has its own local variables. Do not depend on earlier calls.",
+    "Each call starts from its own arguments.",
+    "Use the supplied starting value every time. Call twice with the same adjustment and different starting values."
+  ],
+  "exercise_11_normalize": [
+    "One small function can serve as a building block for other operations.",
+    "The two ends need cleaning independently of internal spacing.",
+    "Strip outer whitespace first. Normalize case. Check two spaces between words survive."
+  ],
+  "exercise_12_same_name": [
+    "A helper can apply one consistent rule to several values.",
+    "Apply the identical normalization rule to each input.",
+    "Call the helper twice. Compare its two results. Try a case-only difference and a spelling difference."
+  ],
+  "exercise_13_total_cost": [
+    "A function can receive a whole collection in one argument.",
+    "Accumulate without taking items out of the list.",
+    "Start with the empty total. Visit all entries. Check both the answer and the original collection."
+  ],
+  "exercise_14_add_copy": [
+    "Lists can be shared between caller and function. A new list keeps the original unchanged.",
+    "Giving a list a second name still shares the same object.",
+    "Create a separate collection first. Add the final item there. Compare the caller's list before and after."
+  ],
+  "exercise_15_collect": [
+    "A mutable default can accidentally retain earlier changes. None can represent an omitted list.",
+    "Choose a fresh destination on every call.",
+    "Handle omission separately from a supplied list. Copy supplied contents before extending. Test two calls with no list."
+  ],
+  "exercise_16_describe": [
+    "A dictionary can carry several named results back to a caller.",
+    "Count and total summarize different properties.",
+    "Measure the number of entries and their combined value separately. Pair each with its key. Try a list of zeros."
+  ],
+  "exercise_17_find_position": [
+    "Position zero is a successful match. None can distinguish a missing item.",
+    "Return early only when you find a match.",
+    "Track positions while scanning. Stop at the first hit. Report absence only after all positions fail."
+  ],
+  "exercise_18_clamp": [
+    "Boundary cases reveal off-by-one errors.",
+    "Think of the interval as three regions.",
+    "Compare below and above separately. Preserve values inside. Test both exact limits."
+  ],
+  "exercise_19_count_open": [
+    "A function can hide the details of a record format from its callers.",
+    "Normalize the status field of each record before comparing.",
+    "Extract one status at a time. Clean its edges and case. Count exact matches only."
+  ],
+  "exercise_20_project_checkout": [
+    "Combine smaller operations behind one public function.",
+    "The original subtotal should remain available after discounting.",
+    "Calculate the subtotal once. Apply the discount to a separate amount. Compare it with zero before assembling both fields."
+  ]
+}

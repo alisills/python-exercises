@@ -1,0 +1,102 @@
+{
+  "exercise_01_repeat_a_mark": [
+    "Each iteration of a while loop must move closer to stopping. Start with an empty string.",
+    "Let the remaining number of marks control repetition.",
+    "Begin with empty text. Add one mark per visit and update the count. Trace zero visits."
+  ],
+  "exercise_02_count_down": [
+    "The condition is checked before each iteration, so the body may run zero times.",
+    "Separate the countdown number from the text being built.",
+    "Record the current digit before decreasing it. Check that the loop stops before zero."
+  ],
+  "exercise_03_double_until": [
+    "A changing value and an iteration counter have different roles.",
+    "The target is a threshold, so an overshoot counts.",
+    "Track the growing value and number of changes separately. Trace a target already reached at the start."
+  ],
+  "exercise_04_visit_letters": [
+    "A for loop over text visits one character at a time.",
+    "The punctuation belongs inside each visit.",
+    "Add the character and its punctuation together. Test one letter and then empty text."
+  ],
+  "exercise_05_range_numbers": [
+    "range begins at zero unless a different start is supplied.",
+    "Each number needs a text representation before joining.",
+    "Walk the range in order. Convert each visited number. Check that the upper limit never appears."
+  ],
+  "exercise_06_running_total": [
+    "An accumulator retains a running answer across iterations.",
+    "The stop argument of range is excluded.",
+    "Initialize the total outside the loop. Include the final number by placing the stop just beyond it."
+  ],
+  "exercise_07_even_total": [
+    "A range can have a step greater than one.",
+    "Start with the first positive even number.",
+    "Advance in equal even steps. Compare an even limit with the next odd limit."
+  ],
+  "exercise_08_factorial": [
+    "A product starts at one because multiplying by one preserves a value.",
+    "Each visit multiplies the product accumulated so far.",
+    "Visit every factor through the endpoint. Trace the initial product when there are no visits."
+  ],
+  "exercise_09_count_vowels": [
+    "A counter changes only when the item meets a condition.",
+    "Normalize letters before checking membership.",
+    "Use a collection of vowel letters. Count each matching visit, including repeated vowels."
+  ],
+  "exercise_10_keep_digits": [
+    "The isdigit method can test an individual character.",
+    "Keep accepted characters as text to preserve zeros.",
+    "Inspect characters individually. Append only matches. Try two zeros separated by a letter."
+  ],
+  "exercise_11_until_marker": [
+    "break exits the nearest loop immediately.",
+    "Test the marker before adding the current character.",
+    "Stop immediately at the first marker. Test it at the beginning and at the end."
+  ],
+  "exercise_12_skip_spaces": [
+    "continue skips the rest of the current iteration.",
+    "Check for the exact space character before collecting anything.",
+    "Skip a space immediately. Add all remaining characters. Verify that a tab survives."
+  ],
+  "exercise_13_first_digit": [
+    "An early exit can prevent later matches from replacing the first one.",
+    "Give the missing case a value before scanning.",
+    "On a match save the character and stop. Test a zero followed by another digit."
+  ],
+  "exercise_14_index_total": [
+    "Looping over positions lets you use both a character and its location.",
+    "Track the index alongside the character.",
+    "Check for the exact uppercase letter. Add its position, then compare two hits with one hit at position zero."
+  ],
+  "exercise_15_sum_digits": [
+    "Individual digits read from text must be converted before addition.",
+    "A digit character represents a small integer.",
+    "Convert each digit separately. Accumulate the values. Compare a two-digit number with the sum of its parts."
+  ],
+  "exercise_16_longest_streak": [
+    "Keep a current streak and a best streak separately. A nonmatch ends only the current streak.",
+    "Update the record while a run is growing.",
+    "Extend on Y and reset on a miss. Keep the maximum across resets. Test a longest run at the end."
+  ],
+  "exercise_17_nested_visits": [
+    "An inner loop begins again for every visit of the outer loop.",
+    "Count visits inside the inner loop.",
+    "Choose one loop per dimension. Trace a small rectangle row by row, then try zero columns."
+  ],
+  "exercise_18_checker_cells": [
+    "A pair of zero-based coordinates identifies one grid cell.",
+    "Even sums alternate across a row.",
+    "Start both coordinates at zero. Check the parity of their sum per cell. Trace a three-by-three board."
+  ],
+  "exercise_19_multiplication_row": [
+    "Build output in stages and avoid leaving a separator after the last entry.",
+    "Keep the multiplier separate from the factor.",
+    "Begin with the first multiple. Convert products to text. Place separators only between neighboring products."
+  ],
+  "exercise_20_project_event_stream": [
+    "Each F represents a failure and each S represents a success.",
+    "Count a qualifying streak when it first becomes long enough.",
+    "Stop at the marker. Reset the streak on success. Count the second failure in each run and check that a third adds nothing."
+  ]
+}

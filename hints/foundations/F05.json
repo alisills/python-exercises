@@ -1,0 +1,77 @@
+{
+  "exercise_01_match_numbers": [
+    "A comparison produces a Boolean.",
+    "Use equality after converting both lines to integers.",
+    "Compare differently padded versions of the same number. Check that the stored result is a Boolean."
+  ],
+  "exercise_02_different_codes": [
+    "Codes are text, so leading zeros matter.",
+    "Use the comparison that succeeds when values differ.",
+    "Keep the original strings. Compare a padded code with an unpadded one and then two identical codes."
+  ],
+  "exercise_03_adult_entry": [
+    "At least includes the threshold itself.",
+    "Choose a comparison that accepts equality.",
+    "Check ages just below, exactly at and just above the cutoff. Only the first should fail."
+  ],
+  "exercise_04_in_range": [
+    "An inclusive interval accepts both endpoints.",
+    "Both the lower and upper limits must hold.",
+    "Check zero and the maximum. Try one step beyond each end to catch a reversed comparison."
+  ],
+  "exercise_05_both_required": [
+    "Two required approvals form a conjunction.",
+    "Each field needs its own explicit comparison.",
+    "Check the permit and ticket independently. Combine their Boolean results. Try one yes and one no."
+  ],
+  "exercise_06_either_contact": [
+    "A nonempty string is truthy, but or can return a string.",
+    "Make the final result explicitly Boolean.",
+    "Check whether either field contains text. Test both empty and only the second filled. Inspect the result type."
+  ],
+  "exercise_07_invert_flag": [
+    "Negation reverses a truth value.",
+    "First describe the blocked condition positively.",
+    "Compare with the exact status word. Negate that comparison. Check both a blocked and an unfamiliar status."
+  ],
+  "exercise_08_contains_alert": [
+    "A substring may occur inside a longer word.",
+    "Normalize the message before a membership test.",
+    "Use one case for the message and target. Check a mixed-case match in the middle."
+  ],
+  "exercise_09_first_branch": [
+    "A default value can survive a skipped branch.",
+    "Only zero stock needs an override.",
+    "Set the normal label before the condition. Indent only the change. Check that both paths display a result."
+  ],
+  "exercise_10_pass_mark": [
+    "Two complementary branches cover every score.",
+    "Choose which branch owns the cutoff.",
+    "Trace the mark immediately below passing. Repeat at the cutoff. Confirm one assignment per path."
+  ],
+  "exercise_11_positive_negative_zero": [
+    "Zero is a separate case between two signs.",
+    "Use a chain of mutually exclusive branches.",
+    "Separate one sign first. Distinguish zero from the remaining sign. Test all three."
+  ],
+  "exercise_12_shipping_band": [
+    "Ordered limits can eliminate earlier bands.",
+    "Test the smallest upper bound first.",
+    "Handle light parcels. Among the rest check the middle limit. Trace weights at both exact boundaries."
+  ],
+  "exercise_13_validate_then_grade": [
+    "A very large score could accidentally qualify as high.",
+    "Validate the whole allowed interval before ranking.",
+    "Handle invalid values first. Test passing categories from highest to lowest. Try one above the maximum."
+  ],
+  "exercise_14_fallback_name": [
+    "Whitespace can make an otherwise empty name appear filled.",
+    "Test the cleaned name for truthiness.",
+    "Trim once. Keep the cleaned text when present. Check that spaces alone trigger the default."
+  ],
+  "exercise_15_project_route_alert": [
+    "Urgent conditions take priority over routine volume bands.",
+    "Either severity or volume can trigger the first branch.",
+    "Normalize severity. Check both urgent triggers together. Only then separate review from record. Test a single critical event."
+  ]
+}
