@@ -1,0 +1,226 @@
+[
+  {
+    "name": "question_01_bounded_splitting",
+    "topic": "Bounded splitting",
+    "practice": 7,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "['A', 'B:C']"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_exception_types",
+    "topic": "Exception types",
+    "practice": 10,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "True"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_score_bounds",
+    "topic": "Score bounds",
+    "practice": 3,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          10
+        ],
+        10
+      ],
+      [
+        [
+          11
+        ],
+        {
+          "raises": "ValueError"
+        }
+      ],
+      [
+        [
+          0
+        ],
+        {
+          "raises": "ValueError"
+        }
+      ]
+    ]
+  },
+  {
+    "name": "question_04_defaults",
+    "topic": "Defaults",
+    "practice": 6,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "Al",
+          "?"
+        ],
+        "Al?"
+      ],
+      [
+        [
+          "Bo"
+        ],
+        "Bo!"
+      ]
+    ]
+  },
+  {
+    "name": "question_05_records",
+    "topic": "Records",
+    "practice": 2,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "a",
+          2
+        ],
+        {
+          "a": 2
+        }
+      ],
+      [
+        [
+          "x",
+          0
+        ],
+        {
+          "x": 0
+        }
+      ]
+    ]
+  },
+  {
+    "name": "question_06_messages",
+    "topic": "Messages",
+    "practice": 7,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "x:a:b"
+        ],
+        "a:b"
+      ],
+      [
+        [
+          "abc"
+        ],
+        {
+          "raises": "ValueError"
+        }
+      ]
+    ]
+  },
+  {
+    "name": "question_07_duration",
+    "topic": "Duration",
+    "practice": 8,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "2026-01-01T23:59",
+          "2026-01-02T00:02"
+        ],
+        3
+      ],
+      [
+        [
+          "2026-01-01",
+          "2026-01-02"
+        ],
+        1440
+      ]
+    ]
+  },
+  {
+    "name": "question_08_decimal_costs",
+    "topic": "Decimal costs",
+    "practice": 9,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "0.10",
+          3
+        ],
+        "0.30"
+      ],
+      [
+        [
+          "1.25",
+          4
+        ],
+        "5.00"
+      ]
+    ]
+  },
+  {
+    "name": "question_09_clean_file",
+    "topic": "Clean file",
+    "practice": 11,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          {
+            "file": " A \n\nB\n"
+          }
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      [
+        [
+          {
+            "file": ""
+          }
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_10_service_audit",
+    "topic": "Service audit",
+    "practice": 14,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          {
+            "file": "WARN\n\nwarning\nok"
+          }
+        ],
+        {
+          "lines": 4,
+          "warnings": 2
+        }
+      ],
+      [
+        [
+          {
+            "file": ""
+          }
+        ],
+        {
+          "lines": 0,
+          "warnings": 0
+        }
+      ]
+    ]
+  }
+]

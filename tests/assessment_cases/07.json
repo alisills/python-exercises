@@ -1,0 +1,227 @@
+[
+  {
+    "name": "question_01_missing_values",
+    "topic": "Missing values",
+    "practice": 3,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "False"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_mixed_identifiers",
+    "topic": "Mixed identifiers",
+    "practice": 4,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "False"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_classifier_annotation",
+    "topic": "Classifier annotation",
+    "practice": 1,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          "12"
+        ],
+        true
+      ],
+      [
+        [
+          "a"
+        ],
+        false
+      ]
+    ]
+  },
+  {
+    "name": "question_04_list_return",
+    "topic": "List return",
+    "practice": 2,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_05_search",
+    "topic": "Search",
+    "practice": 3,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          [
+            -1,
+            0,
+            7,
+            5
+          ]
+        ],
+        7
+      ],
+      [
+        [
+          []
+        ],
+        null
+      ]
+    ]
+  },
+  {
+    "name": "question_06_identifiers",
+    "topic": "Identifiers",
+    "practice": 4,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          "012"
+        ],
+        "/012"
+      ],
+      [
+        [
+          1
+        ],
+        "/1"
+      ]
+    ]
+  },
+  {
+    "name": "question_07_coordinate_pair",
+    "topic": "Coordinate pair",
+    "practice": 5,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          [
+            -2,
+            4
+          ]
+        ],
+        6
+      ],
+      [
+        [
+          [
+            0,
+            0
+          ]
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_08_mapping_lookup",
+    "topic": "Mapping lookup",
+    "practice": 2,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          {
+            "x": [
+              2
+            ]
+          },
+          "x"
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          {},
+          "y"
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_09_typed_counts",
+    "topic": "Typed counts",
+    "practice": 10,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          [
+            {
+              "status": "ok"
+            },
+            {},
+            {
+              "status": "no"
+            }
+          ]
+        ],
+        1
+      ],
+      [
+        [
+          []
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_10_typed_maximums",
+    "topic": "Typed maximums",
+    "practice": 11,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          {
+            "A": [
+              1,
+              5
+            ],
+            "B": []
+          }
+        ],
+        {
+          "A": 5
+        }
+      ],
+      [
+        [
+          {}
+        ],
+        {}
+      ]
+    ]
+  }
+]

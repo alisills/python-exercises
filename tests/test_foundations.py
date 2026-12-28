@@ -156,6 +156,7 @@ class FoundationTests(unittest.TestCase):
     def test_default_advances_and_preserves_numeric_progress(self):
         with tempfile.TemporaryDirectory() as tmp:
             history = Path(tmp) / "progress.json"
+            grader.mastery.save_scores(history.with_name("mastery.json"), {"F01": [80]})
             history.write_text('{"sequence":2,"01":[1]}', encoding="utf8")
             with patch.object(grader, "HISTORY", history), patch("sys.argv", ["grader.py"]), \
                  patch.object(grader, "resume_levels", return_value=grader.FOUNDATIONS), \

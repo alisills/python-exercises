@@ -1,0 +1,236 @@
+[
+  {
+    "name": "question_01_boolean_order",
+    "topic": "Boolean order",
+    "practice": 5,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "False"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_first_match",
+    "topic": "First match",
+    "practice": 9,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "M"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_inclusive_checks",
+    "topic": "Inclusive checks",
+    "practice": 4,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "2"
+        ],
+        "True"
+      ],
+      [
+        [
+          "8"
+        ],
+        "True"
+      ],
+      [
+        [
+          "9"
+        ],
+        "False"
+      ]
+    ]
+  },
+  {
+    "name": "question_04_alternatives",
+    "topic": "Alternatives",
+    "practice": 6,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "blue"
+        ],
+        "True"
+      ],
+      [
+        [
+          "tan"
+        ],
+        "False"
+      ]
+    ]
+  },
+  {
+    "name": "question_05_different_labels",
+    "topic": "Different labels",
+    "practice": 2,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "A ",
+          "a"
+        ],
+        "False"
+      ],
+      [
+        [
+          "x",
+          "y"
+        ],
+        "True"
+      ]
+    ]
+  },
+  {
+    "name": "question_06_both_required",
+    "topic": "Both required",
+    "practice": 5,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "16",
+          "yes"
+        ],
+        "True"
+      ],
+      [
+        [
+          "15",
+          "yes"
+        ],
+        "False"
+      ],
+      [
+        [
+          "20",
+          "no"
+        ],
+        "False"
+      ]
+    ]
+  },
+  {
+    "name": "question_07_temperature",
+    "topic": "Temperature",
+    "practice": 11,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "0"
+        ],
+        "melt"
+      ],
+      [
+        [
+          "4"
+        ],
+        "water"
+      ],
+      [
+        [
+          "-5"
+        ],
+        "ice"
+      ]
+    ]
+  },
+  {
+    "name": "question_08_fallback_label",
+    "topic": "Fallback label",
+    "practice": 14,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          " "
+        ],
+        "Guest"
+      ],
+      [
+        [
+          " Ren "
+        ],
+        "Ren"
+      ]
+    ]
+  },
+  {
+    "name": "question_09_battery_reading",
+    "topic": "Battery reading",
+    "practice": 13,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "-1"
+        ],
+        "invalid"
+      ],
+      [
+        [
+          "101"
+        ],
+        "invalid"
+      ],
+      [
+        [
+          "19"
+        ],
+        "low"
+      ],
+      [
+        [
+          "20"
+        ],
+        "normal"
+      ],
+      [
+        [
+          "100"
+        ],
+        "full"
+      ]
+    ]
+  },
+  {
+    "name": "question_10_support_routing",
+    "topic": "Support routing",
+    "practice": 15,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "high",
+          "done"
+        ],
+        "closed"
+      ],
+      [
+        [
+          "high",
+          "new"
+        ],
+        "call"
+      ],
+      [
+        [
+          "low",
+          "new"
+        ],
+        "queue"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,205 @@
+[
+  {
+    "name": "question_01_digit_runs",
+    "topic": "Digit runs",
+    "practice": 3,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "['27', '3']"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_whole_match",
+    "topic": "Whole match",
+    "practice": 2,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "False"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_literal_dot",
+    "topic": "Literal dot",
+    "practice": 8,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "axb"
+        ],
+        false
+      ],
+      [
+        [
+          "a.b"
+        ],
+        true
+      ]
+    ]
+  },
+  {
+    "name": "question_04_grouped_digits",
+    "topic": "Grouped digits",
+    "practice": 4,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "x12a3"
+        ],
+        [
+          "12",
+          "3"
+        ]
+      ],
+      [
+        [
+          "x"
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_05_label_pattern",
+    "topic": "Label pattern",
+    "practice": 2,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "AB-123"
+        ],
+        true
+      ],
+      [
+        [
+          "aB-123"
+        ],
+        false
+      ],
+      [
+        [
+          "AB-123x"
+        ],
+        false
+      ]
+    ]
+  },
+  {
+    "name": "question_06_whole_words",
+    "topic": "Whole words",
+    "practice": 5,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "cat CAT scatter"
+        ],
+        2
+      ],
+      [
+        [
+          "cats"
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_07_whitespace",
+    "topic": "Whitespace",
+    "practice": 7,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          " a\tb  c "
+        ],
+        "a b c"
+      ],
+      [
+        [
+          " "
+        ],
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "question_08_redaction",
+    "topic": "Redaction",
+    "practice": 12,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "a123b4"
+        ],
+        "a#b#"
+      ],
+      [
+        [
+          "x"
+        ],
+        "x"
+      ]
+    ]
+  },
+  {
+    "name": "question_09_tagged_text",
+    "topic": "Tagged text",
+    "practice": 11,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "<a><> <two words>"
+        ],
+        [
+          "a",
+          "two words"
+        ]
+      ],
+      [
+        [
+          "none"
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_10_record_summary",
+    "topic": "Record summary",
+    "practice": 15,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            "ABC:2",
+            "ABC:33",
+            "AB:1",
+            "bad"
+          ]
+        ],
+        {
+          "ABC": 2
+        }
+      ],
+      [
+        [
+          []
+        ],
+        {}
+      ]
+    ]
+  }
+]

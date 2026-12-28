@@ -1,0 +1,14 @@
+# 10 | Independent coding | Invalid values
+# Study: https://docs.python.org/3.12/tutorial/ (review before starting)
+# From the project root: python grader.py 10 --assess
+#
+# Write check(target) with assertions. It must accept a correct target and catch each faulty case with AssertionError.
+# Check a positive limit and rejected zero.
+# Examples use JSON notation. true, false and null mean True, False and None.
+# target(1) returns 1
+# target(0) raises ValueError
+
+# TODO 1 - Implement the contract above.
+
+
+# Self-check: Save your work. Submit the entire level when ready.

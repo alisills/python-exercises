@@ -24,6 +24,10 @@ Read the starter and its grading checks together. Edit the UTF-8 file at `hints/
 
 Each tier appears alone. Check that it makes sense independently and respects the exercise's input, output and mutation rules. Preview each tier with `python grader.py 01 01 --hint 1`, changing the identifiers and tier as needed. Keep hints separate from starter files.
 
+## Mastery assessments
+
+Each of the 27 exercise levels has ten numbered [questions](assessments/README.md). Keep these separate from the 444 practice exercises and 75 capstone milestones. Match each starter to its [grading cases](tests/assessment_cases/) and a relevant practice number. Keep examples fictional and leave learner answers blank. The [runner](tests/assess.py) checks one question in a fresh process. The [scoring module](mastery.py) owns point weights and score history. Use temporary paths for all assessment tests and keep local attempts out of commits.
+
 ## Local checks
 
 ```sh

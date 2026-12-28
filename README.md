@@ -78,9 +78,20 @@ The first command uses your most recently modified attempt across all tracks. Th
 
 Use both identifiers as in the third command to choose an exercise directly, even before you start it. Leave out `--all` and `--core` when asking for a hint.
 
+## Mastery assessments
+
+Finish the exercises in your level, then complete its ten [assessment questions](assessments/README.md). Score **80/100 or higher** to unlock the next level. Start with [F01 question 1](assessments/F01/question_01_comments.py). Save all ten answers before submitting. A submission with some answers missing scores those questions as zero.
+
+```sh
+python grader.py F01 --assess
+python grader.py --mastery
+```
+
+The two paths start at F01 and 01. The first runs through F10 and continues with I01–I07. The second runs from 01 through 10 including interview prep. Capstones remain independent. If you already have saved practice, your files stay intact. Take the assessments in order to unlock levels in the grader.
+
 ## How scoring works
 
-Passing an exercise earns a completion message. Passing every exercise in a level earns a separate congratulations before the dashboard advances. The dashboard remembers previous notices in the local, Git-ignored file `.practice/completion.json`. Selecting a specific exercise shows its success again when it passes. Your saved Python files determine your score.
+Passing an exercise earns a completion message. Passing every exercise in a level earns a separate congratulations and opens the assessment. The dashboard remembers previous notices in the local, Git-ignored file `.practice/completion.json`. Selecting a specific exercise shows its success again when it passes. Your saved Python files determine your exercise score. The best passing assessment score keeps the next level unlocked, even after a lower retake.
 
 | Command | What you see |
 | --- | --- |
