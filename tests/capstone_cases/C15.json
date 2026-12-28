@@ -1,0 +1,284 @@
+{
+  "exercise_01_normalize": {
+    "name": "normalize",
+    "cases": [
+      {
+        "args": [
+          " Web, fail "
+        ],
+        "result": [
+          "web",
+          "fail"
+        ]
+      },
+      {
+        "args": [
+          "a,b,ok"
+        ],
+        "result": null
+      },
+      {
+        "args": [
+          ",ok"
+        ],
+        "result": null
+      },
+      {
+        "args": [
+          "a,error"
+        ],
+        "result": null
+      }
+    ]
+  },
+  "exercise_02_ingest": {
+    "name": "ingest",
+    "cases": [
+      {
+        "args": [
+          [
+            " Web, fail ",
+            "db,ok",
+            "bad",
+            "web,fail",
+            "DB,FAIL",
+            "web,ok"
+          ]
+        ],
+        "result": {
+          "events": [
+            [
+              "web",
+              "fail"
+            ],
+            [
+              "db",
+              "ok"
+            ],
+            [
+              "web",
+              "fail"
+            ],
+            [
+              "db",
+              "fail"
+            ],
+            [
+              "web",
+              "ok"
+            ]
+          ],
+          "rejected": 1
+        },
+        "once": 0
+      },
+      {
+        "args": [
+          [
+            "",
+            "a,"
+          ]
+        ],
+        "result": {
+          "events": [],
+          "rejected": 2
+        },
+        "once": 0
+      }
+    ]
+  },
+  "exercise_03_aggregate": {
+    "name": "aggregate",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "web",
+              "fail"
+            ],
+            [
+              "db",
+              "ok"
+            ],
+            [
+              "web",
+              "fail"
+            ],
+            [
+              "db",
+              "fail"
+            ],
+            [
+              "web",
+              "ok"
+            ]
+          ]
+        ],
+        "result": {
+          "web": {
+            "ok": 1,
+            "fail": 2
+          },
+          "db": {
+            "ok": 1,
+            "fail": 1
+          }
+        }
+      },
+      {
+        "args": [
+          [
+            [
+              "web",
+              "fail"
+            ]
+          ]
+        ],
+        "result": {
+          "web": {
+            "ok": 0,
+            "fail": 1
+          }
+        }
+      },
+      {
+        "args": [
+          []
+        ],
+        "result": {}
+      }
+    ]
+  },
+  "exercise_04_alerts": {
+    "name": "alerts",
+    "cases": [
+      {
+        "args": [
+          {
+            "web": {
+              "ok": 1,
+              "fail": 2
+            },
+            "db": {
+              "ok": 1,
+              "fail": 1
+            }
+          },
+          2
+        ],
+        "result": [
+          "web"
+        ]
+      },
+      {
+        "args": [
+          {
+            "b": {
+              "ok": 0,
+              "fail": 2
+            },
+            "a": {
+              "ok": 0,
+              "fail": 2
+            },
+            "z": {
+              "ok": 0,
+              "fail": 3
+            }
+          },
+          2
+        ],
+        "result": [
+          "z",
+          "a",
+          "b"
+        ]
+      }
+    ]
+  },
+  "exercise_05_publish": {
+    "name": "publish",
+    "cases": [
+      {
+        "args": [
+          [
+            " Web, fail ",
+            "db,ok",
+            "bad",
+            "web,fail",
+            "DB,FAIL",
+            "web,ok"
+          ],
+          2
+        ],
+        "result": {
+          "sources": {
+            "web": {
+              "ok": 1,
+              "fail": 2
+            },
+            "db": {
+              "ok": 1,
+              "fail": 1
+            }
+          },
+          "alerts": [
+            "web"
+          ],
+          "rejected": 1
+        },
+        "once": 0,
+        "write": {
+          "sources": {
+            "web": {
+              "ok": 1,
+              "fail": 2
+            },
+            "db": {
+              "ok": 1,
+              "fail": 1
+            }
+          },
+          "alerts": [
+            "web"
+          ],
+          "rejected": 1
+        }
+      },
+      {
+        "args": [
+          [],
+          1
+        ],
+        "result": {
+          "sources": {},
+          "alerts": [],
+          "rejected": 0
+        },
+        "once": 0,
+        "read": {
+          "sources": {
+            "web": {
+              "ok": 1,
+              "fail": 2
+            },
+            "db": {
+              "ok": 1,
+              "fail": 1
+            }
+          },
+          "alerts": [
+            "web"
+          ],
+          "rejected": 1
+        },
+        "write": {
+          "sources": {},
+          "alerts": [],
+          "rejected": 0
+        }
+      }
+    ]
+  }
+}

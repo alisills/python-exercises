@@ -1,0 +1,113 @@
+{
+  "adjust": {
+    "args": [
+      {
+        "Pen": 4,
+        "Pad": 2
+      },
+      "Pen",
+      -4
+    ],
+    "result": {
+      "Pen": 0,
+      "Pad": 2
+    }
+  },
+  "reconcile": {
+    "args": [
+      {
+        "Pen": 4,
+        "Pad": 2
+      },
+      [
+        [
+          "Pen",
+          -2
+        ],
+        [
+          "Bag",
+          3
+        ],
+        [
+          "Pad",
+          -2
+        ]
+      ]
+    ],
+    "result": {
+      "Pen": 2,
+      "Pad": 0,
+      "Bag": 3
+    }
+  },
+  "reorder": {
+    "args": [
+      {
+        "B": 2,
+        "A": 2,
+        "C": 0,
+        "D": 3
+      },
+      2
+    ],
+    "result": [
+      "C",
+      "A",
+      "B"
+    ]
+  },
+  "value_cents": {
+    "args": [
+      {
+        "Pen": 4,
+        "Pad": 2
+      },
+      {
+        "Pen": 10,
+        "Pad": 25,
+        "Ink": 200
+      }
+    ],
+    "result": 90
+  },
+  "close_shift": {
+    "args": [
+      {
+        "Pen": 4,
+        "Pad": 2
+      },
+      [
+        [
+          "Pen",
+          -2
+        ],
+        [
+          "Bag",
+          3
+        ],
+        [
+          "Pad",
+          -2
+        ]
+      ],
+      {
+        "Pen": 10,
+        "Pad": 25,
+        "Bag": 50
+      },
+      2
+    ],
+    "result": {
+      "stock": {
+        "Pen": 2,
+        "Pad": 0,
+        "Bag": 3
+      },
+      "reorder": [
+        "Pad",
+        "Pen"
+      ],
+      "value_cents": 170
+    }
+  }
+}

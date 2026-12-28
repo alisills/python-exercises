@@ -1,0 +1,235 @@
+{
+  "exercise_01_adjust": {
+    "name": "adjust",
+    "cases": [
+      {
+        "args": [
+          {
+            "Pen": 4,
+            "Pad": 2
+          },
+          "Pen",
+          -4
+        ],
+        "result": {
+          "Pen": 0,
+          "Pad": 2
+        }
+      },
+      {
+        "args": [
+          {},
+          "Tea",
+          2
+        ],
+        "result": {
+          "Tea": 2
+        }
+      },
+      {
+        "args": [
+          {
+            "Pen": 4,
+            "Pad": 2
+          },
+          "Pen",
+          -5
+        ],
+        "result": null,
+        "error": true
+      }
+    ]
+  },
+  "exercise_02_reconcile": {
+    "name": "reconcile",
+    "cases": [
+      {
+        "args": [
+          {
+            "Pen": 4,
+            "Pad": 2
+          },
+          [
+            [
+              "Pen",
+              -2
+            ],
+            [
+              "Bag",
+              3
+            ],
+            [
+              "Pad",
+              -2
+            ]
+          ]
+        ],
+        "result": {
+          "Pen": 2,
+          "Pad": 0,
+          "Bag": 3
+        }
+      },
+      {
+        "args": [
+          {
+            "Pen": 4,
+            "Pad": 2
+          },
+          [
+            [
+              "Pen",
+              -5
+            ],
+            [
+              "Pen",
+              10
+            ]
+          ]
+        ],
+        "result": null,
+        "error": true
+      }
+    ]
+  },
+  "exercise_03_reorder": {
+    "name": "reorder",
+    "cases": [
+      {
+        "args": [
+          {
+            "B": 2,
+            "A": 2,
+            "C": 0,
+            "D": 3
+          },
+          2
+        ],
+        "result": [
+          "C",
+          "A",
+          "B"
+        ]
+      },
+      {
+        "args": [
+          {
+            "Pen": 4,
+            "Pad": 2
+          },
+          1
+        ],
+        "result": []
+      }
+    ]
+  },
+  "exercise_04_value_cents": {
+    "name": "value_cents",
+    "cases": [
+      {
+        "args": [
+          {
+            "Pen": 4,
+            "Pad": 2
+          },
+          {
+            "Pen": 10,
+            "Pad": 25,
+            "Ink": 200
+          }
+        ],
+        "result": 90
+      },
+      {
+        "args": [
+          {},
+          {}
+        ],
+        "result": 0
+      }
+    ]
+  },
+  "exercise_05_close_shift": {
+    "name": "close_shift",
+    "cases": [
+      {
+        "args": [
+          {
+            "Pen": 4,
+            "Pad": 2
+          },
+          [
+            [
+              "Pen",
+              -2
+            ],
+            [
+              "Bag",
+              3
+            ],
+            [
+              "Pad",
+              -2
+            ]
+          ],
+          {
+            "Pen": 10,
+            "Pad": 25,
+            "Bag": 50
+          },
+          2
+        ],
+        "result": {
+          "stock": {
+            "Pen": 2,
+            "Pad": 0,
+            "Bag": 3
+          },
+          "reorder": [
+            "Pad",
+            "Pen"
+          ],
+          "value_cents": 170
+        }
+      },
+      {
+        "args": [
+          {},
+          [],
+          {},
+          0
+        ],
+        "result": {
+          "stock": {},
+          "reorder": [],
+          "value_cents": 0
+        }
+      },
+      {
+        "args": [
+          {
+            "Pen": 4,
+            "Pad": 2
+          },
+          [
+            [
+              "Pen",
+              -5
+            ],
+            [
+              "Pen",
+              10
+            ]
+          ],
+          {
+            "Pen": 1,
+            "Pad": 1
+          },
+          2
+        ],
+        "result": null,
+        "error": true
+      }
+    ]
+  }
+}

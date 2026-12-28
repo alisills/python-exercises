@@ -1,0 +1,228 @@
+{
+  "exercise_01_valid_phone": {
+    "name": "valid_phone",
+    "cases": [
+      {
+        "args": [
+          "012"
+        ],
+        "result": true
+      },
+      {
+        "args": [
+          ""
+        ],
+        "result": false
+      },
+      {
+        "args": [
+          12
+        ],
+        "result": false
+      },
+      {
+        "args": [
+          "２"
+        ],
+        "result": false
+      },
+      {
+        "args": [
+          " 4"
+        ],
+        "result": false
+      }
+    ]
+  },
+  "exercise_02_update": {
+    "name": "update",
+    "cases": [
+      {
+        "args": [
+          {
+            "Ada": "012",
+            "Bo": "99"
+          },
+          [
+            [
+              "Ada",
+              "42"
+            ],
+            [
+              "Bo",
+              null
+            ],
+            [
+              "Jo",
+              "1"
+            ],
+            [
+              "X",
+              null
+            ]
+          ]
+        ],
+        "result": {
+          "Ada": "42",
+          "Jo": "1"
+        }
+      },
+      {
+        "args": [
+          {
+            "Ada": "012",
+            "Bo": "99"
+          },
+          [
+            [
+              "Bo",
+              ""
+            ]
+          ]
+        ],
+        "result": null,
+        "error": true
+      }
+    ]
+  },
+  "exercise_03_search": {
+    "name": "search",
+    "cases": [
+      {
+        "args": [
+          {
+            "Ada": "012",
+            "Bo": "99"
+          },
+          "D"
+        ],
+        "result": [
+          "Ada"
+        ]
+      },
+      {
+        "args": [
+          {
+            "Z": "1",
+            "A": "2"
+          },
+          ""
+        ],
+        "result": [
+          "A",
+          "Z"
+        ]
+      },
+      {
+        "args": [
+          {
+            "Ada": "012",
+            "Bo": "99"
+          },
+          "xy"
+        ],
+        "result": []
+      }
+    ]
+  },
+  "exercise_04_save_book": {
+    "name": "save_book",
+    "cases": [
+      {
+        "args": [
+          {
+            "Ada": "012",
+            "Bo": "99"
+          }
+        ],
+          "write": {
+          "Ada": "012",
+          "Bo": "99"
+        }
+      },
+      {
+        "args": [
+          {}
+        ],
+          "read": {
+          "Ada": "012",
+          "Bo": "99"
+        },
+        "write": {}
+      }
+    ]
+  },
+  "exercise_05_manage": {
+    "name": "manage",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "Ada",
+              "034"
+            ],
+            [
+              "Bo",
+              null
+            ],
+            [
+              "Kim",
+              "5"
+            ]
+          ],
+          "ad"
+        ],
+        "result": [
+          "Ada"
+        ],
+        "read": {
+          "Ada": "012",
+          "Bo": "99"
+        },
+        "write": {
+          "Ada": "034",
+          "Kim": "5"
+        }
+      },
+      {
+        "args": [
+          [
+            [
+              "Éva",
+              "01"
+            ]
+          ],
+          ""
+        ],
+        "result": [
+          "Éva"
+        ],
+        "write": {
+          "Éva": "01"
+        }
+      },
+      {
+        "args": [
+          [
+            [
+              "Bo",
+              "2"
+            ],
+            [
+              "Jo",
+              "x"
+            ]
+          ],
+          ""
+        ],
+        "result": null,
+        "read": {
+          "Ada": "012",
+          "Bo": "99"
+        },
+        "error": true
+      }
+    ]
+  }
+}

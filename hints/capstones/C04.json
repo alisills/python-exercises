@@ -1,0 +1,27 @@
+{
+  "exercise_01_adjust": [
+    "A movement describes a difference, not a final count.",
+    "Consider a withdrawal for a never-stocked item.",
+    "Trace a withdrawal of every unit. Keep a zero balance distinct from a missing name."
+  ],
+  "exercise_02_reconcile": [
+    "A final balance can hide an earlier shortage.",
+    "Check each movement against the balance at that moment.",
+    "Try issuing five from four, then receiving ten. Decide when the shift must be rejected."
+  ],
+  "exercise_03_reorder": [
+    "The smallest balances are most urgent.",
+    "Think about two items with the same count.",
+    "Include the exact cutoff and zero. Break quantity ties using the original item names."
+  ],
+  "exercise_04_value_cents": [
+    "Unit price and quantity describe different measurements.",
+    "Use item names to connect the mappings.",
+    "Calculate a line value for each stocked item. Check a price with no corresponding stock."
+  ],
+  "exercise_05_close_shift": [
+    "Both reports describe the same point in time.",
+    "Decide whether the opening or closing quantity belongs in each calculation.",
+    "Trace an item crossing the cutoff. Compare both derived fields with the returned stock and test an early shortage."
+  ]
+}

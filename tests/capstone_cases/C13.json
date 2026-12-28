@@ -1,0 +1,163 @@
+{
+  "exercise_01_digest": {
+    "name": "digest",
+    "cases": [
+      {
+        "args": [],
+        "result": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "bytes": "abc"
+      },
+      {
+        "args": [],
+        "result": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": ""
+      },
+      {
+        "args": [],
+        "result": "edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb",
+        "bytes": "abc\n"
+      }
+    ]
+  },
+  "exercise_02_snapshot": {
+    "name": "snapshot",
+    "cases": [
+      {
+        "args": [],
+        "result": {
+          "a.txt": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+          "b.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "folder": {
+          "a.txt": "abc",
+          "b.txt": "",
+          "sub/c.txt": "abc"
+        }
+      },
+      {
+        "args": [],
+        "result": {},
+        "folder": {}
+      }
+    ]
+  },
+  "exercise_03_compare": {
+    "name": "compare",
+    "cases": [
+      {
+        "args": [
+          {
+            "a": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+            "b": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+            "c": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "a": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "c": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "z": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+            "d": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "result": {
+          "added": [
+            "d",
+            "z"
+          ],
+          "removed": [
+            "b"
+          ],
+          "changed": [
+            "a"
+          ]
+        }
+      },
+      {
+        "args": [
+          {},
+          {}
+        ],
+        "result": {
+          "added": [],
+          "removed": [],
+          "changed": []
+        }
+      }
+    ]
+  },
+  "exercise_04_change_count": {
+    "name": "change_count",
+    "cases": [
+      {
+        "args": [
+          {
+            "added": [
+              "a",
+              "b"
+            ],
+            "removed": [
+              "x"
+            ],
+            "changed": []
+          }
+        ],
+        "result": 3
+      },
+      {
+        "args": [
+          {
+            "added": [],
+            "removed": [],
+            "changed": []
+          }
+        ],
+        "result": 0
+      }
+    ]
+  },
+  "exercise_05_monitor": {
+    "name": "monitor",
+    "cases": [
+      {
+        "args": [
+          {
+            "a.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "gone": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+          }
+        ],
+        "result": {
+          "changes": {
+            "added": [
+              "b.txt"
+            ],
+            "removed": [
+              "gone"
+            ],
+            "changed": [
+              "a.txt"
+            ]
+          },
+          "count": 3
+        },
+        "folder": {
+          "a.txt": "abc",
+          "b.txt": "",
+          "sub/c.txt": "abc"
+        }
+      },
+      {
+        "args": [
+          {}
+        ],
+        "result": {
+          "changes": {
+            "added": [],
+            "removed": [],
+            "changed": []
+          },
+          "count": 0
+        },
+        "folder": {}
+      }
+    ]
+  }
+}

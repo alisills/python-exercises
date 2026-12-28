@@ -1,0 +1,361 @@
+{
+  "exercise_01_valid_transfer": {
+    "name": "valid_transfer",
+    "cases": [
+      {
+        "args": [
+          {
+            "a": 100,
+            "b": 5
+          },
+          [
+            "t1",
+            "a",
+            "b",
+            40
+          ]
+        ],
+        "result": true
+      },
+      {
+        "args": [
+          {
+            "a": 100,
+            "b": 5
+          },
+          [
+            "x",
+            "a",
+            "b",
+            100
+          ]
+        ],
+        "result": true
+      },
+      {
+        "args": [
+          {
+            "a": 100,
+            "b": 5
+          },
+          [
+            "x",
+            "a",
+            "b",
+            101
+          ]
+        ],
+        "result": false
+      },
+      {
+        "args": [
+          {
+            "a": 100,
+            "b": 5
+          },
+          [
+            "x",
+            "a",
+            "b",
+            true
+          ]
+        ],
+        "result": false
+      },
+      {
+        "args": [
+          {
+            "a": 100,
+            "b": 5
+          },
+          [
+            "x",
+            "a",
+            "b",
+            0
+          ]
+        ],
+        "result": false
+      },
+      {
+        "args": [
+          {
+            "a": 100,
+            "b": 5
+          },
+          [
+            "x",
+            "a",
+            "b",
+            1.2
+          ]
+        ],
+        "result": false
+      },
+      {
+        "args": [
+          {
+            "a": 100,
+            "b": 5
+          },
+          [
+            "x",
+            "a",
+            "a",
+            2
+          ]
+        ],
+        "result": false
+      },
+      {
+        "args": [
+          {
+            "a": 100,
+            "b": 5
+          },
+          [
+            "x",
+            "a",
+            "z",
+            1
+          ]
+        ],
+        "result": false
+      }
+    ]
+  },
+  "exercise_02_transfer": {
+    "name": "transfer",
+    "cases": [
+      {
+        "args": [
+          {
+            "a": 100,
+            "b": 5
+          },
+          [
+            "t1",
+            "a",
+            "b",
+            40
+          ]
+        ],
+        "result": {
+          "a": 60,
+          "b": 45
+        }
+      },
+      {
+        "args": [
+          {
+            "a": 100,
+            "b": 5
+          },
+          [
+            "t2",
+            "b",
+            "a",
+            10
+          ]
+        ],
+        "result": null,
+        "error": true
+      }
+    ]
+  },
+  "exercise_03_unique_requests": {
+    "name": "unique_requests",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "t1",
+              "a",
+              "b",
+              40
+            ],
+            [
+              "t1",
+              "b",
+              "a",
+              1
+            ],
+            [
+              "t2",
+              "b",
+              "a",
+              10
+            ]
+          ]
+        ],
+        "result": [
+          [
+            "t1",
+            "a",
+            "b",
+            40
+          ],
+          [
+            "t2",
+            "b",
+            "a",
+            10
+          ]
+        ],
+        "stream": 1
+      },
+      {
+        "args": [
+          []
+        ],
+        "result": [],
+        "stream": 1
+      }
+    ]
+  },
+  "exercise_04_process": {
+    "name": "process",
+    "cases": [
+      {
+        "args": [
+          {
+            "a": 100,
+            "b": 5
+          },
+          [
+            [
+              "t1",
+              "a",
+              "b",
+              40
+            ],
+            [
+              "t2",
+              "b",
+              "a",
+              10
+            ]
+          ]
+        ],
+        "result": {
+          "balances": {
+            "a": 70,
+            "b": 35
+          },
+          "rejected": []
+        }
+      },
+      {
+        "args": [
+          {
+            "a": 100,
+            "b": 5
+          },
+          [
+            [
+              "t2",
+              "b",
+              "a",
+              10
+            ],
+            [
+              "t1",
+              "a",
+              "b",
+              40
+            ],
+            [
+              "t2",
+              "b",
+              "a",
+              10
+            ]
+          ]
+        ],
+        "result": {
+          "balances": {
+            "a": 60,
+            "b": 45
+          },
+          "rejected": [
+            "t2"
+          ]
+        }
+      }
+    ]
+  },
+  "exercise_05_settle": {
+    "name": "settle",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "t1",
+              "a",
+              "b",
+              40
+            ],
+            [
+              "t2",
+              "b",
+              "a",
+              10
+            ]
+          ]
+        ],
+        "result": {
+          "balances": {
+            "a": 70,
+            "b": 35
+          },
+          "rejected": []
+        },
+        "read": {
+          "a": 100,
+          "b": 5
+        },
+        "write": {
+          "a": 70,
+          "b": 35
+        }
+      },
+      {
+        "args": [
+          [
+            [
+              "t2",
+              "b",
+              "a",
+              10
+            ],
+            [
+              "t2",
+              "b",
+              "a",
+              10
+            ]
+          ]
+        ],
+        "result": {
+          "balances": {
+            "a": 100,
+            "b": 5
+          },
+          "rejected": [
+            "t2"
+          ]
+        },
+        "read": {
+          "a": 100,
+          "b": 5
+        },
+        "write": {
+          "a": 100,
+          "b": 5
+        }
+      }
+    ]
+  }
+}

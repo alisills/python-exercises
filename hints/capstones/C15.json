@@ -1,0 +1,27 @@
+{
+  "exercise_01_normalize": [
+    "Validation starts with the record shape.",
+    "Check field count before trying to interpret each field.",
+    "Try mixed case, a blank source and a third field. Normalize before checking the allowed outcomes."
+  ],
+  "exercise_02_ingest": [
+    "Accepted and rejected lines together explain the entire input.",
+    "Separate the invalid marker from the events you keep.",
+    "Trace a malformed line between two successes. Count each rejected line exactly once."
+  ],
+  "exercise_03_aggregate": [
+    "Each service owns two independent counters.",
+    "Initialize a separate pair for each newly seen source.",
+    "Interleave two sources and repeat a failure. Check the second service has its own totals."
+  ],
+  "exercise_04_alerts": [
+    "Ranking uses one field of each nested record.",
+    "Distinguish the alert cutoff from the ordering rule.",
+    "Try a source with many successes and no failures. Check the tie order at the exact threshold."
+  ],
+  "exercise_05_publish": [
+    "A useful report links data quality, service totals and review priority.",
+    "Reuse the normalized events for both counts and alerts.",
+    "Verify that rejected lines never become sources. Compare the decoded file with the returned report after processing an empty batch."
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "Book": {
+    "args": [
+      "A",
+      "Sun"
+    ],
+    "result": {
+      "copy_id": "A",
+      "title": "Sun"
+    }
+  },
+  "borrow": {
+    "args": [
+      {
+        "B": "Sea",
+        "A": "Sun",
+        "C": "Sea"
+      },
+      {
+        "A": "Jo"
+      },
+      "C",
+      "Mo"
+    ],
+    "result": {
+      "A": "Jo",
+      "C": "Mo"
+    }
+  },
+  "give_back": {
+    "args": [
+      {
+        "A": "Jo"
+      },
+      "A",
+      "Jo"
+    ],
+    "result": {}
+  },
+  "available": {
+    "args": [
+      {
+        "B": "Sea",
+        "A": "Sun",
+        "C": "Sea"
+      },
+      {}
+    ],
+    "result": [
+      "B",
+      "C",
+      "A"
+    ]
+  },
+  "run_library": {
+    "args": [
+      {
+        "B": "Sea",
+        "A": "Sun",
+        "C": "Sea"
+      },
+      {
+        "A": "Jo"
+      },
+      [
+        [
+          "borrow",
+          "B",
+          "Bo"
+        ],
+        [
+          "return",
+          "A",
+          "Jo"
+        ]
+      ]
+    ],
+    "result": {
+      "loans": {
+        "B": "Bo"
+      },
+      "available": [
+        "C",
+        "A"
+      ]
+    }
+  }
+}

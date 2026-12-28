@@ -1,0 +1,27 @@
+{
+  "exercise_01_valid_phone": [
+    "Phone numbers are identifiers.",
+    "Decide what happens to leading zeros during numeric conversion.",
+    "Try a blank string, a padded number and a digit outside ASCII. Check the type before testing characters."
+  ],
+  "exercise_02_update": [
+    "A key can hold only one current value.",
+    "Work on a copy so a rejected change leaves the original intact.",
+    "Trace adding, replacing and deleting the same name. Distinguish a removal request from an empty number."
+  ],
+  "exercise_03_search": [
+    "Matching and displaying a name have different requirements.",
+    "Compare normalized text while retaining the original key.",
+    "Try a lowercase fragment in the middle of a mixed-case name. Sort only after gathering matches."
+  ],
+  "exercise_04_save_book": [
+    "JSON can preserve a mapping of strings.",
+    "Check what a JSON reader sees when a number starts with zero.",
+    "Save a smaller directory over a larger one. Decode it and check that removed names are gone."
+  ],
+  "exercise_05_manage": [
+    "A search result is only a view of the directory.",
+    "Separate the full saved book from the filtered display.",
+    "Check a batch that changes two names but matches only one. Verify both changes on disk and try a bad final phone."
+  ]
+}

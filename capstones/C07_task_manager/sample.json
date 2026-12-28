@@ -1,0 +1,157 @@
+{
+  "add_task": {
+    "args": [
+      [
+        {
+          "id": 2,
+          "title": "Call",
+          "done": false
+        },
+        {
+          "id": 5,
+          "title": "Buy",
+          "done": true
+        }
+      ],
+      " Read "
+    ],
+    "result": [
+      {
+        "id": 2,
+        "title": "Call",
+        "done": false
+      },
+      {
+        "id": 5,
+        "title": "Buy",
+        "done": true
+      },
+      {
+        "id": 6,
+        "title": "Read",
+        "done": false
+      }
+    ]
+  },
+  "finish": {
+    "args": [
+      [
+        {
+          "id": 2,
+          "title": "Call",
+          "done": false
+        },
+        {
+          "id": 5,
+          "title": "Buy",
+          "done": true
+        }
+      ],
+      2
+    ],
+    "result": [
+      {
+        "id": 2,
+        "title": "Call",
+        "done": true
+      },
+      {
+        "id": 5,
+        "title": "Buy",
+        "done": true
+      }
+    ]
+  },
+  "agenda": {
+    "args": [
+      [
+        {
+          "id": 2,
+          "title": "Call",
+          "done": false
+        },
+        {
+          "id": 5,
+          "title": "Buy",
+          "done": true
+        }
+      ]
+    ],
+    "result": [
+      "Call"
+    ]
+  },
+  "load_tasks": {
+    "read": [
+      {
+        "id": 2,
+        "title": "Call",
+        "done": false
+      },
+      {
+        "id": 5,
+        "title": "Buy",
+        "done": true
+      }
+    ],
+    "args": [],
+    "result": [
+      {
+        "id": 2,
+        "title": "Call",
+        "done": false
+      },
+      {
+        "id": 5,
+        "title": "Buy",
+        "done": true
+      }
+    ]
+  },
+  "meeting": {
+    "read": [
+      {
+        "id": 2,
+        "title": "Call",
+        "done": false
+      },
+      {
+        "id": 5,
+        "title": "Buy",
+        "done": true
+      }
+    ],
+    "write": [
+      {
+        "id": 2,
+        "title": "Call",
+        "done": true
+      },
+      {
+        "id": 5,
+        "title": "Buy",
+        "done": true
+      },
+      {
+        "id": 6,
+        "title": "Read",
+        "done": false
+      }
+    ],
+    "args": [
+      [
+        [
+          "add",
+          " Read "
+        ],
+        [
+          "finish",
+          2
+        ]
+      ]
+    ],
+    "result": [
+      "Read"
+    ]
+  }
+}

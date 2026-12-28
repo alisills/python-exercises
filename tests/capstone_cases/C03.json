@@ -1,0 +1,202 @@
+{
+  "exercise_01_matches": {
+    "name": "matches",
+    "cases": [
+      {
+        "args": [
+          " Blue",
+          "BLUE "
+        ],
+        "result": true
+      },
+      {
+        "args": [
+          "A  B",
+          "a b"
+        ],
+        "result": false
+      },
+      {
+        "args": [
+          "Straße",
+          "STRASSE"
+        ],
+        "result": true
+      }
+    ]
+  },
+  "exercise_02_grade_answers": {
+    "name": "grade_answers",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "Sky?",
+              "Blue"
+            ],
+            [
+              "2+2",
+              "4"
+            ],
+            [
+              "Day?",
+              "Mon"
+            ]
+          ],
+          [
+            " blue ",
+            "5"
+          ]
+        ],
+        "result": [
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              "Sky?",
+              "Blue"
+            ]
+          ],
+          [
+            "blue",
+            "x"
+          ]
+        ],
+        "result": [
+          true
+        ]
+      }
+    ]
+  },
+  "exercise_03_missed": {
+    "name": "missed",
+    "cases": [
+      {
+        "args": [
+          [
+            false,
+            false,
+            true,
+            false
+          ]
+        ],
+        "result": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "result": []
+      }
+    ]
+  },
+  "exercise_04_score": {
+    "name": "score",
+    "cases": [
+      {
+        "args": [
+          [
+            true,
+            false,
+            true
+          ]
+        ],
+        "result": 66
+      },
+      {
+        "args": [
+          []
+        ],
+        "result": 0
+      },
+      {
+        "args": [
+          [
+            true
+          ]
+        ],
+        "result": 100
+      }
+    ]
+  },
+  "exercise_05_play": {
+    "name": "play",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "Sky?",
+              "Blue"
+            ],
+            [
+              "2+2",
+              "4"
+            ],
+            [
+              "Day?",
+              "Mon"
+            ]
+          ],
+          [
+            " blue ",
+            "4"
+          ]
+        ],
+        "result": {
+          "percent": 66,
+          "retry": [
+            "Day?"
+          ]
+        }
+      },
+      {
+        "args": [
+          [],
+          [
+            "yes"
+          ]
+        ],
+        "result": {
+          "percent": 0,
+          "retry": []
+        }
+      },
+      {
+        "args": [
+          [
+            [
+              "Sky?",
+              "Blue"
+            ],
+            [
+              "Sky?",
+              "Blue"
+            ]
+          ],
+          [
+            "red",
+            "red"
+          ]
+        ],
+        "result": {
+          "percent": 0,
+          "retry": [
+            "Sky?",
+            "Sky?"
+          ]
+        }
+      }
+    ]
+  }
+}

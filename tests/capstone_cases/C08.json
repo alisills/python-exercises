@@ -1,0 +1,230 @@
+{
+  "exercise_01_tokens": {
+    "name": "tokens",
+    "cases": [
+      {
+        "args": [
+          "A_b,É3 a"
+        ],
+        "result": [
+          "a",
+          "b",
+          "3",
+          "a"
+        ]
+      },
+      {
+        "args": [
+          "..."
+        ],
+        "result": []
+      }
+    ]
+  },
+  "exercise_02_build_index": {
+    "name": "build_index",
+    "cases": [
+      {
+        "args": [
+          {
+            "b": "Red red fox",
+            "a": "Fox!",
+            "c": "RED sky"
+          }
+        ],
+        "result": {
+          "red": [
+            "b",
+            "c"
+          ],
+          "fox": [
+            "a",
+            "b"
+          ],
+          "sky": [
+            "c"
+          ]
+        }
+      },
+      {
+        "args": [
+          {
+            "a": ""
+          }
+        ],
+        "result": {}
+      }
+    ]
+  },
+  "exercise_03_candidates": {
+    "name": "candidates",
+    "cases": [
+      {
+        "args": [
+          {
+            "red": [
+              "b",
+              "c"
+            ],
+            "fox": [
+              "a",
+              "b"
+            ],
+            "sky": [
+              "c"
+            ]
+          },
+          [
+            "red",
+            "fox"
+          ]
+        ],
+        "result": [
+          "b"
+        ]
+      },
+      {
+        "args": [
+          {
+            "red": [
+              "b",
+              "c"
+            ],
+            "fox": [
+              "a",
+              "b"
+            ],
+            "sky": [
+              "c"
+            ]
+          },
+          []
+        ],
+        "result": []
+      },
+      {
+        "args": [
+          {
+            "red": [
+              "b",
+              "c"
+            ],
+            "fox": [
+              "a",
+              "b"
+            ],
+            "sky": [
+              "c"
+            ]
+          },
+          [
+            "sky",
+            "x"
+          ]
+        ],
+        "result": []
+      }
+    ]
+  },
+  "exercise_04_rank": {
+    "name": "rank",
+    "cases": [
+      {
+        "args": [
+          {
+            "b": "Red red fox",
+            "a": "Fox!",
+            "c": "RED sky"
+          },
+          [
+            "c",
+            "b"
+          ],
+          [
+            "red"
+          ]
+        ],
+        "result": [
+          "b",
+          "c"
+        ]
+      },
+      {
+        "args": [
+          {
+            "b": "Red red fox",
+            "a": "Fox!",
+            "c": "RED sky"
+          },
+          [
+            "b",
+            "a"
+          ],
+          [
+            "fox"
+          ]
+        ],
+        "result": [
+          "a",
+          "b"
+        ]
+      }
+    ]
+  },
+  "exercise_05_search": {
+    "name": "search",
+    "cases": [
+      {
+        "args": [
+          {
+            "b": "Red red fox",
+            "a": "Fox!",
+            "c": "RED sky"
+          },
+          "RED!"
+        ],
+        "result": [
+          "b",
+          "c"
+        ]
+      },
+      {
+        "args": [
+          {
+            "b": "Red red fox",
+            "a": "Fox!",
+            "c": "RED sky"
+          },
+          "red FOX"
+        ],
+        "result": [
+          "b"
+        ]
+      },
+      {
+        "args": [
+          {
+            "b": "Red red fox",
+            "a": "Fox!",
+            "c": "RED sky"
+          },
+          "..."
+        ],
+        "result": []
+      },
+      {
+        "args": [
+          {
+            "a": "go go go hi",
+            "b": "go hi hi"
+          },
+          "go hi hi hi"
+        ],
+        "result": [
+          "a",
+          "b"
+        ]
+      }
+    ]
+  }
+}

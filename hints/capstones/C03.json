@@ -1,0 +1,27 @@
+{
+  "exercise_01_matches": [
+    "Formatting can distract from the content.",
+    "Apply the same preparation to both sides.",
+    "Compare mixed case with extra padding, then try an extra space between words."
+  ],
+  "exercise_02_grade_answers": [
+    "The number of questions sets the result length.",
+    "What happens if a paired traversal stops at the shorter list?",
+    "Trace three prompts with two answers, then one prompt with two answers. Keep the original order."
+  ],
+  "exercise_03_missed": [
+    "A player's numbering starts at one.",
+    "Track position alongside each Boolean.",
+    "Try consecutive misses at the start. Check that a perfect round yields no positions."
+  ],
+  "exercise_04_score": [
+    "A percentage relates correct answers to all questions.",
+    "Handle a zero denominator before arithmetic.",
+    "Check two correct out of three. Keep the whole part of the percentage."
+  ],
+  "exercise_05_play": [
+    "A retry list connects results back to prompts.",
+    "Keep the original questions available through scoring.",
+    "Trace a correct padded answer and a missing final one. Compare the retry list with the one-based missed positions."
+  ]
+}
