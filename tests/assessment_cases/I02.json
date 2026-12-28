@@ -1,0 +1,206 @@
+[
+  {
+    "name": "question_01_instance_updates",
+    "topic": "Instance updates",
+    "practice": 4,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "3 1"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_equality",
+    "topic": "Equality",
+    "practice": 15,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "True"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_attribute_storage",
+    "topic": "Attribute storage",
+    "practice": 2,
+    "mode": "box",
+    "cases": [
+      [
+        [
+          3
+        ],
+        3
+      ],
+      [
+        [
+          "blue"
+        ],
+        "blue"
+      ]
+    ]
+  },
+  {
+    "name": "question_04_validation",
+    "topic": "Validation",
+    "practice": 9,
+    "mode": "box",
+    "cases": [
+      [
+        [
+          0
+        ],
+        0
+      ],
+      [
+        [
+          -1
+        ],
+        {
+          "raises": "ValueError"
+        }
+      ],
+      [
+        [
+          2
+        ],
+        2
+      ]
+    ]
+  },
+  {
+    "name": "question_05_computed_property",
+    "topic": "Computed property",
+    "practice": 10,
+    "mode": "property",
+    "cases": [
+      [
+        [
+          4
+        ],
+        8
+      ],
+      [
+        [
+          -2
+        ],
+        -4
+      ]
+    ]
+  },
+  {
+    "name": "question_06_dataclass",
+    "topic": "Dataclass",
+    "practice": 16,
+    "mode": "dataclass",
+    "cases": [
+      [
+        [
+          1
+        ],
+        1
+      ],
+      [
+        [
+          0
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_07_alternate_constructor",
+    "topic": "Alternate constructor",
+    "practice": 12,
+    "mode": "factory",
+    "cases": [
+      [
+        [
+          "004"
+        ],
+        4
+      ],
+      [
+        [
+          "-8"
+        ],
+        -8
+      ]
+    ]
+  },
+  {
+    "name": "question_08_independent_state",
+    "topic": "Independent state",
+    "practice": 6,
+    "mode": "copy",
+    "cases": [
+      [
+        [
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_09_immutable_record",
+    "topic": "Immutable record",
+    "practice": 18,
+    "mode": "frozen",
+    "cases": [
+      [
+        [
+          4,
+          3
+        ],
+        7
+      ],
+      [
+        [
+          1,
+          -2
+        ],
+        -1
+      ]
+    ]
+  },
+  {
+    "name": "question_10_injected_reader",
+    "topic": "Injected reader",
+    "practice": 24,
+    "mode": "reader",
+    "cases": [
+      [
+        [
+          [
+            " x ",
+            "",
+            "y"
+          ]
+        ],
+        2
+      ],
+      [
+        [
+          []
+        ],
+        0
+      ]
+    ]
+  }
+]

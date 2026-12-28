@@ -1,0 +1,178 @@
+[
+  {
+    "name": "question_01_copied_values",
+    "topic": "Copied values",
+    "practice": 8,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "mint lime"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_text_type",
+    "topic": "Text type",
+    "practice": 10,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "str"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_numeric_input",
+    "topic": "Numeric input",
+    "practice": 12,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "8"
+        ],
+        "9"
+      ],
+      [
+        [
+          "-1"
+        ],
+        "0"
+      ]
+    ]
+  },
+  {
+    "name": "question_04_boolean_spelling",
+    "topic": "Boolean spelling",
+    "practice": 4,
+    "mode": "script",
+    "cases": [
+      [
+        [],
+        "False"
+      ]
+    ]
+  },
+  {
+    "name": "question_05_exchange_values",
+    "topic": "Exchange values",
+    "practice": 9,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "Tea",
+          "Ice"
+        ],
+        "Ice Tea"
+      ],
+      [
+        [
+          "X",
+          "Y"
+        ],
+        "Y X"
+      ]
+    ]
+  },
+  {
+    "name": "question_06_decimal_conversion",
+    "topic": "Decimal conversion",
+    "practice": 13,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "3"
+        ],
+        "3.0\n6.0"
+      ],
+      [
+        [
+          "1.25"
+        ],
+        "1.25\n2.5"
+      ]
+    ]
+  },
+  {
+    "name": "question_07_identifier_text",
+    "topic": "Identifier text",
+    "practice": 5,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "003"
+        ],
+        "[003]"
+      ],
+      [
+        [
+          "A B"
+        ],
+        "[A B]"
+      ]
+    ]
+  },
+  {
+    "name": "question_08_missing_data",
+    "topic": "Missing data",
+    "practice": 6,
+    "mode": "script",
+    "cases": [
+      [
+        [],
+        "None NoneType"
+      ]
+    ]
+  },
+  {
+    "name": "question_09_shelf_label",
+    "topic": "Shelf label",
+    "practice": 14,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "A",
+          "02",
+          "005"
+        ],
+        "A/02\n5"
+      ],
+      [
+        [
+          "West",
+          "10",
+          "0"
+        ],
+        "West/10\n0"
+      ]
+    ]
+  },
+  {
+    "name": "question_10_entry_record",
+    "topic": "Entry record",
+    "practice": 15,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "A B",
+          "2"
+        ],
+        "A B\n3\nTrue"
+      ],
+      [
+        [
+          "Zoë",
+          "0"
+        ],
+        "Zoë\n1\nTrue"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,221 @@
+[
+  {
+    "name": "question_01_assertion_behavior",
+    "topic": "Assertion behavior",
+    "practice": 1,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "ok"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_boundaries",
+    "topic": "Boundaries",
+    "practice": 7,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "[False, True, True]"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_equality_checks",
+    "topic": "Equality checks",
+    "practice": 1,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          3
+        ],
+        9
+      ],
+      [
+        [
+          0
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_04_negative_examples",
+    "topic": "Negative examples",
+    "practice": 3,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          false
+        ],
+        false
+      ],
+      [
+        [
+          true
+        ],
+        true
+      ]
+    ]
+  },
+  {
+    "name": "question_05_preserving_order",
+    "topic": "Preserving order",
+    "practice": 5,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          "abb"
+        ],
+        "bba"
+      ],
+      [
+        [
+          ""
+        ],
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "question_06_first_occurrence",
+    "topic": "First occurrence",
+    "practice": 6,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          "aba",
+          "a"
+        ],
+        0
+      ],
+      [
+        [
+          "a",
+          "z"
+        ],
+        -1
+      ]
+    ]
+  },
+  {
+    "name": "question_07_cutoff",
+    "topic": "Cutoff",
+    "practice": 7,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          11
+        ],
+        false
+      ],
+      [
+        [
+          12
+        ],
+        true
+      ],
+      [
+        [
+          13
+        ],
+        true
+      ]
+    ]
+  },
+  {
+    "name": "question_08_multiplicity",
+    "topic": "Multiplicity",
+    "practice": 14,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          "xyx"
+        ],
+        2
+      ],
+      [
+        [
+          "abc"
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_09_fallbacks",
+    "topic": "Fallbacks",
+    "practice": 19,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          ""
+        ],
+        "Guest"
+      ],
+      [
+        [
+          "Jo"
+        ],
+        "Jo"
+      ],
+      [
+        [
+          "KIM"
+        ],
+        "KIM"
+      ]
+    ]
+  },
+  {
+    "name": "question_10_batch_totals",
+    "topic": "Batch totals",
+    "practice": 25,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          [
+            -2,
+            2
+          ]
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    ]
+  }
+]

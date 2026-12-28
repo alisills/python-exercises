@@ -1,0 +1,230 @@
+[
+  {
+    "name": "question_01_line_breaks",
+    "topic": "Line breaks",
+    "practice": 3,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "3"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_json_decoding",
+    "topic": "JSON decoding",
+    "practice": 11,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "None"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_read_contents",
+    "topic": "Read contents",
+    "practice": 2,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          {
+            "file": "é"
+          }
+        ],
+        "é"
+      ],
+      [
+        [
+          {
+            "file": ""
+          }
+        ],
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "question_04_record_count",
+    "topic": "Record count",
+    "practice": 5,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          {
+            "file": "a b\n\nc\n"
+          }
+        ],
+        3
+      ],
+      [
+        [
+          {
+            "file": "a b"
+          }
+        ],
+        1
+      ]
+    ]
+  },
+  {
+    "name": "question_05_final_line",
+    "topic": "Final line",
+    "practice": 4,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          {
+            "file": "a\nZ\n"
+          }
+        ],
+        "Z"
+      ],
+      [
+        [
+          {
+            "file": ""
+          }
+        ],
+        null
+      ]
+    ]
+  },
+  {
+    "name": "question_06_token_counts",
+    "topic": "Token counts",
+    "practice": 10,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          {
+            "file": "A b\na"
+          }
+        ],
+        {
+          "a": 2,
+          "b": 1
+        }
+      ],
+      [
+        [
+          {
+            "file": ""
+          }
+        ],
+        {}
+      ]
+    ]
+  },
+  {
+    "name": "question_07_json_settings",
+    "topic": "JSON settings",
+    "practice": 13,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          {
+            "file": "{\"limit\":0}"
+          }
+        ],
+        0
+      ],
+      [
+        [
+          {
+            "file": "{}"
+          }
+        ],
+        5
+      ]
+    ]
+  },
+  {
+    "name": "question_08_csv_labels",
+    "topic": "CSV labels",
+    "practice": 15,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          {
+            "file": "id,label\n1,\"A,B\"\n2,C"
+          }
+        ],
+        [
+          "A,B",
+          "C"
+        ]
+      ],
+      [
+        [
+          {
+            "file": "id,label\n"
+          }
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_09_regional_sales",
+    "topic": "Regional sales",
+    "practice": 17,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          {
+            "file": "area,units\nN,2\nS,3\nN,1"
+          }
+        ],
+        {
+          "N": 3,
+          "S": 3
+        }
+      ],
+      [
+        [
+          {
+            "file": "area,units"
+          }
+        ],
+        {}
+      ]
+    ]
+  },
+  {
+    "name": "question_10_json_review",
+    "topic": "JSON review",
+    "practice": 20,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          {
+            "file": "[{\"name\":\"Z\",\"active\":true},{\"name\":\"B\"},{\"name\":\"A\",\"active\":true}]"
+          }
+        ],
+        [
+          "A",
+          "Z"
+        ]
+      ],
+      [
+        [
+          {
+            "file": "[]"
+          }
+        ],
+        []
+      ]
+    ]
+  }
+]

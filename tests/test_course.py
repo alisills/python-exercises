@@ -20,6 +20,11 @@ class CourseTests(unittest.TestCase):
         history = patch.object(grader, "HISTORY", Path(directory.name) / "history.json")
         history.start()
         self.addCleanup(history.stop)
+        # These tests exercise the original dashboard after mastery is earned.
+        grader.mastery.save_scores(
+            grader.HISTORY.with_name("mastery.json"),
+            {grader.level_id(folder): [80] for folder in grader.COURSES},
+        )
 
     def test_completion_before_automatic_level_change(self):
         first = ["open"] * 20
@@ -150,7 +155,7 @@ class CourseTests(unittest.TestCase):
 
     def test_local_markdown_links(self):
         pages = list(grader.ROOT.glob("*.md"))
-        for group in ("intermediate", "review", "interview_prep", "foundations", "capstones"):
+        for group in ("intermediate", "review", "interview_prep", "foundations", "capstones", "assessments"):
             pages.extend((grader.ROOT / group).rglob("README.md"))
         for page in pages:
             relative = page.relative_to(grader.ROOT)

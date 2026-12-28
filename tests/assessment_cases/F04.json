@@ -1,0 +1,188 @@
+[
+  {
+    "name": "question_01_stride",
+    "topic": "Stride",
+    "practice": 7,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "idil"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_whitespace",
+    "topic": "Whitespace",
+    "practice": 9,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "2"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_last_character",
+    "topic": "Last character",
+    "practice": 3,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "ran"
+        ],
+        "n"
+      ],
+      [
+        [
+          "Z"
+        ],
+        "Z"
+      ]
+    ]
+  },
+  {
+    "name": "question_04_replacement",
+    "topic": "Replacement",
+    "practice": 12,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "x/y/z"
+        ],
+        "x-y-z"
+      ],
+      [
+        [
+          "a"
+        ],
+        "a"
+      ]
+    ]
+  },
+  {
+    "name": "question_05_remove_wrappers",
+    "topic": "Remove wrappers",
+    "practice": 6,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "(ha)"
+        ],
+        "ha"
+      ],
+      [
+        [
+          "[42]"
+        ],
+        "42"
+      ]
+    ]
+  },
+  {
+    "name": "question_06_reversed_tag",
+    "topic": "Reversed tag",
+    "practice": 8,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          " Cat "
+        ],
+        "TAC"
+      ],
+      [
+        [
+          "Ab 2"
+        ],
+        "2 BA"
+      ]
+    ]
+  },
+  {
+    "name": "question_07_position",
+    "topic": "Position",
+    "practice": 14,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "a@b@c"
+        ],
+        "1"
+      ],
+      [
+        [
+          "none"
+        ],
+        "-1"
+      ]
+    ]
+  },
+  {
+    "name": "question_08_currency",
+    "topic": "Currency",
+    "practice": 19,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "7"
+        ],
+        "£7.00"
+      ],
+      [
+        [
+          "1.234"
+        ],
+        "£1.23"
+      ]
+    ]
+  },
+  {
+    "name": "question_09_archive_code",
+    "topic": "Archive code",
+    "practice": 20,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "  Sound",
+          "2026"
+        ],
+        "SOU-26"
+      ],
+      [
+        [
+          "red",
+          "1998"
+        ],
+        "RED-98"
+      ]
+    ]
+  },
+  {
+    "name": "question_10_suffix_audit",
+    "topic": "Suffix audit",
+    "practice": 16,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          " B.v.CSV "
+        ],
+        "True\n2"
+      ],
+      [
+        [
+          "csv"
+        ],
+        "False\n0"
+      ]
+    ]
+  }
+]

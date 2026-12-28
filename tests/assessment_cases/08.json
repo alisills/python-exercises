@@ -1,0 +1,236 @@
+[
+  {
+    "name": "question_01_callable_values",
+    "topic": "Callable values",
+    "practice": 1,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "mix"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_stable_sorting",
+    "topic": "Stable sorting",
+    "practice": 4,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "['z', 'aa', 'bb']"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_blank_check",
+    "topic": "Blank check",
+    "practice": 2,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          ""
+        ],
+        true
+      ],
+      [
+        [
+          "  "
+        ],
+        true
+      ],
+      [
+        [
+          "Hi"
+        ],
+        false
+      ]
+    ]
+  },
+  {
+    "name": "question_04_closure_capture",
+    "topic": "Closure capture",
+    "practice": 6,
+    "mode": "closure",
+    "cases": [
+      [
+        [
+          2,
+          "ab"
+        ],
+        false
+      ],
+      [
+        [
+          2,
+          "abc"
+        ],
+        true
+      ]
+    ]
+  },
+  {
+    "name": "question_05_normalize",
+    "topic": "Normalize",
+    "practice": 3,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          " a "
+        ],
+        "A"
+      ],
+      [
+        [
+          " A B "
+        ],
+        "A B"
+      ]
+    ]
+  },
+  {
+    "name": "question_06_progress",
+    "topic": "Progress",
+    "practice": 5,
+    "mode": "notify",
+    "cases": [
+      [
+        [
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_07_transformation",
+    "topic": "Transformation",
+    "practice": 7,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          " a ",
+          {
+            "callback": "wrap"
+          }
+        ],
+        "[ a ]"
+      ],
+      [
+        [
+          " a ",
+          {
+            "callback": "double"
+          }
+        ],
+        "a  a"
+      ]
+    ]
+  },
+  {
+    "name": "question_08_named_action",
+    "topic": "Named action",
+    "practice": 9,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "lower",
+          "HELLO"
+        ],
+        "hello"
+      ],
+      [
+        [
+          "upper",
+          "a"
+        ],
+        "A"
+      ],
+      [
+        [
+          "x",
+          "a"
+        ],
+        {
+          "raises": "ValueError"
+        }
+      ]
+    ]
+  },
+  {
+    "name": "question_09_delivery_filter",
+    "topic": "Delivery filter",
+    "practice": 10,
+    "mode": "notify",
+    "cases": [
+      [
+        [
+          [
+            0,
+            4,
+            -2,
+            8,
+            1
+          ]
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_10_message_pipeline",
+    "topic": "Message pipeline",
+    "practice": 11,
+    "mode": "notify",
+    "cases": [
+      [
+        [
+          [
+            " X",
+            "x",
+            " y ",
+            ""
+          ]
+        ],
+        [
+          "X",
+          "y"
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  }
+]

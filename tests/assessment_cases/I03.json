@@ -1,0 +1,227 @@
+[
+  {
+    "name": "question_01_annotations",
+    "topic": "Annotations",
+    "practice": 1,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "str"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_nested_types",
+    "topic": "Nested types",
+    "practice": 5,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "3"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_boolean_result",
+    "topic": "Boolean result",
+    "practice": 2,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          0
+        ],
+        false
+      ],
+      [
+        [
+          2
+        ],
+        true
+      ]
+    ]
+  },
+  {
+    "name": "question_04_element_types",
+    "topic": "Element types",
+    "practice": 3,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          [
+            3,
+            2
+          ]
+        ],
+        5
+      ],
+      [
+        [
+          []
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_05_optional_values",
+    "topic": "Optional values",
+    "practice": 6,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          [
+            "a",
+            "b"
+          ]
+        ],
+        "b"
+      ],
+      [
+        [
+          []
+        ],
+        null
+      ]
+    ]
+  },
+  {
+    "name": "question_06_union_input",
+    "topic": "Union input",
+    "practice": 7,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          "001"
+        ],
+        3
+      ],
+      [
+        [
+          -2
+        ],
+        2
+      ]
+    ]
+  },
+  {
+    "name": "question_07_nested_mapping",
+    "topic": "Nested mapping",
+    "practice": 5,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          {
+            "a": [
+              3
+            ],
+            "b": [
+              1,
+              2
+            ]
+          }
+        ],
+        3
+      ],
+      [
+        [
+          {}
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_08_typed_tuples",
+    "topic": "Typed tuples",
+    "practice": 4,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          [
+            1,
+            2
+          ]
+        ],
+        false
+      ],
+      [
+        [
+          [
+            4,
+            1
+          ]
+        ],
+        true
+      ]
+    ]
+  },
+  {
+    "name": "question_09_iterable_input",
+    "topic": "Iterable input",
+    "practice": 10,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          [
+            0,
+            2,
+            -2,
+            5
+          ]
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_10_event_feed",
+    "topic": "Event feed",
+    "practice": 15,
+    "mode": "typed",
+    "cases": [
+      [
+        [
+          [
+            {
+              "tag": "a"
+            },
+            {},
+            {
+              "tag": "a"
+            },
+            {
+              "tag": ""
+            }
+          ]
+        ],
+        {
+          "a": 2
+        }
+      ],
+      [
+        [
+          []
+        ],
+        {}
+      ]
+    ]
+  }
+]

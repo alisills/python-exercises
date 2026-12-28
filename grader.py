@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import subprocess
 import sys
+import mastery
 
 ROOT = Path(__file__).resolve().parent
 FOUNDATIONS = sorted(page.parent for page in (ROOT / "foundations").glob("F[0-9][0-9]_*/README.md"))
@@ -239,12 +240,91 @@ def save_history(history):
         print("Could not save completion notices. They may repeat next time.")
 
 
+def tracks():
+    return {
+        "Foundations and Intermediate": [level_id(p) for p in FOUNDATIONS + INTERMEDIATE],
+        "Review and Interview Prep": [level_id(p) for p in COURSES],
+    }
+
+
+def run(args):
+    if args.hint is not None:
+        folders = all_levels()
+        if args.course:
+            folders = [folder for folder in folders if level_id(folder) == args.course]
+        return show_hint(folders, args.exercise, args.hint)
+
+    score_path = HISTORY.with_name("mastery.json")
+    scores = {} if args.all else mastery.read_scores(score_path)
+    sequences = tracks()
+    if args.mastery:
+        mastery.dashboard(sequences, scores)
+        return 0
+
+    failed = False
+    history = {} if args.all else load_history()
+    if args.all:
+        levels = all_levels()
+    elif args.core:
+        levels = COURSES
+    elif args.course:
+        levels = [p for p in all_levels() if level_id(p) == args.course]
+    else:
+        levels = resume_levels()
+    for folder in levels:
+        code = level_id(folder)
+        track = next((seq for seq in sequences.values() if code in seq), [])
+        if not args.all and track:
+            required = mastery.blocker(track, code, scores)
+            if required:
+                print(f"{code} is locked. Complete {required} and score at least 80%.")
+                print(f"Practice: python grader.py {required}")
+                print(f"Assessment: python grader.py {required} --assess")
+                return 1
+        with contextlib.redirect_stdout(io.StringIO()) as feedback:
+            results = grade_level(folder, args.exercise)
+        complete = all(state == "passed" for state in results)
+        if args.all:
+            print(feedback.getvalue(), end="")
+            print(f"{folder.name}: {results.count('passed')}/{len(results)} passed")
+            failed |= "failed" in results
+            continue
+        if args.assess:
+            if not complete:
+                print(f"Complete all {code} exercises before submitting the assessment.")
+                show_level(folder, results)
+                return 1
+            following = track[track.index(code)+1:]
+            return mastery.assess(code, scores, score_path, following[0] if following else None)
+        needs_assessment = bool(track) and complete and not mastery.passed(scores, code)
+        show = args.course or not complete or needs_assessment or folder == levels[-1]
+        if show or history.get(code) != list(range(1, len(results)+1)):
+            print(feedback.getvalue(), end="")
+        celebrate(folder, results, args.exercise, history)
+        if show:
+            save_history(history)
+            show_level(folder, results)
+            if needs_assessment:
+                print(f"Mastery required (80%). Work in assessments/{code}/")
+                print(f"Next: python grader.py {code} --assess")
+            elif complete and code == "F10":
+                print("Phase 1 complete! Continue with python grader.py I01")
+            elif complete and code == "I07":
+                print("Phase 2 complete! Explore interview_prep/README.md.")
+            if args.exercise:
+                return int(results[args.exercise-1] != "passed")
+            return int("failed" in results)
+    return int(failed)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("course", nargs="?", help="F01-F10, I01-I07, 01-10 or C01-C15")
     parser.add_argument("exercise", nargs="?", type=int, help="exercise or milestone number")
     parser.add_argument("--all", action="store_true", help="verify every level for CI")
     parser.add_argument("--core", action="store_true", help="resume the original ten courses")
+    parser.add_argument("--assess", action="store_true", help="submit a completed level's assessment")
+    parser.add_argument("--mastery", action="store_true", help="show assessment progress")
     parser.add_argument("--hint", type=int, choices=(1, 2, 3),
                         help="show a concept, direction or breakdown without grading")
     args = parser.parse_args()
@@ -258,49 +338,17 @@ def main():
     if args.exercise is not None and not 1 <= args.exercise <= level_size(args.course):
         units = "milestones" if args.course.startswith("C") else "exercises"
         parser.error(f"Level {args.course} has {units} 1 to {level_size(args.course)}")
-    if args.hint is not None:
-        if args.all or args.core:
-            parser.error("Use --hint alone or with a level and optional exercise")
-        folders = all_levels()
-        if args.course:
-            folders = [folder for folder in folders if level_id(folder) == args.course]
-        return show_hint(folders, args.exercise, args.hint)
-    failed = False
-    history = {} if args.all else load_history()
-    if args.all:
-        levels = all_levels()
-    elif args.core:
-        levels = COURSES
-    elif args.course:
-        levels = all_levels()
-    else:
-        levels = resume_levels()
-    for folder in levels:
-        if args.course and level_id(folder) != args.course:
-            continue
-        with contextlib.redirect_stdout(io.StringIO()) as feedback:
-            results = grade_level(folder, args.exercise)
-        complete = all(state == "passed" for state in results)
-        if args.all:
-            print(feedback.getvalue(), end="")
-            print(f"{folder.name}: {results.count('passed')}/{len(results)} passed")
-            failed |= "failed" in results
-            continue
-        show = args.course or not complete or folder == levels[-1]
-        if show or history.get(level_id(folder)) != list(range(1, len(results)+1)):
-            print(feedback.getvalue(), end="")
-        celebrate(folder, results, args.exercise, history)
-        if show:
-            save_history(history)
-            show_level(folder, results)
-            if complete and level_id(folder) == "F10":
-                print("Phase 1 complete! Continue with python grader.py I01")
-            if complete and level_id(folder) == "I07":
-                print("Phase 2 complete! Explore interview_prep/README.md.")
-            if args.exercise:
-                return int(results[args.exercise-1] != "passed")
-            return int("failed" in results)
-    return int(failed)
+    if args.mastery and (args.course or args.all or args.core or args.assess or args.hint):
+        parser.error("Use --mastery by itself")
+    if args.assess and (not args.course or args.course.startswith("C") or args.exercise or args.hint):
+        parser.error("Use --assess with one exercise level, for example F01 --assess")
+    if args.hint and (args.all or args.core):
+        parser.error("Use --hint alone or with a level and optional exercise")
+    try:
+        return run(args)
+    except (OSError, ValueError) as error:
+        print(f"Could not process course data: {error}", file=sys.stderr)
+        return 1
 
 
 if __name__ == "__main__":

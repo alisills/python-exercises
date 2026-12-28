@@ -23,7 +23,7 @@ The 180 exercises build from running a saved file to producing a report from imp
 2. Write code under each **TODO**. A **Self-check** tells you what to try or look for when you run the file. Leave it as a comment. Some exercises need only one TODO.
 3. Run the file directly to practice. For instance, from the project root use `python foundations/F01_getting_started/exercise_01_first_run.py`.
 4. Save and run the printed grading command, such as `python grader.py F01 01`. Your editor may refer to the terminal as the console. If a check fails, try exactly the input shown, then change one thing at a time.
-5. Run `python grader.py` to resume at the level of your most recently saved exercise containing code. Completed levels advance within that track. Use an explicit code like `F01` to switch levels. After F10, continue with [Intermediate](../intermediate/README.md).
+5. Run `python grader.py` to resume the most recently saved exercise containing code. Complete the level and pass its [mastery assessment](../assessments/README.md) with 80% or higher before advancing. After F10, continue with [Intermediate](../intermediate/README.md).
 
 ## How to read the examples
 

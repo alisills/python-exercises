@@ -1,0 +1,194 @@
+[
+  {
+    "name": "question_01_range_stops",
+    "topic": "Range stops",
+    "practice": 5,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "5\n3\n1"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_skipping",
+    "topic": "Skipping",
+    "practice": 12,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "eer"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_accumulation",
+    "topic": "Accumulation",
+    "practice": 6,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "4"
+        ],
+        "10"
+      ],
+      [
+        [
+          "0"
+        ],
+        "0"
+      ]
+    ]
+  },
+  {
+    "name": "question_04_stop_marker",
+    "topic": "Stop marker",
+    "practice": 11,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "ab!z"
+        ],
+        "a\nb"
+      ],
+      [
+        [
+          "!"
+        ],
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "question_05_count_digits",
+    "topic": "Count digits",
+    "practice": 10,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "1x20"
+        ],
+        "3"
+      ],
+      [
+        [
+          "abc"
+        ],
+        "0"
+      ]
+    ]
+  },
+  {
+    "name": "question_06_countdown",
+    "topic": "Countdown",
+    "practice": 2,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "5"
+        ],
+        "5\n3\n1"
+      ],
+      [
+        [
+          "4"
+        ],
+        "4\n2"
+      ]
+    ]
+  },
+  {
+    "name": "question_07_odd_total",
+    "topic": "Odd total",
+    "practice": 7,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "5"
+        ],
+        "9"
+      ],
+      [
+        [
+          "0"
+        ],
+        "0"
+      ]
+    ]
+  },
+  {
+    "name": "question_08_index_sum",
+    "topic": "Index sum",
+    "practice": 14,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "xX_X"
+        ],
+        "4"
+      ],
+      [
+        [
+          "abc"
+        ],
+        "0"
+      ]
+    ]
+  },
+  {
+    "name": "question_09_light_streak",
+    "topic": "Light streak",
+    "practice": 16,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "110111"
+        ],
+        "3"
+      ],
+      [
+        [
+          "000"
+        ],
+        "0"
+      ],
+      [
+        [
+          "11101"
+        ],
+        "3"
+      ]
+    ]
+  },
+  {
+    "name": "question_10_seat_map",
+    "topic": "Seat map",
+    "practice": 17,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "2",
+          "2"
+        ],
+        "1:1\n1:2\n2:1\n2:2"
+      ],
+      [
+        [
+          "1",
+          "3"
+        ],
+        "1:1\n1:2\n1:3"
+      ]
+    ]
+  }
+]
