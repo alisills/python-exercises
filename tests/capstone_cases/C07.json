@@ -1,0 +1,299 @@
+{
+  "exercise_01_add_task": {
+    "name": "add_task",
+    "cases": [
+      {
+        "args": [
+          [
+            {
+              "id": 2,
+              "title": "Call",
+              "done": false
+            },
+            {
+              "id": 5,
+              "title": "Buy",
+              "done": true
+            }
+          ],
+          " Read "
+        ],
+        "result": [
+          {
+            "id": 2,
+            "title": "Call",
+            "done": false
+          },
+          {
+            "id": 5,
+            "title": "Buy",
+            "done": true
+          },
+          {
+            "id": 6,
+            "title": "Read",
+            "done": false
+          }
+        ]
+      },
+      {
+        "args": [
+          [],
+          "A"
+        ],
+        "result": [
+          {
+            "id": 1,
+            "title": "A",
+            "done": false
+          }
+        ]
+      },
+      {
+        "args": [
+          [],
+          " "
+        ],
+        "result": null,
+        "error": true
+      }
+    ]
+  },
+  "exercise_02_finish": {
+    "name": "finish",
+    "cases": [
+      {
+        "args": [
+          [
+            {
+              "id": 2,
+              "title": "Call",
+              "done": false
+            },
+            {
+              "id": 5,
+              "title": "Buy",
+              "done": true
+            }
+          ],
+          2
+        ],
+        "result": [
+          {
+            "id": 2,
+            "title": "Call",
+            "done": true
+          },
+          {
+            "id": 5,
+            "title": "Buy",
+            "done": true
+          }
+        ]
+      },
+      {
+        "args": [
+          [
+            {
+              "id": 2,
+              "title": "Call",
+              "done": false
+            },
+            {
+              "id": 5,
+              "title": "Buy",
+              "done": true
+            }
+          ],
+          5
+        ],
+        "result": [
+          {
+            "id": 2,
+            "title": "Call",
+            "done": false
+          },
+          {
+            "id": 5,
+            "title": "Buy",
+            "done": true
+          }
+        ]
+      },
+      {
+        "args": [
+          [
+            {
+              "id": 2,
+              "title": "Call",
+              "done": false
+            },
+            {
+              "id": 5,
+              "title": "Buy",
+              "done": true
+            }
+          ],
+          3
+        ],
+        "result": null,
+        "error": true
+      }
+    ]
+  },
+  "exercise_03_agenda": {
+    "name": "agenda",
+    "cases": [
+      {
+        "args": [
+          [
+            {
+              "id": 2,
+              "title": "Call",
+              "done": false
+            },
+            {
+              "id": 5,
+              "title": "Buy",
+              "done": true
+            }
+          ]
+        ],
+        "result": [
+          "Call"
+        ],
+        "typed": true
+      },
+      {
+        "args": [
+          []
+        ],
+        "result": [],
+        "typed": true
+      }
+    ]
+  },
+  "exercise_04_load_tasks": {
+    "name": "load_tasks",
+    "cases": [
+      {
+        "args": [],
+        "result": [
+          {
+            "id": 2,
+            "title": "Call",
+            "done": false
+          },
+          {
+            "id": 5,
+            "title": "Buy",
+            "done": true
+          }
+        ],
+        "read": [
+          {
+            "id": 2,
+            "title": "Call",
+            "done": false
+          },
+          {
+            "id": 5,
+            "title": "Buy",
+            "done": true
+          }
+        ]
+      },
+      {
+        "args": [],
+        "result": [],
+        "missing": true
+      }
+    ]
+  },
+  "exercise_05_meeting": {
+    "name": "meeting",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "add",
+              " Read "
+            ],
+            [
+              "finish",
+              2
+            ]
+          ]
+        ],
+        "result": [
+          "Read"
+        ],
+        "read": [
+          {
+            "id": 2,
+            "title": "Call",
+            "done": false
+          },
+          {
+            "id": 5,
+            "title": "Buy",
+            "done": true
+          }
+        ],
+        "write": [
+          {
+            "id": 2,
+            "title": "Call",
+            "done": true
+          },
+          {
+            "id": 5,
+            "title": "Buy",
+            "done": true
+          },
+          {
+            "id": 6,
+            "title": "Read",
+            "done": false
+          }
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "result": [],
+        "write": []
+      },
+      {
+        "args": [
+          [
+            [
+              "add",
+              "Buy"
+            ],
+            [
+              "finish",
+              3
+            ]
+          ]
+        ],
+        "result": null,
+        "error": true,
+        "read": [
+          {
+            "id": 2,
+            "title": "Call",
+            "done": false
+          },
+          {
+            "id": 5,
+            "title": "Buy",
+            "done": true
+          }
+        ]
+      }
+    ]
+  }
+}

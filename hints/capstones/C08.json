@@ -1,0 +1,27 @@
+{
+  "exercise_01_tokens": [
+    "A token is a continuous run of allowed characters.",
+    "Compare an explicit character range with the broader word character class.",
+    "Trace a mix of underscores, digits and accented characters. Lowercase each matched run after extraction."
+  ],
+  "exercise_02_build_index": [
+    "An inverted index starts with a word rather than a document.",
+    "Repeated occurrences and distinct documents measure different things.",
+    "Trace a repeated word in one file and the same word in another. Sort the final ID lists."
+  ],
+  "exercise_03_candidates": [
+    "Every query term imposes a condition.",
+    "Consider the intersection of the matching groups.",
+    "Try one common term and one rare term. Verify that repeating the rare term does not change eligibility."
+  ],
+  "exercise_04_rank": [
+    "Frequency measures how often relevant terms occur.",
+    "Duplicate query terms should carry no extra weight.",
+    "Count repeated document tokens while counting each query term once. Check the tie order separately."
+  ],
+  "exercise_05_search": [
+    "Filtering establishes eligibility before scoring.",
+    "Use the same token boundaries for queries and documents.",
+    "Compare a one-word query with a narrower two-word query. Check punctuation alone and repeated search words."
+  ]
+}

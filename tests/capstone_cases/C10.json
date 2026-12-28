@@ -1,0 +1,237 @@
+{
+  "exercise_01_records": {
+    "name": "records",
+    "cases": [
+      {
+        "args": [
+          [
+            " Z , 2 ",
+            "",
+            "A,3",
+            "Z,5"
+          ]
+        ],
+        "result": [
+          [
+            "Z",
+            2
+          ],
+          [
+            "A",
+            3
+          ],
+          [
+            "Z",
+            5
+          ]
+        ],
+        "stream": 1
+      },
+      {
+        "args": [
+          [
+            " ",
+            "A,0"
+          ]
+        ],
+        "result": [
+          [
+            "A",
+            0
+          ]
+        ],
+        "stream": 2
+      }
+    ]
+  },
+  "exercise_02_totals": {
+    "name": "totals",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "Z",
+              2
+            ],
+            [
+              "A",
+              3
+            ],
+            [
+              "Z",
+              5
+            ]
+          ]
+        ],
+        "result": {
+          "Z": 7,
+          "A": 3
+        },
+        "once": 0
+      },
+      {
+        "args": [
+          [
+            [
+              "B",
+              0
+            ]
+          ]
+        ],
+        "result": {
+          "B": 0
+        },
+        "once": 0
+      }
+    ]
+  },
+  "exercise_03_leaders": {
+    "name": "leaders",
+    "cases": [
+      {
+        "args": [
+          {
+            "Z": 5,
+            "B": 5,
+            "C": 7
+          },
+          2
+        ],
+        "result": [
+          [
+            "C",
+            7
+          ],
+          [
+            "B",
+            5
+          ]
+        ]
+      },
+      {
+        "args": [
+          {
+            "B": 2
+          },
+          0
+        ],
+        "result": []
+      }
+    ]
+  },
+  "exercise_04_report": {
+    "name": "report",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "Z",
+              2
+            ],
+            [
+              "A",
+              3
+            ],
+            [
+              "Z",
+              5
+            ]
+          ],
+          1
+        ],
+        "result": {
+          "total": 10,
+          "groups": [
+            [
+              "Z",
+              7
+            ]
+          ]
+        }
+      },
+      {
+        "args": [
+          [],
+          3
+        ],
+        "result": {
+          "total": 0,
+          "groups": []
+        }
+      }
+    ]
+  },
+  "exercise_05_publish": {
+    "name": "publish",
+    "cases": [
+      {
+        "args": [
+          [
+            "Z,2",
+            "",
+            "A,3",
+            " Z,5 "
+          ],
+          3
+        ],
+        "result": {
+          "total": 10,
+          "groups": [
+            [
+              "Z",
+              7
+            ],
+            [
+              "A",
+              3
+            ]
+          ]
+        },
+        "write": {
+          "total": 10,
+          "groups": [
+            [
+              "Z",
+              7
+            ],
+            [
+              "A",
+              3
+            ]
+          ]
+        },
+        "once": 0
+      },
+      {
+        "args": [
+          [],
+          1
+        ],
+        "result": {
+          "total": 0,
+          "groups": []
+        },
+        "read": {
+          "total": 10,
+          "groups": [
+            [
+              "Z",
+              7
+            ],
+            [
+              "A",
+              3
+            ]
+          ]
+        },
+        "write": {
+          "total": 0,
+          "groups": []
+        },
+        "once": 0
+      }
+    ]
+  }
+}

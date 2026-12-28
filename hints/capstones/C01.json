@@ -1,0 +1,27 @@
+{
+  "exercise_01_validate_expenses": [
+    "A record can have the right keys and still contain unusable values.",
+    "Check the shape before reading fields. Consider how Python treats True in numeric comparisons.",
+    "Separate missing or extra fields from invalid values. Check blank text without changing it, then compare a one-cent amount with a Boolean."
+  ],
+  "exercise_02_save_expenses": [
+    "A CSV field may contain the same comma that separates columns.",
+    "Look at the csv module's writer options for column order and newline handling.",
+    "Check creation and replacement separately. Inspect the header with no rows, then read a quoted description back as one field."
+  ],
+  "exercise_03_load_expenses": [
+    "CSV represents a numeric amount as text on disk.",
+    "Use the header to identify which field needs a different type in memory.",
+    "Inspect one parsed row before changing types. Preserve accents and repeated entries, then check a file containing only column names."
+  ],
+  "exercise_04_summarize_expenses": [
+    "A category subtotal and the overall total describe the same spending at different scales.",
+    "Choose a starting balance for a category you have never seen.",
+    "Trace two purchases in the same category around one in another category. Reconcile the sum of the subtotals with the overall amount."
+  ],
+  "exercise_05_build_tracker": [
+    "Updating a ledger has a point after which the previous contents are gone.",
+    "Think about what you need to know before opening a path for writing. Reuse the other four milestones.",
+    "Trace a bad final record before any disk changes. For a valid batch compare the reloaded records and returned totals with the new batch alone."
+  ]
+}

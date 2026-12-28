@@ -1,0 +1,93 @@
+{
+  "tokens": {
+    "args": [
+      "A_b,É3 a"
+    ],
+    "result": [
+      "a",
+      "b",
+      "3",
+      "a"
+    ]
+  },
+  "build_index": {
+    "args": [
+      {
+        "b": "Red red fox",
+        "a": "Fox!",
+        "c": "RED sky"
+      }
+    ],
+    "result": {
+      "red": [
+        "b",
+        "c"
+      ],
+      "fox": [
+        "a",
+        "b"
+      ],
+      "sky": [
+        "c"
+      ]
+    }
+  },
+  "candidates": {
+    "args": [
+      {
+        "red": [
+          "b",
+          "c"
+        ],
+        "fox": [
+          "a",
+          "b"
+        ],
+        "sky": [
+          "c"
+        ]
+      },
+      [
+        "red",
+        "fox"
+      ]
+    ],
+    "result": [
+      "b"
+    ]
+  },
+  "rank": {
+    "args": [
+      {
+        "b": "Red red fox",
+        "a": "Fox!",
+        "c": "RED sky"
+      },
+      [
+        "c",
+        "b"
+      ],
+      [
+        "red"
+      ]
+    ],
+    "result": [
+      "b",
+      "c"
+    ]
+  },
+  "search": {
+    "args": [
+      {
+        "b": "Red red fox",
+        "a": "Fox!",
+        "c": "RED sky"
+      },
+      "RED!"
+    ],
+    "result": [
+      "b",
+      "c"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "exercise_01_parse_line": [
+    "Only the first two colons separate fields.",
+    "Limit the number of splits before checking the field count.",
+    "Try a timestamp inside the message. Check each trimmed field and normalize only the severity."
+  ],
+  "exercise_02_read_log": [
+    "Line endings and content whitespace differ.",
+    "Look at how splitlines handles a final newline.",
+    "Compare a file with an empty line in the middle with a file ending immediately after a newline."
+  ],
+  "exercise_03_level_counts": [
+    "The report has a fixed set of categories.",
+    "Consider what should be visible on a quiet day.",
+    "Start with all three counters present. Check that each event affects just one."
+  ],
+  "exercise_04_error_sources": [
+    "Repeated errors should not repeat a service name.",
+    "Choose a collection that remembers membership.",
+    "Ignore warnings, collapse repeats and check that final ordering is predictable."
+  ],
+  "exercise_05_analyze": [
+    "Every physical line should be accounted for.",
+    "Keep rejected lines separate from parsed events.",
+    "Reconcile the sum of severity counts and rejects with the line count. Check the error list against only valid events."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "exercise_01_chronological": [
+    "Stable ordering preserves the sequence of simultaneous events.",
+    "Choose a sort key that ignores the account name.",
+    "Place two different accounts at the same time in reverse alphabetical order. Confirm they keep that order."
+  ],
+  "exercise_02_group_events": [
+    "Several accounts can be interleaved in a single log.",
+    "Keep a separate timeline for each key.",
+    "Trace A, B, A and check both A events survive with their time fields intact."
+  ],
+  "exercise_03_link": [
+    "Only the latest unmatched denial matters for each account.",
+    "Track pending state independently across accounts.",
+    "Trace two denials, then two acceptances for the same account. Decide which denial remains available at each acceptance."
+  ],
+  "exercise_04_recent": [
+    "A time difference can be zero.",
+    "Compare the two times inside each link.",
+    "Try a simultaneous link, an exact boundary and a link one second over it."
+  ],
+  "exercise_05_correlate": [
+    "Event order controls which denial can be linked.",
+    "Sort once before interpreting the account history.",
+    "Trace an acceptance that arrives first in the file but last by time. Apply the time limit to completed pairs."
+  ]
+}

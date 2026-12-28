@@ -1,0 +1,27 @@
+{
+  "exercise_01_priority": [
+    "Separate baseline severity from additional evidence.",
+    "The repeat bonus has a threshold and a cap.",
+    "Compare two and three repeats, then check a much larger number with the same severity and asset flag."
+  ],
+  "exercise_02_score_all": [
+    "The scored view keeps identity while reducing detail.",
+    "Preserve the pairing between an alert and its ID.",
+    "Trace two different alerts with equal scores. Both should survive in their original order."
+  ],
+  "exercise_03_queue": [
+    "Score and ID have different sorting directions.",
+    "Think about what reversing a whole ordering does to ties.",
+    "Test two tied scores submitted in reverse ID order and a third with a larger score."
+  ],
+  "exercise_04_allocate": [
+    "Capacity creates a boundary in the queue.",
+    "Both sides of the split should cover the original queue exactly.",
+    "Check no available slots, exactly enough and spare capacity. No ID should appear twice."
+  ],
+  "exercise_05_triage": [
+    "Arrival order alone does not set urgency.",
+    "The capacity limit belongs after ranking.",
+    "Try a high-scoring final alert with one slot. Verify that the backlog still follows priority order."
+  ]
+}

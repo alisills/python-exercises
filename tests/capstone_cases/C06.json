@@ -1,0 +1,223 @@
+{
+  "exercise_01_book": {
+    "name": "Book",
+    "cases": [
+      {
+        "args": [
+          "A",
+          "Sun"
+        ],
+        "result": {
+          "copy_id": "A",
+          "title": "Sun"
+        },
+        "book": true
+      },
+      {
+        "args": [
+          "B",
+          "Sun"
+        ],
+        "result": {
+          "copy_id": "B",
+          "title": "Sun"
+        },
+        "book": true
+      }
+    ]
+  },
+  "exercise_02_borrow": {
+    "name": "borrow",
+    "cases": [
+      {
+        "args": [
+          {
+            "B": "Sea",
+            "A": "Sun",
+            "C": "Sea"
+          },
+          {
+            "A": "Jo"
+          },
+          "C",
+          "Mo"
+        ],
+        "result": {
+          "A": "Jo",
+          "C": "Mo"
+        }
+      },
+      {
+        "args": [
+          {
+            "B": "Sea",
+            "A": "Sun",
+            "C": "Sea"
+          },
+          {
+            "A": "Jo"
+          },
+          "A",
+          "Jo"
+        ],
+        "result": null,
+        "error": true
+      },
+      {
+        "args": [
+          {
+            "B": "Sea",
+            "A": "Sun",
+            "C": "Sea"
+          },
+          {},
+          "Y",
+          "X"
+        ],
+        "result": null,
+        "error": true
+      }
+    ]
+  },
+  "exercise_03_give_back": {
+    "name": "give_back",
+    "cases": [
+      {
+        "args": [
+          {
+            "A": "Jo"
+          },
+          "A",
+          "Jo"
+        ],
+        "result": {}
+      },
+      {
+        "args": [
+          {
+            "A": "Jo"
+          },
+          "A",
+          "B"
+        ],
+        "result": null,
+        "error": true
+      },
+      {
+        "args": [
+          {},
+          "A",
+          "Jo"
+        ],
+        "result": null,
+        "error": true
+      }
+    ]
+  },
+  "exercise_04_available": {
+    "name": "available",
+    "cases": [
+      {
+        "args": [
+          {
+            "B": "Sea",
+            "A": "Sun",
+            "C": "Sea"
+          },
+          {}
+        ],
+        "result": [
+          "B",
+          "C",
+          "A"
+        ]
+      },
+      {
+        "args": [
+          {
+            "B": "Sea",
+            "A": "Sun",
+            "C": "Sea"
+          },
+          {
+            "A": "Jo"
+          }
+        ],
+        "result": [
+          "B",
+          "C"
+        ]
+      }
+    ]
+  },
+  "exercise_05_run_library": {
+    "name": "run_library",
+    "cases": [
+      {
+        "args": [
+          {
+            "B": "Sea",
+            "A": "Sun",
+            "C": "Sea"
+          },
+          {
+            "A": "Jo"
+          },
+          [
+            [
+              "borrow",
+              "B",
+              "Bo"
+            ],
+            [
+              "return",
+              "A",
+              "Jo"
+            ]
+          ]
+        ],
+        "result": {
+          "loans": {
+            "B": "Bo"
+          },
+          "available": [
+            "C",
+            "A"
+          ]
+        }
+      },
+      {
+        "args": [
+          {
+            "B": "Sea",
+            "A": "Sun",
+            "C": "Sea"
+          },
+          {
+            "A": "Jo"
+          },
+          [
+            [
+              "return",
+              "A",
+              "Bo"
+            ]
+          ]
+        ],
+        "result": null,
+        "error": true
+      },
+      {
+        "args": [
+          {},
+          {},
+          []
+        ],
+        "result": {
+          "loans": {},
+          "available": []
+        }
+      }
+    ]
+  }
+}

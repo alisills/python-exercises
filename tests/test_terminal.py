@@ -11,7 +11,7 @@ import grader
 
 class TerminalTests(unittest.TestCase):
     def test_numbered_prompts_across_tracks(self):
-        for folder in grader.FOUNDATIONS + grader.INTERMEDIATE + grader.COURSES:
+        for folder in grader.all_levels():
             for path in folder.glob("exercise_*.py"):
                 with self.subTest(path=path.name):
                     text = path.read_text(encoding="utf-8-sig")

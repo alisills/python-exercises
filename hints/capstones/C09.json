@@ -1,0 +1,27 @@
+{
+  "exercise_01_valid_transfer": [
+    "Eligibility depends on both the request and current balances.",
+    "Distinguish unknown accounts from accounts with zero points.",
+    "Test an exact balance, an extra point and a Boolean amount. Check both account names before reading balances."
+  ],
+  "exercise_02_transfer": [
+    "A transfer conserves total points.",
+    "Verify eligibility before changing either account.",
+    "Trace what leaves one account and enters the other. Compare total points before and after."
+  ],
+  "exercise_03_unique_requests": [
+    "A request ID identifies a submission across retries.",
+    "Track IDs separately from complete requests.",
+    "Read only far enough to produce the next unseen ID. Try a duplicate whose other fields have changed."
+  ],
+  "exercise_04_process": [
+    "A rejected request can still be a duplicate later.",
+    "Decide when an ID becomes seen relative to validation.",
+    "Trace a failed request followed by a corrected copy with the same ID. Keep the balance from the last successful transfer."
+  ],
+  "exercise_05_settle": [
+    "A receipt and saved state have different contents.",
+    "Decide which report field can seed the next batch.",
+    "Include a transfer funded by a previous one and an invalid retry. Compare saved points with the balances in the receipt."
+  ]
+}

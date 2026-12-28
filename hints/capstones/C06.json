@@ -1,0 +1,27 @@
+{
+  "exercise_01_book": [
+    "A physical copy has its own identity even when titles repeat.",
+    "Look at which methods a dataclass supplies.",
+    "Construct two objects with identical fields, then change just the ID in the second construction."
+  ],
+  "exercise_02_borrow": [
+    "A catalog entry and a loan describe different facts.",
+    "Check both ownership of the copy and its availability.",
+    "Try borrowing one copy twice and borrowing a different copy with the same title."
+  ],
+  "exercise_03_give_back": [
+    "A return must match an existing loan.",
+    "Check who holds the ID before changing the mapping.",
+    "Try a stranger returning a book. Confirm the original mapping survives both success and failure."
+  ],
+  "exercise_04_available": [
+    "Titles can tie across distinct copies.",
+    "Filter by loan keys and order by two fields.",
+    "Compare two copies of one title. Remove one from consideration while it is borrowed."
+  ],
+  "exercise_05_run_library": [
+    "A valid operation depends on the preceding operations.",
+    "Carry forward the updated loan mapping between actions.",
+    "Trace a return followed by a new borrower for that ID. Derive shelf order from the final state."
+  ]
+}

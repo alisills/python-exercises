@@ -1,0 +1,92 @@
+{
+  "valid_phone": {
+    "args": [
+      "012"
+    ],
+    "result": true
+  },
+  "update": {
+    "args": [
+      {
+        "Ada": "012",
+        "Bo": "99"
+      },
+      [
+        [
+          "Ada",
+          "42"
+        ],
+        [
+          "Bo",
+          null
+        ],
+        [
+          "Jo",
+          "1"
+        ],
+        [
+          "X",
+          null
+        ]
+      ]
+    ],
+    "result": {
+      "Ada": "42",
+      "Jo": "1"
+    }
+  },
+  "search": {
+    "args": [
+      {
+        "Ada": "012",
+        "Bo": "99"
+      },
+      "D"
+    ],
+    "result": [
+      "Ada"
+    ]
+  },
+  "save_book": {
+    "write": {
+      "Ada": "012",
+      "Bo": "99"
+    },
+    "args": [
+      {
+        "Ada": "012",
+        "Bo": "99"
+      }
+    ]
+  },
+  "manage": {
+    "read": {
+      "Ada": "012",
+      "Bo": "99"
+    },
+    "write": {
+      "Ada": "034",
+      "Kim": "5"
+    },
+    "args": [
+      [
+        [
+          "Ada",
+          "034"
+        ],
+        [
+          "Bo",
+          null
+        ],
+        [
+          "Kim",
+          "5"
+        ]
+      ],
+      "ad"
+    ],
+    "result": [
+      "Ada"
+    ]
+  }
+}

@@ -10,6 +10,10 @@ Found an unclear prompt, a broken link or a grading mismatch? Open an issue with
 4. Run both commands below from the repository root after reviewing the code you will execute.
 5. Open a pull request describing the learner-facing change and the checks you ran. Include only material you have permission to share. Leave out IDE settings, real logs and credentials.
 
+## Capstones
+
+Keep the 15 [capstones](capstones/README.md) separate from the 444 exercises. Each has five milestones and 15 hints. Specify public interfaces, sample data and acceptance criteria while leaving the internal design to learners. Use temporary paths for grading. C01 uses [expense checks](tests/capstone_expenses.py). C02–C15 use [case files](tests/capstone_cases/) and a [shared runner](tests/capstone_checks.py). Keep the first case aligned with sample.json. Update discovery, counts, checker dispatch, hints and CLI tests together.
+
 ## Writing optional hints
 
 Read the starter and its grading checks together. Edit the UTF-8 file at `hints/<track>/<level>.json`, such as [Review 01](hints/review/01.json). Use the complete starter filename without `.py` as the key. Keep three distinct, nonempty strings in order.

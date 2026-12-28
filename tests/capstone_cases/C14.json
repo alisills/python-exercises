@@ -1,0 +1,324 @@
+{
+  "exercise_01_chronological": {
+    "name": "chronological",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              2,
+              "A",
+              "denied"
+            ],
+            [
+              0,
+              "A",
+              "denied"
+            ],
+            [
+              1,
+              "B",
+              "denied"
+            ]
+          ]
+        ],
+        "result": [
+          [
+            0,
+            "A",
+            "denied"
+          ],
+          [
+            1,
+            "B",
+            "denied"
+          ],
+          [
+            2,
+            "A",
+            "denied"
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              "B",
+              "denied"
+            ],
+            [
+              1,
+              "A",
+              "accepted"
+            ]
+          ]
+        ],
+        "result": [
+          [
+            1,
+            "B",
+            "denied"
+          ],
+          [
+            1,
+            "A",
+            "accepted"
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise_02_group_events": {
+    "name": "group_events",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              0,
+              "A",
+              "denied"
+            ],
+            [
+              1,
+              "B",
+              "denied"
+            ],
+            [
+              2,
+              "A",
+              "denied"
+            ]
+          ]
+        ],
+        "result": {
+          "A": [
+            [
+              0,
+              "A",
+              "denied"
+            ],
+            [
+              2,
+              "A",
+              "denied"
+            ]
+          ],
+          "B": [
+            [
+              1,
+              "B",
+              "denied"
+            ]
+          ]
+        }
+      },
+      {
+        "args": [
+          []
+        ],
+        "result": {}
+      }
+    ]
+  },
+  "exercise_03_link": {
+    "name": "link",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              0,
+              "A",
+              "denied"
+            ],
+            [
+              1,
+              "B",
+              "denied"
+            ],
+            [
+              2,
+              "A",
+              "denied"
+            ],
+            [
+              3,
+              "A",
+              "accepted"
+            ],
+            [
+              5,
+              "B",
+              "accepted"
+            ],
+            [
+              7,
+              "A",
+              "accepted"
+            ]
+          ]
+        ],
+        "result": [
+          [
+            "A",
+            2,
+            3
+          ],
+          [
+            "B",
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              3,
+              "A",
+              "accepted"
+            ]
+          ]
+        ],
+        "result": []
+      }
+    ]
+  },
+  "exercise_04_recent": {
+    "name": "recent",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              "A",
+              2,
+              3
+            ],
+            [
+              "B",
+              1,
+              5
+            ]
+          ],
+          1
+        ],
+        "result": [
+          [
+            "A",
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              "a",
+              3,
+              3
+            ]
+          ],
+          0
+        ],
+        "result": [
+          [
+            "a",
+            3,
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise_05_correlate": {
+    "name": "correlate",
+    "cases": [
+      {
+        "args": [
+          [
+            [
+              7,
+              "A",
+              "accepted"
+            ],
+            [
+              5,
+              "B",
+              "accepted"
+            ],
+            [
+              3,
+              "A",
+              "accepted"
+            ],
+            [
+              2,
+              "A",
+              "denied"
+            ],
+            [
+              1,
+              "B",
+              "denied"
+            ],
+            [
+              0,
+              "A",
+              "denied"
+            ]
+          ],
+          1
+        ],
+        "result": [
+          [
+            "A",
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              "X",
+              "accepted"
+            ],
+            [
+              1,
+              "X",
+              "denied"
+            ],
+            [
+              1,
+              "X",
+              "accepted"
+            ]
+          ],
+          0
+        ],
+        "result": [
+          [
+            "X",
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          [],
+          5
+        ],
+        "result": []
+      }
+    ]
+  }
+}

@@ -6,6 +6,8 @@ Learn Python with **444 self-grading exercises** using Python 3.12 or newer and 
 - **After Foundations** · Follow the [Intermediate Python guide](intermediate/README.md) for 122 exercises in modules, classes, types, functions, generators, testing and regular expressions. Start with `python grader.py I01 01`.
 - **Returning learners** · The [original 142 exercises](#course-order) retain their numeric commands. Use `python grader.py --core` to resume that dashboard.
 
+- **Ready to build an application?** Choose from [15 capstone projects](capstones/README.md) with 75 milestones and 225 optional hints, graded separately from the 444 exercises. Start with the [Personal Expense Tracker](capstones/C01_personal_expense_tracker/README.md) after F10.
+
 The course sequence was inspired by Amigoscode. You can start with no previous programming experience.
 
 The interview sequence runs from [Data structures](review/04_data_structures/README.md) through [Algorithms](interview_prep/05_algorithms/README.md) to [LeetCode prep](interview_prep/06_leetcode_prep/README.md). The local exercises work offline. Follow the external links when you want to try the related challenges.
@@ -90,7 +92,9 @@ Passing an exercise earns a completion message. Passing every exercise in a leve
 | `python grader.py 01 03` | Detailed results for exercise 03 and the progress bar for all 20 beginner exercises |
 | `python grader.py 05` | Algorithms practice and progress |
 | `python grader.py 06 01` | Grade Repeat visitors and see the recommended LeetCode challenge when it passes |
-| `python grader.py --all` | A plain summary for every level including interview prep |
+| `python grader.py C01` | Show the [capstone](capstones/README.md) dashboard and five milestone results |
+| `python grader.py C01 04 --hint 2` | Request direction for the spending summary without running the project |
+| `python grader.py --all` | A plain summary for every level including interview prep and capstones |
 
 Each position in the bar represents one exercise in order. `#` means passed, `!` means needs work and `.` means unstarted. The next command points to the first unfinished exercise. The grader rechecks the whole level for progress and shows the most recently saved attempt. Supply an exercise number to see a different attempt.
 

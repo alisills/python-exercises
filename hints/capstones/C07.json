@@ -1,0 +1,27 @@
+{
+  "exercise_01_add_task": [
+    "IDs can have gaps.",
+    "List length alone does not reveal the largest ID.",
+    "Compare an empty agenda with one containing IDs 2 and 5. Check the new title and initial status."
+  ],
+  "exercise_02_finish": [
+    "A copied list may still share its dictionaries.",
+    "Think about which record changes and who else can see it.",
+    "Inspect the original matching dictionary after finishing a task. Try the same ID again."
+  ],
+  "exercise_03_agenda": [
+    "An annotation describes the shape at a function boundary.",
+    "Separate the condition selecting records from the value displayed.",
+    "Read the flags in order. Check the output contains only text and that both annotations describe lists."
+  ],
+  "exercise_04_load_tasks": [
+    "A first meeting can start without a file.",
+    "Handle a missing path narrowly.",
+    "Compare loading an empty JSON list with loading an absent path. Both should leave storage unchanged."
+  ],
+  "exercise_05_meeting": [
+    "One meeting is a batch of decisions.",
+    "Keep the working list separate from the last saved version.",
+    "Add a task and finish an earlier one. Check the saved list includes completed tasks even though the agenda hides them."
+  ]
+}

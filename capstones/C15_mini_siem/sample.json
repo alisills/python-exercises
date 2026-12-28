@@ -1,0 +1,147 @@
+{
+  "normalize": {
+    "args": [
+      " Web, fail "
+    ],
+    "result": [
+      "web",
+      "fail"
+    ]
+  },
+  "ingest": {
+    "args": [
+      [
+        " Web, fail ",
+        "db,ok",
+        "bad",
+        "web,fail",
+        "DB,FAIL",
+        "web,ok"
+      ]
+    ],
+    "result": {
+      "events": [
+        [
+          "web",
+          "fail"
+        ],
+        [
+          "db",
+          "ok"
+        ],
+        [
+          "web",
+          "fail"
+        ],
+        [
+          "db",
+          "fail"
+        ],
+        [
+          "web",
+          "ok"
+        ]
+      ],
+      "rejected": 1
+    }
+  },
+  "aggregate": {
+    "args": [
+      [
+        [
+          "web",
+          "fail"
+        ],
+        [
+          "db",
+          "ok"
+        ],
+        [
+          "web",
+          "fail"
+        ],
+        [
+          "db",
+          "fail"
+        ],
+        [
+          "web",
+          "ok"
+        ]
+      ]
+    ],
+    "result": {
+      "web": {
+        "ok": 1,
+        "fail": 2
+      },
+      "db": {
+        "ok": 1,
+        "fail": 1
+      }
+    }
+  },
+  "alerts": {
+    "args": [
+      {
+        "web": {
+          "ok": 1,
+          "fail": 2
+        },
+        "db": {
+          "ok": 1,
+          "fail": 1
+        }
+      },
+      2
+    ],
+    "result": [
+      "web"
+    ]
+  },
+  "publish": {
+    "write": {
+      "sources": {
+        "web": {
+          "ok": 1,
+          "fail": 2
+        },
+        "db": {
+          "ok": 1,
+          "fail": 1
+        }
+      },
+      "alerts": [
+        "web"
+      ],
+      "rejected": 1
+    },
+    "args": [
+      [
+        " Web, fail ",
+        "db,ok",
+        "bad",
+        "web,fail",
+        "DB,FAIL",
+        "web,ok"
+      ],
+      2
+    ],
+    "result": {
+      "sources": {
+        "web": {
+          "ok": 1,
+          "fail": 2
+        },
+        "db": {
+          "ok": 1,
+          "fail": 1
+        }
+      },
+      "alerts": [
+        "web"
+      ],
+      "rejected": 1
+    }
+  }
+}

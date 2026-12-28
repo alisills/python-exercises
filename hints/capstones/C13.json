@@ -1,0 +1,27 @@
+{
+  "exercise_01_digest": [
+    "A file fingerprint depends on exact bytes.",
+    "Choose a reading mode that avoids text decoding and newline conversion.",
+    "Compare an empty file with a three-byte file. Check the digest representation contains 64 hexadecimal characters."
+  ],
+  "exercise_02_snapshot": [
+    "The snapshot associates names with content fingerprints.",
+    "Separate directory entries from files before reading.",
+    "Try two files and a nested folder. Use names relative to the supplied folder and leave contents untouched."
+  ],
+  "exercise_03_compare": [
+    "Presence and content are separate comparisons.",
+    "Consider which filenames occur in only one snapshot.",
+    "Handle additions and removals before looking at shared names. Test identical snapshots."
+  ],
+  "exercise_04_change_count": [
+    "The report contains three disjoint groups.",
+    "Count entries rather than group labels.",
+    "Compare one large group with three empty groups and check the sum."
+  ],
+  "exercise_05_monitor": [
+    "An inventory is a snapshot at one moment.",
+    "Use the supplied baseline as the earlier state.",
+    "Trace a removed file, an empty new file and a changed file together. Check count against the combined lists."
+  ]
+}

@@ -2,6 +2,8 @@
 import ast
 import algorithms
 import beginners
+import capstone_checks
+import capstone_expenses
 import foundation
 import interview
 from collections import deque
@@ -482,7 +484,11 @@ def main(path):
         return 1
     output.display()
     previous = output
-    if path.parent.name.startswith("I"):
+    if path.parent.name.startswith("C01_"):
+        tests = capstone_expenses.checks(module, int(key[2:]), base)
+    elif path.parent.name.startswith("C"):
+        tests = capstone_checks.checks(module, path, base)
+    elif path.parent.name.startswith("I"):
         import phase_two
         module.__grader_import_output__ = output.getvalue()
         tests = phase_two.checks(module, int(path.parent.name[1:3]), int(key[2:]))
