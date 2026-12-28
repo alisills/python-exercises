@@ -1,0 +1,57 @@
+{
+  "exercise_01_select_formatter": [
+    "Functions can be values you hand to another caller.",
+    "At selection time you know the operation but have no text yet.",
+    "Choose the string method associated with the name. Check that the returned object can later accept mixed-case text."
+  ],
+  "exercise_02_message_predicates": [
+    "A predicate answers a yes-or-no question.",
+    "Blankness and phrase matching need different ways of preparing text.",
+    "Test whitespace alone for blankness. For login failures check the whole phrase inside mixed-case text."
+  ],
+  "exercise_03_normalize_usernames": [
+    "Normalization gives different spellings a common form.",
+    "Which string operation changes case while preserving digits?",
+    "Compare a mixed-case username with its uppercase version. Check that punctuation stays in the same positions."
+  ],
+  "exercise_04_sort_filenames": [
+    "Python's stable sorting preserves ties.",
+    "Use the length of each name as its only sorting key.",
+    "Try two equal-length names in reverse alphabetical order. They should keep that relative order in the result."
+  ],
+  "exercise_05_progress_callbacks": [
+    "A callback lets the caller decide how to display progress.",
+    "The first completed item represents one unit of progress.",
+    "Trace three identical items. Notify with a different count each time and expect silence on empty input."
+  ],
+  "exercise_06_minimum_length_closure": [
+    "A closure remembers a value from the call that created it.",
+    "The threshold is known before any text arrives.",
+    "Create two predicates with different thresholds. Try the same word on both and check equality at the shorter threshold."
+  ],
+  "exercise_07_compose_text_cleanup": [
+    "Two string transformations can be applied in sequence.",
+    "Keep whitespace inside the text while cleaning both edges.",
+    "Inspect the trimmed value before changing case. Running the cleanup twice should leave the same result."
+  ],
+  "exercise_08_combine_login_rules": [
+    "Both source membership and message content matter.",
+    "Try a genuine failure from an unknown source.",
+    "Check the source against known and the normalized message against the full phrase. Verify that either failed check rules out a match."
+  ],
+  "exercise_09_dispatch_calculations": [
+    "Dispatch chooses an operation by its name.",
+    "Decide what to do when neither supported name matches.",
+    "Trace subtraction with a smaller first operand. Check that an unknown name raises ValueError instead of falling through to subtraction."
+  ],
+  "exercise_10_process_matching_events": [
+    "The caller supplies both the decision and the action.",
+    "Apply rule to the original message before deciding whether to report it.",
+    "Trace a mix of matches and misses. Report each accepted message once in order and try swapping the rule."
+  ],
+  "exercise_11_notification_pipeline": [
+    "Selection, transformation and delivery have separate roles.",
+    "Decide which messages should reach transform at all.",
+    "Trace a rejected message between two matches. Check the sender receives transformed values and compare the return count with the number of calls."
+  ]
+}

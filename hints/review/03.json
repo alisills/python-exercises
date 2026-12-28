@@ -1,0 +1,57 @@
+{
+  "exercise_01_book_instances": [
+    "Each instance has its own attributes.",
+    "Constructor arguments are local until you attach them to the object.",
+    "Follow the title and author into the new Book. Create a second book and check that the first still has its original details."
+  ],
+  "exercise_02_log_event_dataclass": [
+    "A dataclass uses annotated fields to generate initialization and equality.",
+    "Keep the field order consistent with positional construction.",
+    "Declare timestamp before the two text fields. Compare events with identical fields and then change just the message."
+  ],
+  "exercise_03_immutable_coordinates": [
+    "An immutable point can describe movement by producing a new point.",
+    "Consider what a frozen dataclass prevents.",
+    "Apply each offset to the matching axis. Check both the returned coordinates and the original point after moving."
+  ],
+  "exercise_04_retry_policy": [
+    "A constructor can reject invalid state immediately.",
+    "Distinguish a positive limit from zero before saving it.",
+    "Give InvalidLimit the required parent. Trace construction with zero and one, checking which object can be created."
+  ],
+  "exercise_05_alert_levels": [
+    "An enum member has both a name and a value.",
+    "Compare the capitalization of the member names and their display strings.",
+    "Define only the requested members. Inspect each member's name and value separately."
+  ],
+  "exercise_06_shopping_baskets": [
+    "A mutable list can accidentally be shared by several instances.",
+    "When should a fresh items list be created?",
+    "Construct two baskets before adding anything. Add to the first and check the second still has no items."
+  ],
+  "exercise_07_order_totals": [
+    "Each object can answer a smaller part of the pricing question.",
+    "Which object already knows both unit price and quantity?",
+    "Check a single item's subtotal. Let the order combine those subtotals and consider the total for an empty order."
+  ],
+  "exercise_08_event_formatters": [
+    "Different formatters can offer the same method.",
+    "One format needs a separator while the other needs a JSON encoder.",
+    "Pass the same event to both. Inspect spacing in the plain string and decode the JSON to verify its fields."
+  ],
+  "exercise_09_login_counting_service": [
+    "A reader can be passed around as a callable.",
+    "Store the reader so count can request messages when needed.",
+    "Call the reader without arguments. Count matching messages and let any file error reach the caller."
+  ],
+  "exercise_10_alert_threshold": [
+    "A threshold includes the exact limit.",
+    "Compare the same count against two different Rule instances.",
+    "Keep the limit on each object. Check the Boolean just below the limit and at the limit itself."
+  ],
+  "exercise_11_login_monitor": [
+    "Each source has a separate running count.",
+    "Choose a mapping owned by the monitor and decide what an unseen source means.",
+    "Filter messages before changing any count. Trace failures from A, B, A at limit two and check which source crosses the threshold."
+  ]
+}

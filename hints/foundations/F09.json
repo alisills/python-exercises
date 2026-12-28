@@ -1,0 +1,102 @@
+{
+  "exercise_01_fix_name": [
+    "A NameError can come from inconsistent spelling. Reproduce a typo in a scratch run and locate the highlighted name.",
+    "Compare the reference in the body with the parameter spelling.",
+    "Read the final traceback line first. Match the name character by character. Retest the increment with zero."
+  ],
+  "exercise_02_numeric_sum": [
+    "Adding text can silently join digits. Check the types before assuming arithmetic occurred.",
+    "Conversion must happen before addition.",
+    "Inspect both arguments separately. Convert each signed value. Test a pair whose sum crosses zero."
+  ],
+  "exercise_03_last_valid": [
+    "A list of length n has no item at position n. IndexError means a requested position does not exist.",
+    "Negative indexing can avoid calculating the final position.",
+    "Mark the valid indices on a one-item list. Find the last entry using a position relative to the right edge."
+  ],
+  "exercise_04_include_end": [
+    "Off-by-one bugs often produce a plausible output without raising an exception.",
+    "A range excludes its stopping position.",
+    "List the expected positions for a tiny input. Move the stop beyond the final desired item. Check that zero gives one entry."
+  ],
+  "exercise_05_nonempty": [
+    "A branch without an explicit return can accidentally produce None.",
+    "Removing outer whitespace makes a blank string empty.",
+    "Clean the value first. Check that the blank case returns an actual Boolean. Repeat with one visible character."
+  ],
+  "exercise_06_safe_ratio": [
+    "A ZeroDivisionError occurs when the denominator is zero. Limit the protected operation to the division.",
+    "A zero numerator is valid when the divisor is nonzero.",
+    "Try only the quotient calculation. Handle the specific division failure. Contrast zero divided by two with two divided by zero."
+  ],
+  "exercise_07_parse_count": [
+    "ValueError can signal a string that is unsuitable for integer conversion.",
+    "Try the conversion itself instead of checking digits first.",
+    "Return a valid conversion immediately. Handle malformed text separately. Check a signed value and a blank line."
+  ],
+  "exercise_08_read_position": [
+    "An IndexError handler can provide a fallback for a missing position.",
+    "Let the list decide which negative positions are valid.",
+    "Attempt the requested index. Handle only the missing-position exception. Test the last element and one past the end."
+  ],
+  "exercise_09_get_field": [
+    "A missing key raises KeyError. A stored empty string is still a real value.",
+    "A truthiness check would discard some valid fields.",
+    "Request the key directly. Reserve the fallback for lookup failure. Compare an empty field with an absent field."
+  ],
+  "exercise_10_positive_limit": [
+    "Raising an exception prevents invalid data from reaching later operations.",
+    "The smallest acceptable whole number is one.",
+    "Check the rejected region first. Signal a value error there. Test the boundary on both sides."
+  ],
+  "exercise_11_require_text": [
+    "An incorrect type is different from an invalid value of the correct type.",
+    "Do the type check before using string methods.",
+    "Try an empty string, an integer and None. The string should pass through exactly as supplied."
+  ],
+  "exercise_12_validate_name": [
+    "A validator can distinguish malformed input from missing data.",
+    "Validation order determines the error a caller sees.",
+    "Check type before trimming. Then test the cleaned text for content. Compare None with three spaces."
+  ],
+  "exercise_13_parse_port": [
+    "Validate a whole number only after conversion succeeds.",
+    "There are two reasons a port can fail validation.",
+    "Convert the whole input first. Check the numeric limits separately. Test both endpoints and their nearest outside neighbors."
+  ],
+  "exercise_14_field_status": [
+    "Distinct handlers can preserve the reason a field could not be processed.",
+    "Lookup and conversion can fail for different reasons.",
+    "Try the field lookup before interpreting its contents. Keep missing and malformed outcomes separate. Test a valid zero."
+  ],
+  "exercise_15_convert_or_default": [
+    "The else block of a try statement runs only when the protected operation succeeds.",
+    "Only successful conversions should participate in arithmetic.",
+    "Keep conversion in the protected block. Use the success branch for scaling. Try a nonnumeric fallback to expose accidental scaling."
+  ],
+  "exercise_16_strict_amount": [
+    "Exception chaining retains the cause behind a higher-level error. Use raise from when translating exceptions.",
+    "Bind the caught exception so the new error can refer to it.",
+    "Try the integer conversion. Translate just its failure. Inspect the new exception's __cause__ after malformed text."
+  ],
+  "exercise_17_parse_rows": [
+    "A failure in one record need not discard valid records in the same batch.",
+    "The exception boundary belongs inside the loop.",
+    "Visit each row separately. Keep successful conversions. Test bad text between two valid values and check the later one survives."
+  ],
+  "exercise_18_first_invalid": [
+    "The position of a malformed record helps a caller diagnose the source.",
+    "Number rows as a reader would, starting at one.",
+    "Attempt each conversion in order. Stop on the first failure. Wait until the loop ends before declaring all rows valid."
+  ],
+  "exercise_19_range_policy": [
+    "A reversed interval is a configuration error. An out-of-range value is a normal comparison result.",
+    "Check whether the bounds make sense before testing the value.",
+    "Reject reversed limits. For ordered limits compare inclusively. Try equal bounds and a value just outside them."
+  ],
+  "exercise_20_project_import_audit": [
+    "Preserve useful data and record rejected entries without hiding unrelated exceptions.",
+    "Two lists describe accepted data and rejected positions.",
+    "Number rows from one. Separate conversion failures from valid negative integers. Record each rejection once and preserve valid zeros."
+  ]
+}

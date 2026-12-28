@@ -1,0 +1,72 @@
+{
+  "exercise_01_detect_failed_logins": [
+    "A phrase can occur inside a longer message.",
+    "Normalize the case of the whole message before testing membership.",
+    "Try a mixed-case phrase between other words. A lone failed should miss because the second word is required."
+  ],
+  "exercise_02_create_log_record": [
+    "Dictionary keys describe the roles of the values.",
+    "Keep the field names fixed as the arguments change.",
+    "Map each argument to its matching label. An empty message still needs its key."
+  ],
+  "exercise_03_validate_a_score": [
+    "A valid percentage includes both endpoints.",
+    "Think about the two ways a score can fall outside the interval.",
+    "Trace zero and one below zero. Reject the invalid score with ValueError and preserve the valid number."
+  ],
+  "exercise_04_draw_star_triangle": [
+    "A triangle is an ordered collection of rows.",
+    "String repetition can turn a row number into its width.",
+    "Start with no rows. Work through widths from one through height and check that height zero leaves the list empty."
+  ],
+  "exercise_05_calculator_modules": [
+    "Importing a module runs its top-level statements.",
+    "Separate reusable arithmetic from interactive prompts.",
+    "Put the calculation in the sibling module. Expose the imported name in the starter and guard any conversation with the user."
+  ],
+  "exercise_06_greet_users": [
+    "Defaults let callers leave out details.",
+    "The space after a title should disappear with the title.",
+    "Build the addressed name for each case. Check punctuation comes directly after the name even when a caller overrides it."
+  ],
+  "exercise_07_parse_log_lines": [
+    "The final field can contain its own separators.",
+    "Look at the maximum split count accepted by str.split.",
+    "Stop splitting once timestamp and user are separate. Check for a missing message and preserve double spaces inside a valid one."
+  ],
+  "exercise_08_elapsed_seconds": [
+    "Subtracting two datetimes produces a duration.",
+    "A duration's seconds component can leave out whole days.",
+    "Parse both ISO strings before subtracting. Check the total number of seconds for a full day as well as a midnight crossing."
+  ],
+  "exercise_09_decimal_prices": [
+    "Decimal can preserve the precision of a price written as text.",
+    "Avoid an intermediate float and think about how to represent cents.",
+    "Start from the price string. Multiply by the count and check that a result ending in a single tenth still displays two decimal places."
+  ],
+  "exercise_10_validate_retry_limit": [
+    "Bad syntax and an invalid numeric range are separate failures.",
+    "Limit the conversion error handler to the conversion itself.",
+    "For blank text preserve the caught error using exception chaining. After conversion check the inclusive endpoints separately from malformed input."
+  ],
+  "exercise_11_read_log_file": [
+    "Line endings separate entries in a text file.",
+    "Look at Path.read_text and the string method splitlines.",
+    "Decode as UTF-8 and inspect a file ending in a newline. Let a missing path raise its original exception."
+  ],
+  "exercise_12_save_json_report": [
+    "JSON represents a mapping as an object.",
+    "A Python dictionary's display text is not a reliable JSON encoding.",
+    "Serialize the counts and replace the old file contents. Read the file back with a JSON parser to check the keys and numeric values."
+  ],
+  "exercise_13_count_failed_logins": [
+    "The unit being counted is a message.",
+    "Reuse the case-insensitive phrase test from the first exercise.",
+    "Start the count at zero. A message containing the phrase twice should still contribute just one."
+  ],
+  "exercise_14_log_file_summary": [
+    "A file summary contains two counts over the same lines.",
+    "Decide what every line contributes and what only a matching line contributes.",
+    "Read the file as UTF-8. Trace one success and one mixed-case failure, then check both report fields for an empty file."
+  ]
+}

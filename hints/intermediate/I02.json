@@ -1,0 +1,127 @@
+{
+  "exercise_01_create_a_class": [
+    "Each call to a class creates an instance with its own identity.",
+    "Giving an existing instance another name does not create a new device.",
+    "Define a constructible type. Create each device independently. Check identity as well as type."
+  ],
+  "exercise_02_constructor_arguments": [
+    "A constructor initializes the attributes callers expect to find.",
+    "Constructor parameters disappear after the call unless saved.",
+    "Attach both values to the receiving object. Create a second device and inspect the first again."
+  ],
+  "exercise_03_instance_methods": [
+    "A bound method receives its instance automatically.",
+    "A method reads current attributes through its receiver.",
+    "Retrieve both fields from the same device. Add the punctuation around the room. Check spacing with a multiword name."
+  ],
+  "exercise_04_changing_state": [
+    "A method can update the object on which it was called.",
+    "The old value disappears from the attribute when overwritten.",
+    "Remember the current room. Move the device. Compare the returned value with the stored value after two moves."
+  ],
+  "exercise_05_defaults": [
+    "Constructor defaults allow a caller to omit an ordinary starting value.",
+    "Starting value and increment size have independent defaults.",
+    "Initialize from the starting argument. Apply the chosen step to existing state. Verify successive calls accumulate."
+  ],
+  "exercise_06_independent_lists": [
+    "Mutable instance state belongs to the object that owns it.",
+    "A class-level list would be shared across playlists.",
+    "Allocate storage during construction. Add a title twice to one playlist. Check that another stays empty."
+  ],
+  "exercise_07_protect_a_collection": [
+    "A property can expose an immutable view while the object keeps mutable storage.",
+    "Keep writable storage separate from the public snapshot.",
+    "Update the internal collection through add. Produce an immutable snapshot on access. Compare snapshots taken before and after a new member."
+  ],
+  "exercise_08_class_attributes": [
+    "Shared configuration can live on the class while individual readings stay on instances.",
+    "A per-instance copy of the unit could become stale.",
+    "Keep the reading on each object. Resolve the shared unit when formatting. Change the class setting after creating a reading."
+  ],
+  "exercise_09_validate_construction": [
+    "Invalid arguments should fail before an object becomes usable.",
+    "Both endpoints are permitted limits.",
+    "Inspect the argument before storing it. Test the two ends and a neighbor outside each end."
+  ],
+  "exercise_10_computed_properties": [
+    "A computed attribute reflects the current inputs without storing a duplicate total.",
+    "A property can run a calculation on every read.",
+    "Use the current price and quantity. Change one after construction. Check that the displayed total changes without a separate refresh."
+  ],
+  "exercise_11_property_setters": [
+    "A setter can reject an update before changing existing state.",
+    "Use a separate backing attribute to avoid a setter calling itself.",
+    "Route initial and later values through one check. Reject before assignment. Read the gauge after a failed update."
+  ],
+  "exercise_12_alternate_constructors": [
+    "A class method receives the class that was called and can create an instance of it.",
+    "An alternate constructor should respect subclasses.",
+    "Separate the text fields. Convert the numeric field. Build through the receiving class and try a missing colon."
+  ],
+  "exercise_13_static_methods": [
+    "An operation that uses no instance data can live on a class as a static method.",
+    "A digit test alone may accept non-ASCII symbols.",
+    "Check total length and prefix. Inspect only the suffix for ASCII digits. Try a code with a full-width digit."
+  ],
+  "exercise_14_string_representation": [
+    "The str operation can provide a short human-readable description of an instance.",
+    "The string conversion hook must return text.",
+    "Build the number label and title separately. Insert exactly one gap. Test the object through ordinary string conversion."
+  ],
+  "exercise_15_value_equality": [
+    "Different instances can represent the same value.",
+    "Matching coordinates alone cannot distinguish points from tuples.",
+    "Consider the other object's type first. Compare both fields. Try identical coordinates on different instances and a tuple."
+  ],
+  "exercise_16_dataclass_fields": [
+    "A dataclass derives initialization and comparison from annotated fields.",
+    "Field declaration order determines constructor order.",
+    "Declare the required fields first. Give only priority a fallback. Compare events differing only in priority."
+  ],
+  "exercise_17_default_factories": [
+    "A field factory creates a fresh mutable default for each instance.",
+    "A factory should be called when a team needs its own default.",
+    "Supply a creator for the collection. Change one default team. Check a second default team and a team with explicit members."
+  ],
+  "exercise_18_immutable_updates": [
+    "A frozen dataclass rejects assignments after construction.",
+    "Moving an immutable point means constructing another point.",
+    "Read both original coordinates. Apply the corresponding offsets independently. Compare the two positions after a negative shift."
+  ],
+  "exercise_19_enumerated_states": [
+    "An enum gives a fixed set of choices distinct names and stored values.",
+    "Enum member names and member values are separate lookup mechanisms.",
+    "Normalize the incoming text to the stored value convention. Ask the enum for the matching member. Test an unknown state."
+  ],
+  "exercise_20_composition": [
+    "An object can use other objects through their public methods.",
+    "Each item knows its own cost.",
+    "Check a single line first. Ask each supplied object for its cost. Combine those values starting with the empty-cart total."
+  ],
+  "exercise_21_inheritance": [
+    "A subclass can specialize one behavior while sharing initialization.",
+    "The administrator can inherit how a name is stored.",
+    "Build the shared behavior on User. Override the differing operation only. Compare the same name under both roles."
+  ],
+  "exercise_22_abstract_interfaces": [
+    "An abstract class can require subclasses to supply an operation.",
+    "The abstract operation defines what concrete formatters must provide.",
+    "Mark the base operation as required. Supply that operation in the subclass. Check which type can be instantiated."
+  ],
+  "exercise_23_polymorphism": [
+    "An operation can depend on an object's method without knowing its class.",
+    "Different classes can share one calling convention.",
+    "Check prefix formatting alone. Visit the supplied objects in order and ask each to format the original message. Try a custom formatter."
+  ],
+  "exercise_24_inject_a_reader": [
+    "Passing a reader into a constructor lets the same logic work with different data sources.",
+    "Store the callable separately from the data it produces.",
+    "Defer reading until count is requested. Ignore whitespace-only lines. Call again with changed data and let read errors surface."
+  ],
+  "exercise_25_project_ticket_queue": [
+    "Combine instance state, validation and a report callers can inspect.",
+    "Waiting codes describe current state while served counts history.",
+    "Validate against active codes before insertion. Remove the oldest when present. Check that an empty removal leaves the report unchanged and a served code can rejoin."
+  ]
+}

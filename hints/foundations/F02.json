@@ -1,0 +1,77 @@
+{
+  "exercise_01_text_names": [
+    "A variable is a name for a value.",
+    "Quotes belong around the person's name only.",
+    "Store the name first. Refer to the variable in the display call. Check that the console shows a person rather than a variable name."
+  ],
+  "exercise_02_integers": [
+    "A seat count is a whole number.",
+    "Quotes would turn the count into text.",
+    "Store the count using digits alone. Display the stored value. Check whether adding a seat would work numerically."
+  ],
+  "exercise_03_decimals": [
+    "A decimal point distinguishes a floating-point literal.",
+    "The currency symbol is presentation, separate from the numeric price.",
+    "Enter the decimal value without quotes or currency symbols. Display it through the price variable."
+  ],
+  "exercise_04_boolean_flags": [
+    "Booleans represent two opposing states.",
+    "A quoted Boolean word is still text.",
+    "Set availability first. Think through what being available means for sold-out status. Check both values have Boolean type."
+  ],
+  "exercise_05_numeric_text": [
+    "Identifiers can contain digits without representing quantities.",
+    "Only a string preserves the width of a badge.",
+    "Treat the badge like a name and the number like a count. Compare how many digits each displays."
+  ],
+  "exercise_06_no_value": [
+    "Missing text and present but empty text are different values.",
+    "None represents absence. Empty quotes represent a string of length zero.",
+    "Decide which field has no value. Give the other a string with nothing between its delimiters. Check their types."
+  ],
+  "exercise_07_reassignment": [
+    "A name can refer to different values over time.",
+    "Printing captures the value at the moment the call runs.",
+    "Display the draft before changing status. Reuse the same name and check its later value."
+  ],
+  "exercise_08_copy_a_value": [
+    "Assigning a string to another name preserves the current value.",
+    "Changing direction later does not rewrite the earlier string.",
+    "Save the original direction before turning. Inspect both names after the change and check which still points east."
+  ],
+  "exercise_09_swap_names": [
+    "A temporary name protects a value from being overwritten.",
+    "Identify which side loses its original value first.",
+    "Save the left side. Move the other value into its place. Recover the displaced value from temporary storage."
+  ],
+  "exercise_10_inspect_types": [
+    "A value, its type and the type's name are different things.",
+    "Type objects expose a short name through __name__.",
+    "Inspect the quantity first. Find the short text label on the resulting type. Check for unwanted class markup."
+  ],
+  "exercise_11_input_text": [
+    "Console input arrives as text even when it looks numeric.",
+    "Converting or trimming the code can lose information.",
+    "Read the line once. Keep its original value. Test a code beginning with a space and two zeros."
+  ],
+  "exercise_12_input_integer": [
+    "Signed digits arrive from the console as a string.",
+    "The int conversion understands a leading minus sign.",
+    "Read the complete line before converting it. Try a negative count and verify its type."
+  ],
+  "exercise_13_input_decimal": [
+    "Weights can include a fractional part.",
+    "Choose a conversion that accepts a decimal point.",
+    "Read the weight as text. Convert once and check that a fractional weight retains its digits."
+  ],
+  "exercise_14_build_a_label": [
+    "A room number is numeric, while a room label is text.",
+    "Format the number only when assembling the label.",
+    "Convert the input first. Combine the word and the converted value with one gap. Try a room entered with leading zeros."
+  ],
+  "exercise_15_visitor_record": [
+    "Different fields from the same console can have different types.",
+    "Only the visitor's age needs arithmetic.",
+    "Match each input line to its field in order. Convert the age alone. Test a badge starting with zero."
+  ]
+}

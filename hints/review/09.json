@@ -1,0 +1,57 @@
+{
+  "exercise_01_square_numbers": [
+    "A comprehension produces one result per input value.",
+    "Check both endpoints of the range before squaring anything.",
+    "Start with the positive numbers through n. Inspect the last square and check that zero gives no elements."
+  ],
+  "exercise_02_filter_blank_messages": [
+    "A filter can test a changed copy while keeping the original.",
+    "Use trimming only to decide whether text is blank.",
+    "Trace a padded word and a spaces-only line. Keep the word with its original padding."
+  ],
+  "exercise_03_extract_usernames": [
+    "Missing fields and repeated names need different treatment.",
+    "Test key presence before transforming the username.",
+    "Skip a record without the key. Keep both occurrences when two names become identical after lowercasing."
+  ],
+  "exercise_04_flatten_daily_logs": [
+    "Flattening here removes one layer of lists.",
+    "Which loop visits days and which visits individual messages?",
+    "Walk through a day with two messages, an empty day and another message. Append individual messages in that order."
+  ],
+  "exercise_05_consume_iterator": [
+    "An iterator remembers its current position.",
+    "Look at what the built-in iter produces from a sequence.",
+    "Consume one element with next. Collect the remainder twice and check that the second collection is empty."
+  ],
+  "exercise_06_generate_event_numbers": [
+    "A generator can pause after producing one value.",
+    "Use yield to suspend the function between successive numbers.",
+    "Trace the first request and the request after n. For zero the first request should already reach exhaustion."
+  ],
+  "exercise_07_find_first_failure": [
+    "A single-pass input may be expensive to read further.",
+    "Separate the text used for comparison from the line returned.",
+    "Stop immediately on a mixed-case match and preserve its spelling. Only conclude there is no match after exhaustion."
+  ],
+  "exercise_08_response_time_statistics": [
+    "The arithmetic mean may fall between two integers.",
+    "Handle a missing sample before attempting any calculations.",
+    "Check the minimum and maximum positions in the tuple. Try two neighboring values to detect rounding in the mean."
+  ],
+  "exercise_09_count_recent_failures": [
+    "A sliding time window has two inclusive boundaries.",
+    "A recent timestamp can still be invalid if it lies in the future.",
+    "Compare events at ages 60, 61 and minus one. Count only in-window failures and create keys only for sources that qualify."
+  ],
+  "exercise_10_stream_failed_sources": [
+    "A lazy filter can skip many lines to produce one item.",
+    "Separate the leading source from the remaining message.",
+    "Read until a matching message appears and yield its source immediately. Repeated sources can qualify again."
+  ],
+  "exercise_11_stream_batches": [
+    "Batching needs only enough storage for the current group.",
+    "Pause as soon as the group fills, before fetching another item.",
+    "Start a fresh list after each yield. At exhaustion check whether anything remains before emitting a final group."
+  ]
+}

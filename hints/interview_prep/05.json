@@ -1,0 +1,97 @@
+{
+  "exercise_01_first_scan": [
+    "An index measures position while an inspection counts work.",
+    "Include the successful comparison in your count.",
+    "Trace a match at position zero and a miss on an empty list. The second occurrence of a target should never be inspected."
+  ],
+  "exercise_02_tally": [
+    "A frequency table keeps one running count per distinct label.",
+    "Choose a default count for the first encounter.",
+    "Trace a lowercase label, its uppercase version and the original again. Check that only one counter increases twice."
+  ],
+  "exercise_03_compact": [
+    "The front of the original list can serve as output space.",
+    "Track where to write next separately from where you read.",
+    "Skip only None. Follow a zero after a gap and check that the next free position also tells you the retained count."
+  ],
+  "exercise_04_prefix_totals": [
+    "A prefix total describes everything before a boundary.",
+    "There is a boundary before the first change.",
+    "Record the initial balance. For each new change use the most recent balance and check that the output has one extra entry."
+  ],
+  "exercise_05_pair_totals": [
+    "A pair window advances by just one position.",
+    "Which indices can be the left member of a complete pair?",
+    "Trace three values and use the middle one twice. Check that a lone value never starts a pair."
+  ],
+  "exercise_06_stack_depth": [
+    "Peak depth can differ from the final depth.",
+    "Remember a high-water mark as the stack changes.",
+    "Check for an empty stack before removal. Trace a rise followed by a fall and verify that the earlier peak survives."
+  ],
+  "exercise_07_locate": [
+    "Sorted order lets one comparison eliminate many candidates.",
+    "Keep bounds around the positions still possible.",
+    "Try a target between two neighbors. After each midpoint miss exclude that position and check when the interval becomes empty."
+  ],
+  "exercise_08_book_rooms": [
+    "An early finish leaves the most room for future bookings.",
+    "Consider a copy ordered by finish time instead of arrival time.",
+    "Compare each start with the last accepted finish. Allow equality and check that skipping a long booking leaves the cutoff unchanged."
+  ],
+  "exercise_09_walk_links": [
+    "A link gives the next position to visit.",
+    "Index zero is a real position even though it is falsy.",
+    "Record the current index before following its link. Stop specifically at None and leave unrelated slots alone."
+  ],
+  "exercise_10_dispatch_order": [
+    "A min-heap exposes the smallest pending entry.",
+    "Python compares pairs by the first field and then the second.",
+    "Build a separate heapq heap of complete job pairs. Inspect removal order for tied priorities and keep each dispatched name, including duplicates."
+  ],
+  "exercise_11_leaf_values": [
+    "A leaf has no children on either side.",
+    "Distinguish a missing subtree from a node containing a single value.",
+    "Try a root with only a right child. Visit left before right and collect only nodes whose two child slots are empty."
+  ],
+  "exercise_12_distances": [
+    "In an unweighted graph, breadth-first layers correspond to edge counts.",
+    "A queue keeps nearer discoveries ahead of farther ones.",
+    "Mark the start at distance zero. Assign distances on first discovery and trace an edge that leads back to an already seen vertex."
+  ],
+  "exercise_13_ready_tasks": [
+    "Only incoming dependencies prevent a task from starting.",
+    "Include tasks that appear in no pair at all.",
+    "Give every task a starting count. Trace which endpoint gains a prerequisite and inspect zero counts in task order."
+  ],
+  "exercise_14_prefix_nodes": [
+    "A trie shares the path for a common beginning.",
+    "Count new character nodes as they appear.",
+    "Start each word at the root. Trace two words sharing their first letters and check that a repeat creates no additional nodes."
+  ],
+  "exercise_15_routes": [
+    "An invalid prefix cannot become valid by adding more letters.",
+    "Use the previous letter to decide which extensions remain possible.",
+    "Explore L before R. Record a path only at the required length and consider whether the starting empty path already qualifies."
+  ],
+  "exercise_16_journeys": [
+    "A journey can be grouped by its final move.",
+    "Earlier destinations hold the counts needed for a later one.",
+    "Draw the possible last jumps into position three. Combine counts only from valid predecessors and remember the empty journey at zero."
+  ],
+  "exercise_17_binary_digits": [
+    "The lowest binary digit records parity.",
+    "Removing the lowest bit reveals the next digit to inspect.",
+    "Trace an even number down to zero. Keep digits in discovery order and check the special case of starting at zero."
+  ],
+  "exercise_18_shared_unit": [
+    "A shared divisor also divides the remainder.",
+    "Euclid's algorithm replaces a division problem with a smaller one.",
+    "Trace the divisor and remainder after each division. When the remainder vanishes, identify the last nonzero divisor."
+  ],
+  "exercise_19_relax": [
+    "One pass allows at most one additional edge per route.",
+    "Keep the old costs separate from the best new offers.",
+    "Read each departure cost from the original list. Skip unreachable departures and compare competing arrivals against the best updated destination."
+  ]
+}

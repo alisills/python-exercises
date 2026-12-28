@@ -1,0 +1,77 @@
+{
+  "exercise_01_first_item": [
+    "An iterator remembers its next unread value.",
+    "A default on next handles exhaustion.",
+    "Obtain an iterator. Request one element. Verify that a second element remains available and a first value of zero survives."
+  ],
+  "exercise_02_read_a_prefix": [
+    "A prefix request puts a limit on consumption.",
+    "Look at itertools.islice for bounded reading.",
+    "Limit the stream before collecting. Check a short source. Ask for zero and confirm the source is untouched."
+  ],
+  "exercise_03_countdown": [
+    "A generator pauses between descending values.",
+    "Yield the current number while it is positive.",
+    "Start at the supplied number. Move one step toward zero after each yield. Check a negative start."
+  ],
+  "exercise_04_square_stream": [
+    "Streaming transformations produce one value per request.",
+    "Square the current item inside the iteration.",
+    "Visit numbers once. Yield each transformed value immediately. Check that opposite signs produce two results of equal magnitude."
+  ],
+  "exercise_05_clean_lines": [
+    "Cleaning can turn a visible line into empty text.",
+    "Test the stripped result before yielding.",
+    "Clean each incoming line once. Skip newly blank lines. Check that internal spaces remain."
+  ],
+  "exercise_06_number_rows": [
+    "A stream can be numbered without knowing its length.",
+    "Enumeration supports a custom starting position.",
+    "Pair each item with a position starting at one. Yield one pair per input. Verify that a blank still consumes a position."
+  ],
+  "exercise_07_running_balance": [
+    "A running balance carries state between yields.",
+    "The opening amount is a starting point only.",
+    "Apply each signed change before yielding. Trace a withdrawal following a deposit. No transactions should produce no readings."
+  ],
+  "exercise_08_join_streams": [
+    "Flattening one level keeps deeper structures intact.",
+    "A generator can delegate to an inner iterable.",
+    "Visit each group once. Pass along its immediate elements. Check empty groups and a list held inside another list."
+  ],
+  "exercise_09_adjacent_readings": [
+    "Neighboring pairs overlap by one element.",
+    "Keep the previous reading or explore itertools.pairwise.",
+    "Wait for two readings before emitting a pair. Reuse the second in the next pair. Test a single reading."
+  ],
+  "exercise_10_distinct_events": [
+    "A set can remember membership while a stream preserves order.",
+    "Emit a value only on its first visit.",
+    "Keep one seen collection across the whole traversal. Record new strings before yielding. Try repeats separated by another word."
+  ],
+  "exercise_11_stop_marker": [
+    "A sentinel marks where consumption must stop.",
+    "Compare each item with the marker before yielding it.",
+    "End the generator on a match. Otherwise pass the item through. Test a marker in the first position."
+  ],
+  "exercise_12_chunk_records": [
+    "A batch needs storage only until it is emitted.",
+    "Separate the full-batch path from the final partial batch.",
+    "Collect until full. Yield a stable list and start a new one. At exhaustion inspect whether anything remains."
+  ],
+  "exercise_13_cumulative_peaks": [
+    "The first item sets the record even if it is negative.",
+    "A strict improvement excludes ties.",
+    "Establish a starting peak from actual data. Yield later records only on improvement. Test an all-negative stream."
+  ],
+  "exercise_14_sliding_triples": [
+    "Three consecutive items share two values with the next window.",
+    "Maintain a bounded buffer of the most recent readings.",
+    "Wait for three items. Emit a tuple snapshot. Drop only the oldest item when the next arrives."
+  ],
+  "exercise_15_limit_matches": [
+    "The limit counts accepted values, not visits.",
+    "Check the quota before requesting more data.",
+    "Handle zero before reading. Test each candidate once. Stop after the last allowed yield without consuming another item."
+  ]
+}
