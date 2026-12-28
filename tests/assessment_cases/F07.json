@@ -1,0 +1,192 @@
+[
+  {
+    "name": "question_01_shared_lists",
+    "topic": "Shared lists",
+    "practice": 4,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "[4, 7]"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_distinct_values",
+    "topic": "Distinct values",
+    "practice": 17,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "5"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_index_origin",
+    "topic": "Index origin",
+    "practice": 2,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "one two"
+        ],
+        "one"
+      ],
+      [
+        [
+          "hi"
+        ],
+        "hi"
+      ]
+    ]
+  },
+  {
+    "name": "question_04_number_conversion",
+    "topic": "Number conversion",
+    "practice": 10,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "2 10"
+        ],
+        "12"
+      ],
+      [
+        [
+          ""
+        ],
+        "0"
+      ]
+    ]
+  },
+  {
+    "name": "question_05_ordering",
+    "topic": "Ordering",
+    "practice": 9,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "B A B"
+        ],
+        "A,B,B"
+      ],
+      [
+        [
+          "Zo"
+        ],
+        "Zo"
+      ]
+    ]
+  },
+  {
+    "name": "question_06_overlap",
+    "topic": "Overlap",
+    "practice": 18,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "a b a",
+          "a c"
+        ],
+        "1"
+      ],
+      [
+        [
+          "x",
+          "y"
+        ],
+        "0"
+      ]
+    ]
+  },
+  {
+    "name": "question_07_filter",
+    "topic": "Filter",
+    "practice": 12,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "1 -2 0 -1"
+        ],
+        "[-2, -1]"
+      ],
+      [
+        [
+          "5"
+        ],
+        "[]"
+      ]
+    ]
+  },
+  {
+    "name": "question_08_tally",
+    "topic": "Tally",
+    "practice": 22,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "A a ab",
+          "a"
+        ],
+        "2"
+      ],
+      [
+        [
+          "x",
+          "z"
+        ],
+        "0"
+      ]
+    ]
+  },
+  {
+    "name": "question_09_new_members",
+    "topic": "New members",
+    "practice": 19,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "A B",
+          "Z B K K"
+        ],
+        "['K', 'Z']"
+      ],
+      [
+        [
+          "A",
+          "A"
+        ],
+        "[]"
+      ]
+    ]
+  },
+  {
+    "name": "question_10_visit_summary",
+    "topic": "Visit summary",
+    "practice": 25,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "Q X Q Y"
+        ],
+        "4 3 2"
+      ],
+      [
+        [
+          ""
+        ],
+        "0 0 0"
+      ]
+    ]
+  }
+]

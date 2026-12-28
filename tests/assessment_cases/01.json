@@ -1,0 +1,211 @@
+[
+  {
+    "name": "question_01_comparison",
+    "topic": "Comparison",
+    "practice": 7,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "True False"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_unpacking",
+    "topic": "Unpacking",
+    "practice": 15,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "4"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_remainders",
+    "topic": "Remainders",
+    "practice": 18,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          10
+        ],
+        true
+      ],
+      [
+        [
+          6
+        ],
+        false
+      ]
+    ]
+  },
+  {
+    "name": "question_04_total",
+    "topic": "Total",
+    "practice": 12,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          3
+        ],
+        6
+      ],
+      [
+        [
+          0
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_05_greeting",
+    "topic": "Greeting",
+    "practice": 4,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "Jo"
+        ],
+        "Welcome, Jo."
+      ],
+      [
+        [
+          "Al"
+        ],
+        "Welcome, Al."
+      ]
+    ]
+  },
+  {
+    "name": "question_06_access",
+    "topic": "Access",
+    "practice": 8,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          true,
+          false
+        ],
+        true
+      ],
+      [
+        [
+          false,
+          true
+        ],
+        true
+      ],
+      [
+        [
+          false,
+          false
+        ],
+        false
+      ]
+    ]
+  },
+  {
+    "name": "question_07_visits",
+    "topic": "Visits",
+    "practice": 14,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            2,
+            8,
+            4
+          ]
+        ],
+        8
+      ],
+      [
+        [
+          []
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_08_branch",
+    "topic": "Branch",
+    "practice": 9,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          -1
+        ],
+        "odd"
+      ],
+      [
+        [
+          0
+        ],
+        "even"
+      ]
+    ]
+  },
+  {
+    "name": "question_09_bundles",
+    "topic": "Bundles",
+    "practice": 5,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          18,
+          4
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "question_10_invoice",
+    "topic": "Invoice",
+    "practice": 20,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          3,
+          50,
+          true
+        ],
+        120
+      ],
+      [
+        [
+          4,
+          25,
+          false
+        ],
+        100
+      ]
+    ]
+  }
+]

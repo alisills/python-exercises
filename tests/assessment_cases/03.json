@@ -1,0 +1,213 @@
+[
+  {
+    "name": "question_01_class_attributes",
+    "topic": "Class attributes",
+    "practice": 6,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "3 2"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_value_records",
+    "topic": "Value records",
+    "practice": 2,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "False"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_instance_names",
+    "topic": "Instance names",
+    "practice": 1,
+    "mode": "box",
+    "cases": [
+      [
+        [
+          3
+        ],
+        3
+      ],
+      [
+        [
+          "B"
+        ],
+        "B"
+      ]
+    ]
+  },
+  {
+    "name": "question_04_guard_clause",
+    "topic": "Guard clause",
+    "practice": 4,
+    "mode": "box",
+    "cases": [
+      [
+        [
+          0
+        ],
+        {
+          "raises": "ValueError"
+        }
+      ],
+      [
+        [
+          2
+        ],
+        2
+      ]
+    ]
+  },
+  {
+    "name": "question_05_value_equality",
+    "topic": "Value equality",
+    "practice": 2,
+    "mode": "dataclass",
+    "cases": [
+      [
+        [
+          "read"
+        ],
+        "read"
+      ],
+      [
+        [
+          "closed"
+        ],
+        "closed"
+      ]
+    ]
+  },
+  {
+    "name": "question_06_collection_isolation",
+    "topic": "Collection isolation",
+    "practice": 6,
+    "mode": "copy",
+    "cases": [
+      [
+        [
+          [
+            1
+          ]
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_07_line_totals",
+    "topic": "Line totals",
+    "practice": 7,
+    "mode": "box",
+    "cases": [
+      [
+        [
+          [
+            [
+              5,
+              2
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        13
+      ],
+      [
+        [
+          []
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_08_formatting",
+    "topic": "Formatting",
+    "practice": 8,
+    "mode": "box",
+    "cases": [
+      [
+        [
+          {
+            "source": "x",
+            "message": "ok"
+          }
+        ],
+        "x / ok"
+      ],
+      [
+        [
+          {
+            "source": "Y",
+            "message": "!"
+          }
+        ],
+        "Y / !"
+      ]
+    ]
+  },
+  {
+    "name": "question_09_reader_dependency",
+    "topic": "Reader dependency",
+    "practice": 9,
+    "mode": "reader",
+    "cases": [
+      [
+        [
+          [
+            "a",
+            "a",
+            "b"
+          ]
+        ],
+        2
+      ],
+      [
+        [
+          []
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_10_immutable_shift",
+    "topic": "Immutable shift",
+    "practice": 3,
+    "mode": "frozen",
+    "cases": [
+      [
+        [
+          30,
+          2
+        ],
+        150
+      ],
+      [
+        [
+          60,
+          -1
+        ],
+        0
+      ]
+    ]
+  }
+]

@@ -1,0 +1,168 @@
+[
+  {
+    "name": "question_01_comments",
+    "topic": "Comments",
+    "practice": 3,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "North\nEast"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_line_endings",
+    "topic": "Line endings",
+    "practice": 8,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "R:2/B"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_capitalization",
+    "topic": "Capitalization",
+    "practice": 4,
+    "mode": "script",
+    "cases": [
+      [
+        [],
+        "Ready!"
+      ]
+    ]
+  },
+  {
+    "name": "question_04_matching_quotes",
+    "topic": "Matching quotes",
+    "practice": 5,
+    "mode": "script",
+    "cases": [
+      [
+        [],
+        "Sam's stop"
+      ]
+    ]
+  },
+  {
+    "name": "question_05_line_order",
+    "topic": "Line order",
+    "practice": 2,
+    "mode": "script",
+    "cases": [
+      [
+        [],
+        "Dock 4\nBoarding"
+      ]
+    ]
+  },
+  {
+    "name": "question_06_separate_fields",
+    "topic": "Separate fields",
+    "practice": 7,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "09"
+        ],
+        "Gate/09"
+      ],
+      [
+        [
+          "Blue West"
+        ],
+        "Gate/Blue West"
+      ]
+    ]
+  },
+  {
+    "name": "question_07_pause_a_line",
+    "topic": "Pause a line",
+    "practice": 8,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "Wait"
+        ],
+        "Wait..."
+      ],
+      [
+        [
+          "go"
+        ],
+        "go..."
+      ]
+    ]
+  },
+  {
+    "name": "question_08_preserve_text",
+    "topic": "Preserve text",
+    "practice": 9,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "03",
+          "A  B"
+        ],
+        "03\nA  B"
+      ],
+      [
+        [
+          "Q",
+          "!"
+        ],
+        "Q\n!"
+      ]
+    ]
+  },
+  {
+    "name": "question_09_parcel_label",
+    "topic": "Parcel label",
+    "practice": 10,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "Ana",
+          "New York"
+        ],
+        "Parcel\nAna\nTo: New York"
+      ],
+      [
+        [
+          "Q Li",
+          "Rome"
+        ],
+        "Parcel\nQ Li\nTo: Rome"
+      ]
+    ]
+  },
+  {
+    "name": "question_10_departure_board",
+    "topic": "Departure board",
+    "practice": 10,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "B7",
+          "03"
+        ],
+        "B7 -> 03\n\nDeparting"
+      ],
+      [
+        [
+          "East Line",
+          "A"
+        ],
+        "East Line -> A\n\nDeparting"
+      ]
+    ]
+  }
+]

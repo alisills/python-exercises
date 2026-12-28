@@ -1,0 +1,232 @@
+[
+  {
+    "name": "question_01_truthy_text",
+    "topic": "Truthy text",
+    "practice": 5,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "True False"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_error_flow",
+    "topic": "Error flow",
+    "practice": 7,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "bad"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_zero_division",
+    "topic": "Zero division",
+    "practice": 6,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          5,
+          0
+        ],
+        null
+      ],
+      [
+        [
+          3,
+          2
+        ],
+        1.5
+      ]
+    ]
+  },
+  {
+    "name": "question_04_final_item",
+    "topic": "Final item",
+    "practice": 3,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            0,
+            2
+          ]
+        ],
+        2
+      ],
+      [
+        [
+          [
+            "A"
+          ]
+        ],
+        "A"
+      ]
+    ]
+  },
+  {
+    "name": "question_05_missing_keys",
+    "topic": "Missing keys",
+    "practice": 9,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          {}
+        ],
+        -1
+      ],
+      [
+        [
+          {
+            "count": 0
+          }
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_06_required_text",
+    "topic": "Required text",
+    "practice": 11,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          " x "
+        ],
+        "x"
+      ],
+      [
+        [
+          " "
+        ],
+        {
+          "raises": "ValueError"
+        }
+      ]
+    ]
+  },
+  {
+    "name": "question_07_valid_positions",
+    "topic": "Valid positions",
+    "practice": 8,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            1
+          ],
+          -1
+        ],
+        null
+      ],
+      [
+        [
+          [
+            2
+          ],
+          0
+        ],
+        2
+      ],
+      [
+        [
+          [],
+          0
+        ],
+        null
+      ]
+    ]
+  },
+  {
+    "name": "question_08_conversion_fallback",
+    "topic": "Conversion fallback",
+    "practice": 15,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "-3",
+          0
+        ],
+        -3
+      ],
+      [
+        [
+          "a",
+          7
+        ],
+        7
+      ]
+    ]
+  },
+  {
+    "name": "question_09_batch_import",
+    "topic": "Batch import",
+    "practice": 17,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            "01",
+            "x",
+            "-2",
+            ""
+          ]
+        ],
+        [
+          1,
+          -2
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_10_reading_audit",
+    "topic": "Reading audit",
+    "practice": 20,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            "1",
+            "9",
+            "10",
+            "x",
+            "0"
+          ]
+        ],
+        {
+          "total": 10,
+          "rejected": 3
+        }
+      ],
+      [
+        [
+          []
+        ],
+        {
+          "total": 0,
+          "rejected": 0
+        }
+      ]
+    ]
+  }
+]

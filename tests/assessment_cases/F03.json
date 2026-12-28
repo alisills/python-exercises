@@ -1,0 +1,205 @@
+[
+  {
+    "name": "question_01_precedence",
+    "topic": "Precedence",
+    "practice": 8,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "19"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_remainders",
+    "topic": "Remainders",
+    "practice": 6,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "5 3"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_grouping",
+    "topic": "Grouping",
+    "practice": 13,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "2",
+          "6"
+        ],
+        "4.0"
+      ],
+      [
+        [
+          "1",
+          "4"
+        ],
+        "2.5"
+      ]
+    ]
+  },
+  {
+    "name": "question_04_whole_groups",
+    "topic": "Whole groups",
+    "practice": 5,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "17"
+        ],
+        "2"
+      ],
+      [
+        [
+          "18"
+        ],
+        "3"
+      ]
+    ]
+  },
+  {
+    "name": "question_05_clock_wrap",
+    "topic": "Clock wrap",
+    "practice": 10,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "22",
+          "5"
+        ],
+        "3"
+      ],
+      [
+        [
+          "6",
+          "48"
+        ],
+        "6"
+      ]
+    ]
+  },
+  {
+    "name": "question_06_square_area",
+    "topic": "Square area",
+    "practice": 7,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "4"
+        ],
+        "48"
+      ],
+      [
+        [
+          "0"
+        ],
+        "0"
+      ]
+    ]
+  },
+  {
+    "name": "question_07_balance_changes",
+    "topic": "Balance changes",
+    "practice": 12,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "8",
+          "10",
+          "1"
+        ],
+        "-1"
+      ],
+      [
+        [
+          "9",
+          "4",
+          "3"
+        ],
+        "8"
+      ]
+    ]
+  },
+  {
+    "name": "question_08_unit_rate",
+    "topic": "Unit rate",
+    "practice": 9,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "7",
+          "2"
+        ],
+        "3.5"
+      ],
+      [
+        [
+          "8",
+          "4"
+        ],
+        "2.0"
+      ]
+    ]
+  },
+  {
+    "name": "question_09_time_display",
+    "topic": "Time display",
+    "practice": 15,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "3671"
+        ],
+        "1 1 11"
+      ],
+      [
+        [
+          "60"
+        ],
+        "0 1 0"
+      ]
+    ]
+  },
+  {
+    "name": "question_10_bus_dispatch",
+    "topic": "Bus dispatch",
+    "practice": 5,
+    "mode": "script",
+    "cases": [
+      [
+        [
+          "25",
+          "12"
+        ],
+        "3 11"
+      ],
+      [
+        [
+          "24",
+          "12"
+        ],
+        "2 0"
+      ],
+      [
+        [
+          "0",
+          "8"
+        ],
+        "0 0"
+      ]
+    ]
+  }
+]

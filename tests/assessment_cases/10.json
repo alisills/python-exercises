@@ -1,0 +1,236 @@
+[
+  {
+    "name": "question_01_assertions",
+    "topic": "Assertions",
+    "practice": 1,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "caught"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_test_doubles",
+    "topic": "Test doubles",
+    "practice": 8,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "1"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_wrong_expectation",
+    "topic": "Wrong expectation",
+    "practice": 2,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          7,
+          2
+        ],
+        5
+      ],
+      [
+        [
+          2,
+          7
+        ],
+        -5
+      ]
+    ]
+  },
+  {
+    "name": "question_04_inclusive_boundaries",
+    "topic": "Inclusive boundaries",
+    "practice": 3,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          17
+        ],
+        false
+      ],
+      [
+        [
+          18
+        ],
+        true
+      ],
+      [
+        [
+          19
+        ],
+        true
+      ]
+    ]
+  },
+  {
+    "name": "question_05_case_variants",
+    "topic": "Case variants",
+    "practice": 5,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          "END"
+        ],
+        true
+      ],
+      [
+        [
+          "End"
+        ],
+        true
+      ],
+      [
+        [
+          "begin"
+        ],
+        false
+      ]
+    ]
+  },
+  {
+    "name": "question_06_invalid_values",
+    "topic": "Invalid values",
+    "practice": 4,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          1
+        ],
+        1
+      ],
+      [
+        [
+          0
+        ],
+        {
+          "raises": "ValueError"
+        }
+      ]
+    ]
+  },
+  {
+    "name": "question_07_independent_inputs",
+    "topic": "Independent inputs",
+    "practice": 6,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          []
+        ],
+        0
+      ],
+      [
+        [
+          [
+            "a"
+          ]
+        ],
+        1
+      ],
+      [
+        [
+          [
+            "a",
+            "a"
+          ]
+        ],
+        2
+      ]
+    ]
+  },
+  {
+    "name": "question_08_elapsed_boundary",
+    "topic": "Elapsed boundary",
+    "practice": 9,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          0,
+          30
+        ],
+        true
+      ],
+      [
+        [
+          5,
+          36
+        ],
+        false
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        true
+      ]
+    ]
+  },
+  {
+    "name": "question_09_line_parsing",
+    "topic": "Line parsing",
+    "practice": 7,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          "Café\n\nJo\n"
+        ],
+        [
+          "Café",
+          "",
+          "Jo"
+        ]
+      ],
+      [
+        [
+          ""
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_10_summary_contract",
+    "topic": "Summary contract",
+    "practice": 10,
+    "mode": "checks",
+    "cases": [
+      [
+        [
+          [
+            "ok",
+            "bad",
+            "bad"
+          ]
+        ],
+        {
+          "ok": 1,
+          "bad": 2
+        }
+      ],
+      [
+        [
+          []
+        ],
+        {
+          "ok": 0,
+          "bad": 0
+        }
+      ]
+    ]
+  }
+]

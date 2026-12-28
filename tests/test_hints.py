@@ -38,6 +38,7 @@ class HintCLI(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         self.root = Path(tmp.name)
         shutil.copy(grader.ROOT / "grader.py", self.root)
+        shutil.copy(grader.ROOT / "mastery.py", self.root)
         self.history = self.root / ".practice" / "completion.json"
         self.marker = self.root / "executed"
         self.paths = {}

@@ -1,0 +1,229 @@
+[
+  {
+    "name": "question_01_captured_values",
+    "topic": "Captured values",
+    "practice": 8,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "8"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_argument_groups",
+    "topic": "Argument groups",
+    "practice": 3,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "2"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_predicates",
+    "topic": "Predicates",
+    "practice": 5,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          0
+        ],
+        false
+      ],
+      [
+        [
+          -2
+        ],
+        true
+      ]
+    ]
+  },
+  {
+    "name": "question_04_key_functions",
+    "topic": "Key functions",
+    "practice": 6,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            "zz",
+            "aa",
+            "b"
+          ]
+        ],
+        [
+          "b",
+          "zz",
+          "aa"
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_05_variadic_arguments",
+    "topic": "Variadic arguments",
+    "practice": 3,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          3,
+          2,
+          4
+        ],
+        24
+      ],
+      [
+        [],
+        1
+      ]
+    ]
+  },
+  {
+    "name": "question_06_closures",
+    "topic": "Closures",
+    "practice": 8,
+    "mode": "closure",
+    "cases": [
+      [
+        [
+          "!",
+          "go"
+        ],
+        "!go"
+      ],
+      [
+        [
+          "A",
+          "B"
+        ],
+        "AB"
+      ]
+    ]
+  },
+  {
+    "name": "question_07_notifications",
+    "topic": "Notifications",
+    "practice": 7,
+    "mode": "notify",
+    "cases": [
+      [
+        [
+          [
+            "a",
+            "x"
+          ]
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_08_composition",
+    "topic": "Composition",
+    "practice": 11,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          " hi ",
+          {
+            "callback": "wrap"
+          }
+        ],
+        "[[hi]]"
+      ],
+      [
+        [
+          " a ",
+          {
+            "callback": "double"
+          }
+        ],
+        "aaaa"
+      ]
+    ]
+  },
+  {
+    "name": "question_09_operation_dispatch",
+    "topic": "Operation dispatch",
+    "practice": 14,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "max",
+          3,
+          7
+        ],
+        7
+      ],
+      [
+        [
+          "min",
+          4,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          "other",
+          1,
+          2
+        ],
+        {
+          "raises": "ValueError"
+        }
+      ]
+    ]
+  },
+  {
+    "name": "question_10_review_pipeline",
+    "topic": "Review pipeline",
+    "practice": 15,
+    "mode": "notify",
+    "cases": [
+      [
+        [
+          [
+            " A ",
+            " ",
+            "B"
+          ]
+        ],
+        [
+          "a",
+          "b"
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  }
+]

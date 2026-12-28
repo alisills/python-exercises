@@ -1,0 +1,278 @@
+[
+  {
+    "name": "question_01_stock_counts",
+    "topic": "Stock counts",
+    "practice": 2,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "2"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_tied_prices",
+    "topic": "Tied prices",
+    "practice": 8,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "2"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_distinct_repeats",
+    "topic": "Distinct repeats",
+    "practice": 1,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            "a",
+            "a",
+            "a"
+          ]
+        ],
+        1
+      ],
+      [
+        [
+          [
+            "a",
+            "b"
+          ]
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_04_half_open_spans",
+    "topic": "Half-open spans",
+    "practice": 4,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            1,
+            3,
+            5
+          ],
+          1,
+          2
+        ],
+        8
+      ],
+      [
+        [
+          [
+            4
+          ],
+          0,
+          0
+        ],
+        4
+      ]
+    ]
+  },
+  {
+    "name": "question_05_rolling_capacity",
+    "topic": "Rolling capacity",
+    "practice": 5,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            -5,
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        -6
+      ],
+      [
+        [
+          [
+            1
+          ]
+        ],
+        null
+      ]
+    ]
+  },
+  {
+    "name": "question_06_reservation_overlap",
+    "topic": "Reservation overlap",
+    "practice": 9,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            1,
+            6
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        3
+      ],
+      [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_07_single_server",
+    "topic": "Single server",
+    "practice": 12,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            2,
+            5,
+            1
+          ]
+        ],
+        [
+          2,
+          7,
+          8
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_08_switch_counts",
+    "topic": "Switch counts",
+    "practice": 22,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          10,
+          3
+        ],
+        2
+      ],
+      [
+        [
+          4,
+          4
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_09_courier_coverage",
+    "topic": "Courier coverage",
+    "practice": 16,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          5,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ],
+        2
+      ],
+      [
+        [
+          1,
+          []
+        ],
+        0
+      ],
+      [
+        [
+          3,
+          [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_10_toll_path",
+    "topic": "Toll path",
+    "practice": 20,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            1,
+            9,
+            2,
+            4
+          ]
+        ],
+        7
+      ],
+      [
+        [
+          []
+        ],
+        0
+      ],
+      [
+        [
+          [
+            8
+          ]
+        ],
+        8
+      ]
+    ]
+  }
+]

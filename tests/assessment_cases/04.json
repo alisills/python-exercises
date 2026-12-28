@@ -1,0 +1,259 @@
+[
+  {
+    "name": "question_01_stack_order",
+    "topic": "Stack order",
+    "practice": 3,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "2 8"
+      ]
+    ]
+  },
+  {
+    "name": "question_02_set_difference",
+    "topic": "Set difference",
+    "practice": 5,
+    "mode": "predict",
+    "cases": [
+      [
+        [],
+        "2"
+      ]
+    ]
+  },
+  {
+    "name": "question_03_safe_lookup",
+    "topic": "Safe lookup",
+    "practice": 6,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          {},
+          "z"
+        ],
+        null
+      ],
+      [
+        [
+          {
+            "x": 0
+          },
+          "x"
+        ],
+        0
+      ]
+    ]
+  },
+  {
+    "name": "question_04_rotation",
+    "topic": "Rotation",
+    "practice": 1,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          []
+        ],
+        []
+      ],
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "question_05_fifo",
+    "topic": "FIFO",
+    "practice": 4,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_06_unique_overlap",
+    "topic": "Unique overlap",
+    "practice": 5,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            "b",
+            "a",
+            "b"
+          ],
+          [
+            "a",
+            "b"
+          ]
+        ],
+        [
+          "a",
+          "b"
+        ]
+      ],
+      [
+        [
+          [],
+          [
+            "b"
+          ]
+        ],
+        []
+      ]
+    ]
+  },
+  {
+    "name": "question_07_letter_totals",
+    "topic": "Letter totals",
+    "practice": 7,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          "A a B"
+        ],
+        {
+          "a": 2,
+          "b": 1
+        }
+      ],
+      [
+        [
+          ""
+        ],
+        {}
+      ]
+    ]
+  },
+  {
+    "name": "question_08_grouping",
+    "topic": "Grouping",
+    "practice": 8,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            "bat",
+            "go",
+            "hat"
+          ]
+        ],
+        {
+          "t": [
+            "bat",
+            "hat"
+          ],
+          "o": [
+            "go"
+          ]
+        }
+      ],
+      [
+        [
+          []
+        ],
+        {}
+      ]
+    ]
+  },
+  {
+    "name": "question_09_last_events",
+    "topic": "Last events",
+    "practice": 10,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            [
+              "b",
+              "1"
+            ],
+            [
+              "a",
+              "2"
+            ],
+            [
+              "b",
+              "3"
+            ]
+          ]
+        ],
+        {
+          "a": "2",
+          "b": "3"
+        }
+      ],
+      [
+        [
+          []
+        ],
+        {}
+      ]
+    ]
+  },
+  {
+    "name": "question_10_popular_labels",
+    "topic": "Popular labels",
+    "practice": 11,
+    "mode": "function",
+    "cases": [
+      [
+        [
+          [
+            "z",
+            "a",
+            "b",
+            "b"
+          ]
+        ],
+        [
+          "b",
+          "a",
+          "z"
+        ]
+      ],
+      [
+        [
+          []
+        ],
+        []
+      ]
+    ]
+  }
+]
