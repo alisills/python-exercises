@@ -18,6 +18,8 @@ COURSES = sorted((page.parent for group in ("review", "interview_prep")
 LEVEL_SIZES = (20, 14, 11, 11, 19, 24, 11, 11, 11, 10)
 PREP = ROOT / "interview_prep" / "06_leetcode_prep"
 HISTORY = ROOT / ".practice" / "completion.json"
+HINTS = ROOT / "hints"
+HINT_LEVELS = ("Concept", "Direction", "Breakdown")
 
 
 def level_id(folder):
@@ -70,6 +72,33 @@ def exercise_path(folder, number):
     return matches[0]
 
 
+def load_hints(folder):
+    path = HINTS / folder.parent.name / f"{level_id(folder)}.json"
+    entries = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(entries, dict):
+        raise ValueError(f"Expected an exercise map in {path.name}")
+    return entries
+
+
+def show_hint(folders, number, tier):
+    path = None if number is not None else latest_attempt(folders)
+    try:
+        if path is None:
+            path = exercise_path(folders[0], number or 1)
+        hints = load_hints(path.parent).get(path.stem)
+        if (not isinstance(hints, list) or len(hints) != len(HINT_LEVELS)
+                or not all(isinstance(h, str) and h.strip() for h in hints)):
+            raise ValueError(f"Expected three hints for {path.stem}")
+    except (OSError, ValueError) as error:
+        print(f"Hint unavailable: {error}", file=sys.stderr)
+        return 1
+    _, index, title = path.stem.split("_", 2)
+    print(f"{level_id(path.parent)} - Exercise {index} - {title.replace('_', ' ').capitalize()}")
+    print(f"[HINT {tier}/3] {HINT_LEVELS[tier - 1]}\n")
+    print(hints[tier - 1])
+    return 0
+
+
 def grade(path, verbose):
     try:
         tree = ast.parse(path.read_bytes(), str(path))
@@ -107,6 +136,8 @@ def grade_level(folder, focus=None):
                 state = grade(path, selected)
             if selected or (focus is None and state == "failed" and latest is None):
                 print(feedback.getvalue(), end="")
+                if selected and state == "failed":
+                    print(f"\nNeed help? python grader.py {level_id(folder)} {index:02} --hint 1")
             elif state == "failed" and focus is None:
                 print(f"Review: python grader.py {level_id(folder)} {index:02}")
         results.append(state)
@@ -185,6 +216,8 @@ def main():
     parser.add_argument("exercise", nargs="?", type=int)
     parser.add_argument("--all", action="store_true", help="verify every level for CI")
     parser.add_argument("--core", action="store_true", help="resume the original ten courses")
+    parser.add_argument("--hint", type=int, choices=(1, 2, 3),
+                        help="show a concept, direction or breakdown without grading")
     args = parser.parse_args()
     if sum([args.all, args.core, args.course is not None]) > 1:
         parser.error("Select one level, --core or --all")
@@ -195,6 +228,13 @@ def main():
             parser.error("Choose F01-F10, I01-I07 or 01-10")
     if args.exercise is not None and not 1 <= args.exercise <= level_size(args.course):
         parser.error(f"Level {args.course} has exercises 1 to {level_size(args.course)}")
+    if args.hint is not None:
+        if args.all or args.core:
+            parser.error("Use --hint alone or with a level and optional exercise")
+        folders = FOUNDATIONS + INTERMEDIATE + COURSES
+        if args.course:
+            folders = [folder for folder in folders if level_id(folder) == args.course]
+        return show_hint(folders, args.exercise, args.hint)
     failed = False
     history = {} if args.all else load_history()
     if args.all:

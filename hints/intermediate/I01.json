@@ -1,0 +1,52 @@
+{
+  "exercise_01_import_a_module": [
+    "Importing a module gives access to its public names through a dot.",
+    "Distance from the origin is the long side of a right triangle.",
+    "Keep the module name available. Find its hypotenuse helper. Try a point on an axis and then negative coordinates."
+  ],
+  "exercise_02_import_one_name": [
+    "A direct import makes one object available without a module prefix.",
+    "The median may lie between two readings.",
+    "Choose the direct import. Handle no observations before calling it. Check the original order afterward."
+  ],
+  "exercise_03_module_aliases": [
+    "An alias changes how you refer to a module inside one file.",
+    "The decoder can accept valid JSON that is not an object.",
+    "Use the requested alias. Decode first. Compare an empty object, an array and malformed text."
+  ],
+  "exercise_04_reuse_a_standard_container": [
+    "A standard library class can replace repeated loops over a collection.",
+    "Count after normalizing names, so spelling variants share a key.",
+    "Lowercase every entry without filtering. Feed those entries to the counting container. Check its type and the empty name."
+  ],
+  "exercise_05_paths_without_file_access": [
+    "A path object can describe a location without creating anything.",
+    "Look for a Path operation that replaces a suffix.",
+    "Normalize both accepted argument types to paths. Change the final extension. Test a name with two dots."
+  ],
+  "exercise_06_safe_script_entry": [
+    "Importing a file should not trigger its command-line demonstration.",
+    "Python assigns a special module name when a file runs directly.",
+    "Keep the function definition available on import. Restrict its invocation to direct execution. Compare both ways of loading the file."
+  ],
+  "exercise_07_create_a_helper_module": [
+    "A sibling module lets two programs share one calculation.",
+    "The parent directory determines whether the import can resolve.",
+    "Place the reusable calculation in the sibling. Import its function by name. Check that zero units still incur the flat fee."
+  ],
+  "exercise_08_build_a_package": [
+    "A regular package is a directory with an __init__.py file. Related modules live inside it.",
+    "The dotted import follows the folder and module names.",
+    "Check the package marker. Put normalization in the labels module. Add punctuation only after the imported helper finishes."
+  ],
+  "exercise_09_package_interface": [
+    "A package can expose a public operation that uses a sibling internally.",
+    "Re-exporting a name controls how callers access the package.",
+    "Import the sibling helper relatively. Clean before dropping blanks. Expose the collection operation at package level and check repeats."
+  ],
+  "exercise_10_project_portable_report": [
+    "Separate the reusable package from the script that invokes it. Complete exercises 08 and 09 first.",
+    "The report and its serialized representation have different types.",
+    "Reuse normalized names. Measure all occurrences and distinct occurrences separately. Convert the finished report to text at the script boundary."
+  ]
+}

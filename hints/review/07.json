@@ -1,0 +1,57 @@
+{
+  "exercise_01_annotate_login_classifier": [
+    "Annotations describe the values crossing a function boundary.",
+    "Distinguish the message type from the type of a membership test.",
+    "Label the text parameter and Boolean result. Test a mixed-case failure because annotations alone cannot classify it."
+  ],
+  "exercise_02_type_score_collections": [
+    "A mapping's value can itself be a collection.",
+    "A present student with no scores differs from a missing student.",
+    "Describe the element type inside each list. Allow absence in the return annotation and preserve a present empty list."
+  ],
+  "exercise_03_optional_search_result": [
+    "Zero is a valid search result.",
+    "Describe both a successful position and a missing result in the return type.",
+    "Track positions from zero. Stop at the first match and reserve None for an exhausted search."
+  ],
+  "exercise_04_identifier_union": [
+    "A union allows more than one input type.",
+    "The output always has the same type, even for numeric input.",
+    "Trace a code with leading zeros. Avoid converting existing text to a number on the way to the result."
+  ],
+  "exercise_05_coordinate_type_aliases": [
+    "A type alias names a reusable shape.",
+    "A point has fixed length while a route can grow.",
+    "Describe both integer positions in Point. Refer to that alias when choosing the element type of Route."
+  ],
+  "exercise_06_typed_alerts": [
+    "An alert can omit notes even when every supplied note must be text.",
+    "Look up NotRequired for individual TypedDict fields.",
+    "Check that source and count remain required. A present notes field should still hold text."
+  ],
+  "exercise_07_generic_first_item": [
+    "A type parameter links an input element to the result.",
+    "Use the same parameter inside the list and at the return boundary.",
+    "Trace a list of numbers and a list of words. Let ordinary first-position access handle the empty case."
+  ],
+  "exercise_08_generic_box": [
+    "A generic class lets each use choose a stored type.",
+    "The value annotation must be visible on the class itself.",
+    "Declare one type parameter. Connect the field to that parameter and keep the object supplied during construction."
+  ],
+  "exercise_09_reader_protocol": [
+    "A protocol describes what an object can do.",
+    "Focus on the reader's read method and the shape of its result.",
+    "Describe a read returning text lines. Annotate count with the protocol and check that a simple stand-in reader works."
+  ],
+  "exercise_10_annotate_log_summary": [
+    "The shape of a log entry differs from the shape of a tally.",
+    "Check both required fields before classifying a message.",
+    "Raise ValueError for incomplete records. Count only matching records and compare the input's text values with the output's integer values."
+  ],
+  "exercise_11_typed_totals": [
+    "A transformation can preserve keys while changing value types.",
+    "Which part of the mapping annotation changes when a list becomes a sum?",
+    "Build a separate result. Include students with no scores and verify their original lists are still empty."
+  ]
+}

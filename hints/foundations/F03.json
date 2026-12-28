@@ -1,0 +1,77 @@
+{
+  "exercise_01_total_stock": [
+    "Deliveries increase the same stock total.",
+    "Adding text joins digits together.",
+    "Convert both counts before combining them. Try two single-digit deliveries whose total has two digits."
+  ],
+  "exercise_02_remaining_credit": [
+    "A charge reduces the available balance.",
+    "Subtraction depends on operand order.",
+    "Identify the amount you start with. Deduct the charge once. Check a charge larger than the credit."
+  ],
+  "exercise_03_box_capacity": [
+    "Capacity scales with the number of identical boxes.",
+    "Picture equal rows of items.",
+    "Find the count for one box. Scale it across all boxes. Zero boxes should hold nothing."
+  ],
+  "exercise_04_shared_bill": [
+    "Equal shares can include fractions.",
+    "Ordinary division preserves a fractional share.",
+    "Keep the bill decimal and the guest count whole. Divide the total across the guests. Test a bill that splits unevenly."
+  ],
+  "exercise_05_full_trays": [
+    "Only completed groups count as full trays.",
+    "Floor division discards the unfinished group.",
+    "Identify the items needed per tray. Count whole groups. Check a batch one item short of a full tray."
+  ],
+  "exercise_06_loose_items": [
+    "Loose items are a remainder.",
+    "The modulo operator keeps what cannot form another pack.",
+    "Group the items by pack size. Look at what remains. An exact multiple should leave zero."
+  ],
+  "exercise_07_square_tiles": [
+    "A square has equal width and height.",
+    "Exponentiation describes repeated multiplication.",
+    "Use the side as the base. Count how many side lengths multiply together for area. Compare a side of three with a three-by-three grid."
+  ],
+  "exercise_08_round_trip": [
+    "The return route repeats the entire outward journey.",
+    "Group both legs before scaling the distance.",
+    "Work out the one-way length. Include that same length again. Check that both legs were counted twice."
+  ],
+  "exercise_09_unit_price": [
+    "An order discount applies once to the whole purchase.",
+    "Parentheses can make the subtotal adjustment happen first.",
+    "Reduce the bill before splitting it. Check that multiplying the unit cost back by the quantity recovers the discounted bill."
+  ],
+  "exercise_10_clock_hours": [
+    "Clock hours repeat in cycles of 24.",
+    "The remainder after whole days gives the displayed hour.",
+    "Advance the starting time. Remove complete days. Test a trip from late evening through midnight."
+  ],
+  "exercise_11_signed_difference": [
+    "Distance ignores which reading came first.",
+    "Absolute value removes the sign of a difference.",
+    "Find the change between readings. Convert that change to a magnitude. Reverse the inputs and compare."
+  ],
+  "exercise_12_update_balance": [
+    "A signed adjustment already carries its direction.",
+    "Augmented assignment updates an existing balance in place.",
+    "Start from the original balance. Apply the adjustment once using an update operator. Verify that a negative adjustment reduces it."
+  ],
+  "exercise_13_mean_temperature": [
+    "An arithmetic mean shares a total equally.",
+    "All readings must contribute before division.",
+    "Group the three temperatures together. Divide their total by the sample count. Keep fractional digits."
+  ],
+  "exercise_14_discounted_price": [
+    "A percent measures parts per hundred.",
+    "Distinguish the money saved from the money paid.",
+    "Convert the rate to a fraction. Find the saving on the original price. Check that a full discount leaves nothing to pay."
+  ],
+  "exercise_15_project_ticket_counter": [
+    "Ticket charges scale with attendance while the order fee stays fixed.",
+    "Separate the two ticket subtotals from the fee.",
+    "Combine the subtotals. Include the fee once. Compare payment with the full cost and preserve the sign of any shortfall."
+  ]
+}

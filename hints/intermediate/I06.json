@@ -1,0 +1,127 @@
+{
+  "exercise_01_double_values": [
+    "An assertion compares actual behavior with an independent expectation.",
+    "Use the supplied callable for both inputs.",
+    "Check the ordinary result first. Add a separate zero case. Consider which assertion would detect an extra unit."
+  ],
+  "exercise_02_strip_names": [
+    "String equality checks every space.",
+    "Use an expectation with the interior gap intact.",
+    "Check the padded name. Then check whitespace alone. Avoid cleaning the returned value inside the test."
+  ],
+  "exercise_03_check_readiness": [
+    "Identity distinguishes Boolean values from equal integers.",
+    "Check the exact singleton for each outcome.",
+    "Call with the ready input. Check identity. Repeat for the other input with the opposite expectation."
+  ],
+  "exercise_04_count_entries": [
+    "The test runner discovers methods by name.",
+    "Use a TestCase equality assertion on the returned count.",
+    "Check a list with repeated entries. Compare with an empty list. Confirm both tests are discovered."
+  ],
+  "exercise_05_preserve_order": [
+    "Sequence equality checks order, length and repetitions.",
+    "Comparing sets would hide lost duplicates.",
+    "Compare the whole returned sequence for the repeated letter case. Check the empty result separately."
+  ],
+  "exercise_06_find_an_index": [
+    "Zero and absence are both falsy.",
+    "Use different assertions for a position and a missing match.",
+    "Verify the first position by value. Check absence by identity. Avoid a shared truthiness test."
+  ],
+  "exercise_07_check_threshold": [
+    "A boundary test distinguishes inclusive from exclusive comparisons.",
+    "Choose neighboring inputs on opposite sides.",
+    "Assert the lower outcome. Test the threshold itself. Imagine a comparison that excludes equality."
+  ],
+  "exercise_08_check_upper_bound": [
+    "The first rejected input matters as much as the last accepted one.",
+    "Use the same decision rule at neighboring values.",
+    "Check the final valid value. Check the next one separately. Ask which would catch an inclusive upper limit."
+  ],
+  "exercise_09_convert_digits": [
+    "An exception assertion observes a call as it happens.",
+    "Keep the invalid conversion inside the protected test scope.",
+    "Check the valid numeric result. Then expect the named exception around just the bad call. A normal return should fail that test."
+  ],
+  "exercise_10_reject_wrong_types": [
+    "An empty value can still have the correct type.",
+    "Check the exception type independently from the valid count.",
+    "Use the supplied nonstring for the exception case. Check empty text through the normal return path."
+  ],
+  "exercise_11_missing_field": [
+    "A present zero is different from a missing field.",
+    "One case should produce a value and the other a lookup error.",
+    "Compare the zero directly. Expect the specific missing-key exception only when the key is absent."
+  ],
+  "exercise_12_split_labels": [
+    "Tuple comparisons reveal both field order and arity.",
+    "Keep the empty final field in the expected pair.",
+    "Check a complete pair. Then compare the whole result when the delimiter ends the text. Verify the second slot still exists."
+  ],
+  "exercise_13_unique_letters": [
+    "Set equality ignores iteration order.",
+    "Compare a set of unique letters with the actual collection.",
+    "Check how many distinct letters the repeated input contains. Use an actual empty set for the empty case."
+  ],
+  "exercise_14_frequency_table": [
+    "A dictionary comparison checks keys and counts together.",
+    "An individual lookup cannot detect an extra key.",
+    "Compare the entire frequency table for repeated input. Check the empty mapping independently."
+  ],
+  "exercise_15_signed_offsets": [
+    "Subtests identify which row failed without stopping the table.",
+    "Label each subtest with its signed input.",
+    "Pair each supplied offset with its expected result. Loop over the pairs. Compare inside the labeled scope."
+  ],
+  "exercise_16_validate_range": [
+    "Validation tests need both successful and exceptional paths.",
+    "Group cases by whether the target should return or raise.",
+    "Check the exact endpoints in labeled subtests. Then exercise the nearest rejected neighbors with the specified exception."
+  ],
+  "exercise_17_group_labels": [
+    "Outer keys and inner order are separate properties.",
+    "A complete nested comparison covers both.",
+    "Build the expected group with its ordered entries. Check the full mapping. Verify empty input creates no empty groups."
+  ],
+  "exercise_18_format_fractions": [
+    "Numeric equality cannot detect lost display precision.",
+    "Compare text directly, including the last zero.",
+    "Check a fractional input with trailing padding. Compare a whole input with the same required precision."
+  ],
+  "exercise_19_choose_defaults": [
+    "An explicit blank can be a meaningful choice.",
+    "Avoid collapsing the two inputs through a truthiness check.",
+    "Call with empty text and compare exactly. Then check the default only for missing data."
+  ],
+  "exercise_20_parse_a_row": [
+    "A malformed row and a wrong input type are different failures.",
+    "Check the valid tuple before isolating each exception.",
+    "Compare field order and numeric type in the good row. Surround each rejected call with its own specific exception expectation."
+  ],
+  "exercise_21_compare_batches": [
+    "A fixture gives each test fresh starting data.",
+    "Use setUp to put the nonempty batch on the test instance.",
+    "Access the fixture from a discovered method. Compare both report fields. Check the empty batch independently."
+  ],
+  "exercise_22_filter_blanks": [
+    "A filter must preserve relative order among survivors.",
+    "A comparison of lengths would miss reordering.",
+    "Compare the whole retained sequence with its original order. Test a batch with no survivors separately."
+  ],
+  "exercise_23_summarize_errors": [
+    "An error position is different from the number of errors.",
+    "Inspect the list nested under the error key.",
+    "Check the mixed batch against its exact position list. Verify the clean batch still contains the key with an empty list."
+  ],
+  "exercise_24_read_settings": [
+    "Each invalid setting violates a different rule.",
+    "Keep each expected exception in its own scope.",
+    "Test the missing key and the invalid value separately. Check the normal result so a target that always raises fails too."
+  ],
+  "exercise_25_batch_report": [
+    "An empty report still has an outer structure.",
+    "Use nested equality for successful batches and a separate exception assertion for rejection.",
+    "Compare both layers for repeated entries. Check the empty inner mapping. Isolate the call with missing batch data."
+  ]
+}
